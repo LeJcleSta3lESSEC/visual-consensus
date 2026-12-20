@@ -70,13 +70,13 @@ export const DIMENSIONS = [
 // How sure we are of a rule. Shown next to every recommendation.
 export const BASIS = {
   measured: 'Measured in a published study',
-  advice: 'Published expert advice, not measured',
+  advice: 'Published expert advice',
   observed: 'Seen on a live site we looked at',
-  judgement: 'Our judgement, not yet tested'
+  judgement: 'Our design judgement'
 };
 
 export const SOURCES = {
-  nav: { label: 'Nielsen Norman Group, 2016, 179 people', url: 'https://www.nngroup.com/articles/hamburger-menus/' },
+  nav: { label: 'Nielsen Norman Group, 2016, 179 participants', url: 'https://www.nngroup.com/articles/hamburger-menus/' },
   forms: { label: 'Nielsen Norman Group, 2016', url: 'https://www.nngroup.com/articles/web-form-design/' },
   tables: { label: 'Nielsen Norman Group, 2024', url: 'https://www.nngroup.com/articles/comparison-tables/' },
   lists: { label: 'Nielsen Norman Group, 2025', url: 'https://www.nngroup.com/videos/card-view-vs-list-view/' },
@@ -95,14 +95,14 @@ export const REASONS = {
     nav: ['Keeps the most valuable action in view. Purplebricks puts “Book free house valuation” in its top bar.', 'observed', 'purple'],
     listings: ['Enough homes to prove the agency is active without turning the page into a catalogue.', 'judgement'],
     facts: ['People can rule themselves in or out before they get in touch, so fewer enquiries are wasted.', 'judgement'],
-    contact: ['Few questions, each one useful to the agent. Keeping forms short is standard advice, though it comes without figures.', 'advice', 'forms'],
+    contact: ['Few questions, each one useful to the agent. Nielsen Norman Group’s advice is to cut every field you can.', 'advice', 'forms'],
     motion: ['Movement competes with the form for attention.', 'judgement']
   },
   prestige: {
-    opening: ['One picture with nothing to fill in says the house is the subject. Avanlieu opens this way.', 'observed', 'avanlieu'],
+    opening: ['One picture and nothing to fill in makes the house the subject. Avanlieu’s homepage opens on one full-screen house.', 'observed', 'avanlieu'],
     type: ['Thin and thick strokes carry the fashion and art-book associations a luxury house trades on.', 'judgement'],
     colour: ['A dark ground makes photography glow and slows the page down.', 'judgement'],
-    nav: ['Keeps the picture clear. It has a cost: on desktop, 27% of people used a hidden menu against 48% for a visible one.', 'measured', 'nav'],
+    nav: ['Keeps the picture clear, at a known cost. In a desktop usability study, hidden menus were used in 27% of cases and visible ones in 48%.', 'judgement', 'nav'],
     listings: ['Scarcity is the message. One house at a time makes each feel chosen.', 'judgement'],
     facts: ['Leaving out the price invites a conversation, and may lose buyers who won’t ask. The Modern House does show its prices.', 'judgement', 'modern'],
     contact: ['A discreet invitation fits a client who expects to be the one who calls.', 'judgement'],
@@ -112,9 +112,9 @@ export const REASONS = {
     opening: ['People arrive with a place in mind. Zillow’s homepage opens with a search box.', 'observed', 'zillow'],
     type: ['Dense results need letters that hold up at small sizes.', 'judgement'],
     colour: ['A quiet page lets many different photographs sit side by side.', 'judgement'],
-    nav: ['Visible links get used more: on desktop, 48% of people used visible navigation against 27% when it was hidden.', 'measured', 'nav'],
-    listings: ['Lists save space and sort easily, which suits comparing homes.', 'advice', 'lists'],
-    facts: ['Comparison works when every home shows the same attributes in the same order.', 'advice', 'tables'],
+    nav: ['Visible links get used more. In a desktop usability study, visible menus were used in 48% of cases and hidden ones in 27%.', 'measured', 'nav'],
+    listings: ['Lists sort easily and take less space than cards, which suits someone working through many homes.', 'advice', 'lists'],
+    facts: ['Comparison breaks down when details are missing or inconsistent, so every home shows the same set.', 'advice', 'tables'],
     contact: ['Most visitors aren’t ready to call. Rightmove’s homepage invites them to save homes and create alerts.', 'observed', 'rightmove'],
     motion: ['Someone scanning fifty homes shouldn’t wait for an animation.', 'judgement']
   }

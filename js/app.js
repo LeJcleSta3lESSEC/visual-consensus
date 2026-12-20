@@ -54,14 +54,14 @@ function drawPairs() {
     <button class="btn" data-pick="${k}" data-key="pick-${k}">Choose ${k.toUpperCase()}<kbd>${k === 'a' ? '← key' : '→ key'}</kbd></button>
     ${proof(pair[k], { stickers: numbers(pair.varied), data: ` data-pick="${k}"` })}
     <ul class="marks">${pair.varied.map(d => `<li data-hot="${d}"><i class="dot">${number[d]}</i><span><b>${opt(d, pair[k][d]).name}</b><br>${opt(d, pair[k][d]).does}</span><span class="verdict"><button class="small" data-keep="${d}" data-o="${pair[k][d]}" aria-label="Keep ${opt(d, pair[k][d]).name}">Keep</button><button class="small no" data-reject="${d}" data-o="${pair[k][d]}" aria-label="Rule out ${opt(d, pair[k][d]).name}">Not this</button></span></li>`).join('')}</ul></div>`;
-  stage.innerHTML = `<p>Look ${s.rounds.length + 1} of ${E.ROUNDS}. These two differ in ${words[n]} ${n === 1 ? 'place' : 'places'}, marked with stickers. Choose a side, or judge a single element. Our guess is already made; you’ll see it after you choose.</p>
+  stage.innerHTML = `<p>Look ${s.rounds.length + 1} of ${E.ROUNDS}. These two differ in ${words[n]} ${n === 1 ? 'place' : 'places'}, marked with stickers. Choose a side, or judge a single element. We’ve already guessed which side you’ll take.</p>
     <div class="duo">${side('a')}${side('b')}</div>
     <div class="under"><button class="btn alt" data-pick="none" data-key="pick-none">Neither is right</button><button class="btn alt" data-settle>${s.rounds.length ? 'Finish early' : 'Skip to the list'}</button></div>`;
 }
 function pick(k) {
   const guess = pair.guess, close = pair.sure < .6, hit = E.choose(s, pair, k), sc = E.score(s), t = E.tasteWords(s);
   say.innerHTML = k === 'none' ? 'Noted. Neither of those will come first again.'
-    : `We guessed ${guess.toUpperCase()}${close ? ', but it was close' : ''}. ${hit ? '<strong>Right.</strong>' : '<strong>Wrong,</strong> and that teaches us more.'} ${sc.right} of ${sc.of} so far.${t.length ? ` You seem to like ${t.join(' and ')}.` : ''}`;
+    : `We guessed ${guess.toUpperCase()}${close ? ', but it was close' : ''}. ${hit ? '<strong>Right.</strong>' : '<strong>Wrong,</strong> so the model has adjusted.'} ${sc.right} of ${sc.of} so far.${t.length ? ` You seem to like ${t.join(' and ')}.` : ''}`;
   pair = E.nextPair(s); draw(); save();
   if (say.getBoundingClientRect().top < 0) go(say);
 }
@@ -94,8 +94,8 @@ function drawSigned() {
   const b = E.brief(s);
   stage.innerHTML = `<div class="signed"><div class="paper"><div class="paper-head"><h3>Eight decisions, signed off${b.evidence.comparisons ? ` after ${b.evidence.comparisons} ${b.evidence.comparisons === 1 ? 'look' : 'looks'}` : ''}</h3><div class="stamp" role="img" aria-label="Stamped: good to build">Good<br>to build</div></div><pre tabindex="0" aria-label="The design agreement">${esc(E.toMarkdown(b))}</pre>
     <div class="end"><button class="small" data-copy>Copy for your coding agent</button><button class="small" data-save="md">Download as text</button><button class="small" data-save="json">Download as JSON</button><button class="small" data-reopen>Reopen</button></div></div>
-    <div class="checker"><h3>Did the agent build what you agreed?</h3><p>Paste the agreement into a real coding agent, or watch the check work here. The agent below is simulated. The check is real: it reads the finished page and compares what it finds with what you signed.</p>
-    <div class="end"><button class="btn" data-build="careless">Let a careless agent build it</button><button class="btn alt" data-build="faithful">Let a careful one try</button></div><div id="built"></div></div></div>`;
+    <div class="checker"><h3>Did the agent build what you agreed?</h3><p>The check reads the finished page and compares what it finds with what you signed. Here a script stands in for the coding agent, so you can see a build that follows the agreement and one that doesn’t.</p>
+    <div class="end"><button class="btn" data-build="careless">Simulate a careless build</button><button class="btn alt" data-build="faithful">Simulate a faithful build</button></div><div id="built"></div></div></div>`;
   if (built) drawBuilt();
 }
 function drawBuilt() {
@@ -212,9 +212,9 @@ function showCell(id) {
   $('#why-cell').innerHTML = `<h3>${opt(d, recs[o][d]).name}</h3><p>${text}</p><p class="b">${glyph(basis)}${BASIS[basis]}</p>${src ? `<p><a href="${SOURCES[src].url}">${SOURCES[src].label}</a></p>` : ''}`;
 }
 $('#matrix').addEventListener('click', e => { const c = e.target.closest('.cell'); if (c) showCell(c.dataset.c); });
-showCell('prestige/nav');
+showCell('discovery/nav');
 const count = Object.keys(BASIS).map(b => [b, OBJECTIVES.flatMap(o => DIMENSIONS.map(d => REASONS[o.id][d.id][1])).filter(x => x === b).length]);
-$('#tally').textContent = `Of these 24 recommendations, ${count[0][1]} rest on a published measurement, ${count[1][1]} on published advice, ${count[2][1]} on what we saw on live sites, and ${count[3][1]} on our own judgement. Replacing judgement with evidence is the work ahead.`;
+$('#tally').textContent = `The basis of these 24 recommendations: ${count[0][1]} published measurement, ${count[1][1]} published advice, ${count[2][1]} observed on live sites, ${count[3][1]} our design judgement. Each is marked so it can be challenged, or replaced as evidence comes in.`;
 
 if (load()) { if (step === 'signed' && !s.signed) step = 'settle'; draw(); say.textContent = 'Picked up where you left off.'; }
 else start('leads');

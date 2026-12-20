@@ -1,26 +1,51 @@
 # Visual Consensus
 
-Design by agreement, not assumption. Compare real alternatives, settle what you want, sign it off, then let a coding agent build it.
+**Design by agreement, not assumption.**
 
-**Try it:** https://lejclesta3lessec.github.io/visual-consensus/
+AI coding agents build websites quickly and make design decisions nobody approved. Visual Consensus settles those decisions first. You compare working designs, it learns what you prefer, and your coding agent gets a signed, checkable agreement to build from.
 
-This repository holds the public demo: a working session for one example, a real estate website with three possible objectives. It is a static site with no build step, no dependencies and no tracking.
+**Try a session:** https://lejclesta3lessec.github.io/visual-consensus/
 
-## What is real and what isn't
+## What it does
 
-| | |
-|---|---|
-| Works | Adaptive comparisons, a guess before every pick, verdicts and notes on single elements, conflict warnings, a design agreement exported as text or JSON, and a check that reads a rendered page back |
-| Simulated | The coding agent in the final check. It changes two decisions at random |
-| Not built | Alternatives for your own project, a large reference library, reading or fixing an existing website |
+**Agree.** Adaptive paired comparisons, verdicts and notes on single elements, and warnings when choices conflict with each other or with the business goal. The result exports as text or JSON.
 
-No AI model runs in the demo. The rules in `js/knowledge.js` are written by hand, and each one states its basis. Most are our own judgement and have not been tested.
+**Know.** Recommendations that depend on the goal. The real estate layer covers 3 goals, 8 decisions and 28 options, and every recommendation states its reason and what that reason rests on.
 
-## How it fits together
+**Fix.** A check that reads a rendered page (elements, computed styles, layout) and names each decision that wasn't followed. Automated correction is the direction for this layer.
 
-- `js/knowledge.js`: 8 decisions, 28 options, 3 objectives, the reason and basis for each recommendation, and the rules for choices that clash.
-- `js/engine.js`: the preference model, pair selection, conflicts, and the exported agreement.
-- `js/mock.js`: draws a small website from any set of decisions, and reads the decisions back from a rendered page.
+## The agreement
+
+Each decision records what was chosen, why, what was ruled out, any note, and how to check it:
+
+```json
+{
+  "id": "nav",
+  "choice": "full",
+  "label": "Every link visible",
+  "state": "agreed",
+  "reason": "Visible links get used more. …",
+  "basis": "Measured in a published study",
+  "rejected": ["Name and a menu"],
+  "note": null,
+  "check": "At least five links are visible in the bar on desktop."
+}
+```
+
+The full file also carries the objective, exact fonts and colours, tensions the client accepted, and what must keep working.
+
+## Technical scope
+
+- The session is a static site: a small preference model and hand-written rules in the browser. It makes no AI model calls and has no dependencies, build step or tracking.
+- Knowledge is hand-written for one industry. Alternatives come from 28 prepared options.
+- The coding agent in the final check is simulated by a script. The inspection is real, but reads only pages the demo generates. Inspecting other websites and automated correction aren't implemented.
+- The effect on design outcomes hasn't been measured. A pilot will compare it with plain prompting.
+
+## Code
+
+- `js/knowledge.js`: decisions, options, goals, the reason and basis for each recommendation, and conflict rules.
+- `js/engine.js`: the preference model, pair selection, conflicts and the exported agreement.
+- `js/mock.js`: draws a website from any set of decisions, and reads the decisions back from a rendered page.
 - `js/app.js`: the session interface.
 
 ## Run and test
