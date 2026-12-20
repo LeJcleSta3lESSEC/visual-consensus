@@ -59,9 +59,9 @@ function drawPairs() {
     <div class="under"><button class="btn alt" data-pick="none" data-key="pick-none">Neither is right</button><button class="btn alt" data-settle>${s.rounds.length ? 'Finish early' : 'Skip to the list'}</button></div>`;
 }
 function pick(k) {
-  const guess = pair.guess, sure = Math.round(pair.sure * 100), hit = E.choose(s, pair, k), sc = E.score(s), t = E.tasteWords(s);
+  const guess = pair.guess, close = pair.sure < .6, hit = E.choose(s, pair, k), sc = E.score(s), t = E.tasteWords(s);
   say.innerHTML = k === 'none' ? 'Noted. Neither of those will come first again.'
-    : `We guessed ${guess.toUpperCase()}${sure < 60 ? ', only just' : `, ${sure}% sure`}. ${hit ? '<strong>Right.</strong>' : '<strong>Wrong,</strong> and that teaches us more.'} ${sc.right} of ${sc.of} so far.${t.length ? ` You seem to like ${t.join(' and ')}.` : ''}`;
+    : `We guessed ${guess.toUpperCase()}${close ? ', but it was close' : ''}. ${hit ? '<strong>Right.</strong>' : '<strong>Wrong,</strong> and that teaches us more.'} ${sc.right} of ${sc.of} so far.${t.length ? ` You seem to like ${t.join(' and ')}.` : ''}`;
   pair = E.nextPair(s); draw(); save();
   if (say.getBoundingClientRect().top < 0) go(say);
 }
