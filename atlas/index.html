@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Living Atlas · Visual Consensus</title>
+<meta name="description" content="The sources behind Visual Consensus suggestions: standards, research and reference articles, gathered by a pipeline, with what each one supports and where it stops applying.">
+<meta name="theme-color" content="#0B1030">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body class="dark">
+<div class="sky" aria-hidden="true"><i></i><i></i><i></i></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="mark" href="../"><svg viewBox="0 0 44 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#FFD60A"/><circle cx="30" cy="14" r="14" fill="#fff"/><path d="M22 2.5a14 14 0 0 1 0 23 14 14 0 0 1 0-23Z" fill="#1B1B7A"/></svg><span>Visual Consensus</span></a>
+  <nav aria-label="Site"><a href="../play/">Playground</a><a href="../atlas/" aria-current="page">Atlas</a><a href="../method/">Method</a><a class="wide" href="../agent/">Use with your agent</a></nav>
+</header>
+<main id="main" class="wrap">
+  <div class="a-head">
+    <div><h1>The Living Atlas</h1></div>
+    <div><p class="lead">Where our suggestions come from. Every light is one source in the index: bright once it has been read and annotated, faint while it waits.</p><p class="fine" id="fresh" style="margin-top:10px" aria-live="polite">Loading the index.</p></div>
+  </div>
+  <div class="a-filters" role="search">
+    <input type="search" id="q" placeholder="Search titles, authors, notes" aria-label="Search the Atlas">
+    <div class="seg" role="group" aria-label="Status"><button data-status="" aria-pressed="true">All</button><button data-status="reviewed" aria-pressed="false">Reviewed</button><button data-status="candidate" aria-pressed="false">Candidates</button></div>
+  </div>
+  <div class="a-filters" id="cats" role="group" aria-label="Subject"></div>
+  <div class="a-main">
+    <div>
+      <div class="a-sky"><canvas id="sky" role="img" aria-label="The Atlas as a night sky"></canvas><div class="a-tip" id="tip" hidden></div></div>
+      <div class="a-key"><span><i></i>Reviewed: read, with a note on what it supports and its limits</span><span><i class="c"></i>Candidate: found by the pipeline, not yet read, never cited</span><span id="shown"></span></div>
+      <p class="fine" style="margin-top:8px">Prefer a list? <a href="#list">Every record is in the table below</a>, and it follows the same search and filters.</p>
+    </div>
+    <aside class="a-card" id="card" aria-live="polite" aria-label="Selected record"></aside>
+  </div>
+
+  <section class="a-sec" id="learned"><h2>What this taught us</h2><p>Suggestions in the playground that rest on a reviewed record. Where a record argues against a suggestion, it is shown as a challenge, not hidden.</p><div class="a-learn" id="learn"></div></section>
+  <section class="a-sec" id="new"><h2>What changed recently</h2><p>Written by the pipeline each time it runs.</p><ol class="a-log" id="log"></ol></section>
+  <section class="a-sec" id="list"><h2>All records</h2><p id="list-say"></p><div class="a-scroll"><table class="a-list"><thead><tr><th scope="col">Record</th><th scope="col">Kind</th><th scope="col">Status</th><th scope="col">Published</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+  <section class="a-sec" id="sources"><h2>Sources and freshness</h2><p id="sched"></p><div class="a-scroll"><table class="a-list"><thead><tr><th scope="col">Source</th><th scope="col">Last successful read</th><th scope="col">Records</th><th scope="col">Terms</th></tr></thead><tbody id="srcs"></tbody></table></div>
+  <p class="fine" style="margin-top:18px">The Atlas holds links, publication details and our own short notes. It copies no article text, images or brand assets. Nothing you do in the playground is sent here.</p></section>
+</main>
+<footer class="wrap foot"><span>Visual Consensus</span><nav aria-label="Footer"><a href="../play/">Playground</a><a href="../atlas/">Atlas</a><a href="../method/">Method</a><a href="../agent/">Use with your agent</a><a href="../method/#scope">Technical scope</a><a href="https://github.com/LeJcleSta3lESSEC/visual-consensus">Source code</a></nav></footer>
+<script type="module" src="../js/atlas.js"></script>
+</body>
+</html>

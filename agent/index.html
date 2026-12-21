@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Use with your agent · Visual Consensus</title>
+<meta name="description" content="How to use Visual Consensus with a coding agent: write a project pack, let the person choose, build from the signed agreement, and check the build.">
+<meta name="theme-color" content="#E6F0FB">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="sky" aria-hidden="true"><i></i><i></i><i></i></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="mark" href="../"><svg viewBox="0 0 44 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#FFD60A"/><circle cx="30" cy="14" r="14" fill="#fff"/><path d="M22 2.5a14 14 0 0 1 0 23 14 14 0 0 1 0-23Z" fill="#1B1B7A"/></svg><span>Visual Consensus</span></a>
+  <nav aria-label="Site"><a href="../play/">Playground</a><a href="../atlas/">Atlas</a><a href="../method/">Method</a><a class="wide" href="../agent/" aria-current="page">Use with your agent</a></nav>
+</header>
+<main id="main">
+<section class="wrap" style="padding-block:clamp(28px,5vw,72px) 0">
+  <h1 style="font-size:clamp(2.4rem,5.6vw,5rem)">Use it with your coding agent</h1>
+  <p class="lead" style="margin-top:22px">Your agent prepares the choices. You make them. The agent builds from what you signed, and a check tells you both whether it did. Everything passes between you as plain files.</p>
+  <p class="fine" style="margin-top:14px">Early version. The whole loop has been run on one project, this website, by us. Expect rough edges and tell us what breaks.</p>
+</section>
+
+<section class="band"><div class="wrap">
+  <h2>The loop</h2>
+  <ol class="steps3" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+    <li><h3>The agent writes a project pack</h3><p>One JSON file: what the page is for, which decisions are open, the options for each, and a test a finished page can pass or fail.</p></li>
+    <li><h3>You choose in the playground</h3><p>Open the pack under Project. Compare, shape, lock, undo. Sign when you’re happy and save the agreement and the session file.</p></li>
+    <li><h3>The agent builds and checks</h3><p>It builds from the agreement, runs the check on the finished page, and reports what was followed, what wasn’t, and what it couldn’t check.</p></li>
+  </ol>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Set it up</h2>
+  <div class="two">
+    <div class="prose">
+      <h3>1. Give your agent the skill</h3>
+      <p>The skill is one Markdown file with the instructions above written for an agent. Copy it into your agent’s skills folder, or paste it into the conversation.</p>
+      <p><a class="btn alt" href="SKILL.md">Open the skill file</a></p>
+      <h3>2. Ask for a pack</h3>
+      <p>Tell the agent which page you mean and what it is for. It writes the pack and validates it. Needs Node 20 or later and a copy of the <a href="https://github.com/LeJcleSta3lESSEC/visual-consensus">repository</a>; there is nothing to install.</p>
+      <pre class="code"><code>node tools/vc.mjs validate my-project.pack.json</code></pre>
+      <h3>3. Choose, sign, save</h3>
+      <p>In the <a href="../play/">playground</a>, choose Project, then “Choose a file”. The pack is read in your browser and sent nowhere. Imported packs are treated as untrusted: scripts, outside links and unsafe styles are removed before anything is drawn.</p>
+    </div>
+    <div class="prose">
+      <h3>4. Build and check</h3>
+      <p>Give the agent the agreement. When the page is built, it runs the check in a browser on the real page:</p>
+      <pre class="code"><code>const { verifyAgreement } = await import('/js/verify.js');
+const agreement = await (await fetch('/design-agreement.json')).json();
+const result = verifyAgreement(document.documentElement, agreement);
+// result.pass, result.fail, result.unknown, result.rows</code></pre>
+      <p>A condition that can’t be found is reported as “could not be checked”. It never counts as followed.</p>
+      <h3>5. Change your mind later</h3>
+      <p>Reopen the session file, change what you want, sign again. The agent compares the two agreements and changes only what moved.</p>
+      <pre class="code"><code>node tools/vc.mjs diff old-agreement.json new-agreement.json</code></pre>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>A worked example: this website</h2>
+  <p class="lead">We ran the loop on the landing page you arrived on.</p>
+  <div class="two">
+    <div class="prose">
+      <p>The agent wrote a pack with five open decisions: the headline, what the first screen shows, the buttons, how much of the Atlas appears, and where the paid service goes. The choices were then entered from the founder’s written brief by the agent standing in for them, which is why we call this a test of the mechanism and not a client result.</p>
+      <p>The check was run twice: on the page as it was before, and on the page built from the agreement.</p>
+      <dl class="path" style="margin-top:20px"><div><dt>1 of 5</dt><dd>decisions followed by the earlier page</dd></div><div><dt>5 of 5</dt><dd>followed by the page built from the agreement</dd></div></dl>
+      <p class="fine" style="margin-top:14px">The tests were written by the same agent that built the page. That shows the loop closes. It is not an independent audit.</p>
+    </div>
+    <div class="prose">
+      <h3>The files</h3>
+      <ul>
+        <li><a href="examples/landing.pack.json">The project pack</a>. Open it in the playground to make the choices yourself.</li>
+        <li><a href="examples/run/session.json">The session</a>, every step as it was recorded.</li>
+        <li><a href="examples/run/design-agreement.md">The agreement as text</a>, and <a href="examples/run/design-agreement.json">as JSON</a>.</li>
+        <li><a href="examples/run/DESIGN.md">DESIGN.md</a>, the same decisions in the format some agents read by default.</li>
+        <li><a href="examples/run/verification.json">The check results</a>, before and after.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="band scope" style="padding-top:0"><div class="wrap">
+  <h2>What is in the files</h2>
+  <dl>
+    <div><dt>Project pack</dt><dd>Goals, decisions, options, the reason for each suggestion and what it rests on, sliders, known conflicts, and a simplified template that previews the page.</dd></div>
+    <div><dt>Session</dt><dd>The ordered list of everything you did: choices, rejections, locks, slider values, notes. Replaying it always gives the same result, which is how undo works and how a session moves between computers.</dd></div>
+    <div><dt>Agreement</dt><dd>Each decision with its state, the suggestion and its basis, whether you followed it, what you ruled out, your note, and its test. Slider values with the CSS variable and where they apply. Nothing about you.</dd></div>
+  </dl>
+</div></section>
+</main>
+<footer class="wrap foot"><span>Visual Consensus</span><nav aria-label="Footer"><a href="../play/">Playground</a><a href="../atlas/">Atlas</a><a href="../method/">Method</a><a href="../agent/">Use with your agent</a><a href="../method/#scope">Technical scope</a><a href="https://github.com/LeJcleSta3lESSEC/visual-consensus">Source code</a></nav></footer>
+</body>
+</html>

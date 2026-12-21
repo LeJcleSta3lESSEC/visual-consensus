@@ -1,0 +1,8 @@
+{
+ "note": "Results of running js/verify.js (verifyAgreement) in a browser on two versions of the Visual Consensus landing page, 21 December 2026. The agreement was entered by the coding agent standing in for the founder, using the choices written in the founder's brief. The checks were written by the same agent that built the page, so this shows the mechanism working, not an independent audit.",
+ "agreement": "design-agreement.json",
+ "before": { "page": "index.html at commit 3e2ed27 (the version live on 20 December 2026)", "pass": 1, "fail": 4, "unknown": 0,
+  "rows": [["Headline", "fail", "found: Design by agreement, not assumption"], ["Proof on the first screen", "fail", "no slider frame found"], ["Next step", "fail", "no buttons under the headline"], ["The Atlas on this page", "fail", "no Atlas section found"], ["The paid service", "pass", null]] },
+ "after": { "page": "index.html on branch v0.2", "pass": 5, "fail": 0, "unknown": 0,
+  "rows": [["Headline", "pass", null], ["Proof on the first screen", "pass", null], ["Next step", "pass", null], ["The Atlas on this page", "pass", null], ["The paid service", "pass", null]] }
+}
