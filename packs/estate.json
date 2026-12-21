@@ -1,0 +1,1049 @@
+{
+ "format": "visual-consensus/pack",
+ "version": "0.2",
+ "id": "estate",
+ "revision": 1,
+ "name": "Real estate homepage",
+ "summary": "A property agency homepage. Three agencies, the same photographs, three different jobs to do.",
+ "brand": "Orsel (fictional)",
+ "renderer": "estate",
+ "objectives": [
+  {
+   "id": "leads",
+   "name": "Win enquiries",
+   "who": "A local agency that lives on valuations",
+   "line": "Turn a visitor into a qualified conversation."
+  },
+  {
+   "id": "prestige",
+   "name": "Show prestige",
+   "who": "A luxury agency with few, exceptional houses",
+   "line": "Make one house feel worth a flight."
+  },
+  {
+   "id": "discovery",
+   "name": "Help people search",
+   "who": "A marketplace with thousands of homes",
+   "line": "Get from a vague wish to a shortlist, quickly."
+  }
+ ],
+ "traits": [
+  "pace",
+  "density",
+  "push",
+  "formality"
+ ],
+ "trait_words": {
+  "pace": [
+   "slow and atmospheric",
+   "quick and direct"
+  ],
+  "density": [
+   "plenty of empty space",
+   "a lot of information at once"
+  ],
+  "push": [
+   "letting people come to you",
+   "asking for contact early"
+  ],
+  "formality": [
+   "everyday and plain",
+   "formal and composed"
+  ]
+ },
+ "basis": {
+  "measured": "Measured in a published study",
+  "advice": "Published expert advice",
+  "observed": "Seen on a live site we looked at",
+  "judgement": "Our design judgement",
+  "standard": "Published standard",
+  "research": "Published research"
+ },
+ "dimensions": [
+  {
+   "id": "opening",
+   "name": "Opening",
+   "ask": "What should people meet first?",
+   "scope": "First screen of the homepage",
+   "options": [
+    {
+     "id": "search",
+     "name": "Search first",
+     "does": "A search box over the picture",
+     "traits": [
+      1,
+      0.5,
+      0,
+      -0.3
+     ],
+     "fit": {
+      "leads": 0,
+      "prestige": -2,
+      "discovery": 2
+     },
+     "check": "The first screen contains a working search field."
+    },
+    {
+     "id": "portrait",
+     "name": "One house, full picture",
+     "does": "A single house and its name, nothing to fill in",
+     "traits": [
+      -1,
+      -1,
+      -0.5,
+      0.6
+     ],
+     "fit": {
+      "leads": -1,
+      "prestige": 2,
+      "discovery": -2
+     },
+     "check": "The first screen shows one picture and one name, with no form and no button."
+    },
+    {
+     "id": "pitch",
+     "name": "Promise and a button",
+     "does": "What the agency does for you, beside one clear action",
+     "traits": [
+      0.3,
+      0,
+      1,
+      0
+     ],
+     "fit": {
+      "leads": 2,
+      "prestige": -1,
+      "discovery": -1
+     },
+     "check": "The first screen has one sentence of promise and exactly one button."
+    },
+    {
+     "id": "map",
+     "name": "Map first",
+     "does": "Homes placed on a map with a result count",
+     "traits": [
+      0.8,
+      1,
+      -0.3,
+      -0.4
+     ],
+     "fit": {
+      "leads": -1,
+      "prestige": -2,
+      "discovery": 1
+     },
+     "check": "The first screen shows a map with more than one home on it."
+    }
+   ]
+  },
+  {
+   "id": "type",
+   "name": "Typography",
+   "ask": "Which voice fits?",
+   "scope": "Headings, site-wide",
+   "options": [
+    {
+     "id": "didone",
+     "name": "High-contrast serif",
+     "does": "Thin and thick strokes, like a fashion title",
+     "traits": [
+      -0.6,
+      -0.3,
+      -0.2,
+      1
+     ],
+     "fit": {
+      "leads": 0,
+      "prestige": 2,
+      "discovery": -1
+     },
+     "check": "Headings are set in Bodoni Moda. Text under 16px is not."
+    },
+    {
+     "id": "grotesk",
+     "name": "Plain sans",
+     "does": "Even strokes that stay readable when small",
+     "traits": [
+      0.5,
+      0.3,
+      0.2,
+      -0.5
+     ],
+     "fit": {
+      "leads": 1.5,
+      "prestige": 0,
+      "discovery": 2
+     },
+     "check": "Headings and text are set in Hanken Grotesk."
+    },
+    {
+     "id": "condensed",
+     "name": "Tall condensed",
+     "does": "Narrow, loud letters, like a poster",
+     "traits": [
+      0.3,
+      0.4,
+      0.5,
+      0.1
+     ],
+     "fit": {
+      "leads": 1,
+      "prestige": 0,
+      "discovery": 0
+     },
+     "check": "Headings are set in Sofia Sans Extra Condensed."
+    }
+   ]
+  },
+  {
+   "id": "colour",
+   "name": "Colour",
+   "ask": "What should the page feel like before you read it?",
+   "scope": "Whole site",
+   "options": [
+    {
+     "id": "gallery",
+     "name": "Gallery white",
+     "does": "White walls, black text, the pictures do the rest",
+     "traits": [
+      0.1,
+      0,
+      0,
+      0
+     ],
+     "fit": {
+      "leads": 0,
+      "prestige": 1,
+      "discovery": 1.5
+     },
+     "check": "Page ground is #FFFFFF; strong colour comes only from pictures."
+    },
+    {
+     "id": "plaster",
+     "name": "Pink plaster",
+     "does": "A warm wall colour taken from the houses",
+     "traits": [
+      -0.4,
+      -0.2,
+      -0.1,
+      0.3
+     ],
+     "fit": {
+      "leads": 0,
+      "prestige": 1,
+      "discovery": -1
+     },
+     "check": "Page ground is #EBCFC3."
+    },
+    {
+     "id": "night",
+     "name": "Night green",
+     "does": "Dark green ground with pale text",
+     "traits": [
+      -0.7,
+      -0.4,
+      -0.2,
+      0.9
+     ],
+     "fit": {
+      "leads": -1,
+      "prestige": 2,
+      "discovery": -2
+     },
+     "check": "Page ground is #10302A."
+    },
+    {
+     "id": "signal",
+     "name": "White and cobalt",
+     "does": "White page, one strong colour for every action",
+     "traits": [
+      0.7,
+      0.4,
+      0.6,
+      -0.6
+     ],
+     "fit": {
+      "leads": 2,
+      "prestige": -2,
+      "discovery": 1
+     },
+     "check": "#0B46D9 appears only on things you can press."
+    }
+   ]
+  },
+  {
+   "id": "nav",
+   "name": "Navigation",
+   "ask": "How should people get around?",
+   "scope": "Top bar, every page",
+   "options": [
+    {
+     "id": "quiet",
+     "name": "Name and a menu",
+     "does": "Only the name shows; links sit behind a menu",
+     "traits": [
+      -0.6,
+      -1,
+      -0.6,
+      0.6
+     ],
+     "fit": {
+      "leads": -1,
+      "prestige": 1,
+      "discovery": -2
+     },
+     "check": "Only the name and a labelled menu button show in the bar."
+    },
+    {
+     "id": "full",
+     "name": "Every link visible",
+     "does": "Buy, rent, sell, areas and saved homes in view",
+     "traits": [
+      0.6,
+      0.6,
+      0,
+      -0.2
+     ],
+     "fit": {
+      "leads": 0,
+      "prestige": 0,
+      "discovery": 2
+     },
+     "check": "At least five links are visible in the bar on desktop."
+    },
+    {
+     "id": "call",
+     "name": "Phone number in the bar",
+     "does": "Two links and a number you can call",
+     "traits": [
+      0.4,
+      0,
+      1,
+      -0.2
+     ],
+     "fit": {
+      "leads": 2,
+      "prestige": -1,
+      "discovery": -1
+     },
+     "check": "A telephone link is visible in the bar on every screen size."
+    }
+   ]
+  },
+  {
+   "id": "listings",
+   "name": "Homes",
+   "ask": "How many homes at once?",
+   "scope": "Homes section",
+   "options": [
+    {
+     "id": "single",
+     "name": "One at a time",
+     "does": "One wide picture per home",
+     "traits": [
+      -1,
+      -1,
+      -0.3,
+      0.6
+     ],
+     "fit": {
+      "leads": -1,
+      "prestige": 2,
+      "discovery": -2
+     },
+     "check": "Each home takes the full width."
+    },
+    {
+     "id": "pairs",
+     "name": "Two, uneven",
+     "does": "A large home beside a smaller one",
+     "traits": [
+      -0.3,
+      -0.4,
+      0,
+      0.4
+     ],
+     "fit": {
+      "leads": 0.5,
+      "prestige": 1,
+      "discovery": -1
+     },
+     "check": "Two homes share a row at clearly different sizes."
+    },
+    {
+     "id": "grid",
+     "name": "Even grid",
+     "does": "Six homes, all the same size",
+     "traits": [
+      0.5,
+      0.5,
+      0.1,
+      -0.3
+     ],
+     "fit": {
+      "leads": 1,
+      "prestige": -1,
+      "discovery": 1
+     },
+     "check": "All homes have the same size, two or more per row."
+    },
+    {
+     "id": "rows",
+     "name": "Comparison list",
+     "does": "One line per home, columns that line up",
+     "traits": [
+      1,
+      1,
+      0,
+      -0.7
+     ],
+     "fit": {
+      "leads": -1,
+      "prestige": -2,
+      "discovery": 2
+     },
+     "check": "One home per row, with figures aligned in columns."
+    }
+   ]
+  },
+  {
+   "id": "facts",
+   "name": "Facts shown",
+   "ask": "What should a home tell you before you open it?",
+   "scope": "Every home card",
+   "options": [
+    {
+     "id": "name",
+     "name": "Name and place",
+     "does": "No price, no figures",
+     "traits": [
+      -0.8,
+      -1,
+      -0.2,
+      0.9
+     ],
+     "fit": {
+      "leads": -1,
+      "prestige": 2,
+      "discovery": -2
+     },
+     "check": "A home shows its name and place, and no figures."
+    },
+    {
+     "id": "essentials",
+     "name": "Price, beds, area",
+     "does": "Three figures and nothing else",
+     "traits": [
+      0.3,
+      0.1,
+      0.2,
+      -0.1
+     ],
+     "fit": {
+      "leads": 2,
+      "prestige": 0,
+      "discovery": 1
+     },
+     "check": "Every home shows price, bedrooms and area, in that order."
+    },
+    {
+     "id": "full",
+     "name": "Full figures",
+     "does": "Adds price per m², energy rating and days listed",
+     "traits": [
+      0.8,
+      1,
+      0,
+      -0.6
+     ],
+     "fit": {
+      "leads": 0,
+      "prestige": -2,
+      "discovery": 2
+     },
+     "check": "Every home shows price, bedrooms, area, price per m², energy rating and days listed."
+    }
+   ]
+  },
+  {
+   "id": "contact",
+   "name": "Contact",
+   "ask": "When should the site ask for something?",
+   "scope": "End of the homepage",
+   "options": [
+    {
+     "id": "quiet",
+     "name": "A line at the end",
+     "does": "One sentence inviting people to write",
+     "traits": [
+      -0.7,
+      -0.6,
+      -1,
+      0.6
+     ],
+     "fit": {
+      "leads": -2,
+      "prestige": 2,
+      "discovery": 0
+     },
+     "check": "One written invitation at the end of the page, no form."
+    },
+    {
+     "id": "qualify",
+     "name": "Three quick questions",
+     "does": "Selling or buying, when, and where",
+     "traits": [
+      0,
+      0.3,
+      0.7,
+      0
+     ],
+     "fit": {
+      "leads": 2,
+      "prestige": -1,
+      "discovery": -1
+     },
+     "check": "The form asks three questions and no more before contact details."
+    },
+    {
+     "id": "bar",
+     "name": "Always-there bar",
+     "does": "Call, message or book, fixed at the bottom",
+     "traits": [
+      0.5,
+      0.1,
+      1,
+      -0.4
+     ],
+     "fit": {
+      "leads": 1,
+      "prestige": -2,
+      "discovery": -1
+     },
+     "check": "A bar with call, message and book stays at the bottom of the screen."
+    },
+    {
+     "id": "alert",
+     "name": "Save this search",
+     "does": "An email when a matching home appears",
+     "traits": [
+      0.4,
+      0.3,
+      0.1,
+      -0.3
+     ],
+     "fit": {
+      "leads": 0,
+      "prestige": -1,
+      "discovery": 2
+     },
+     "check": "A search can be saved with an email address alone."
+    }
+   ]
+  },
+  {
+   "id": "motion",
+   "name": "Motion",
+   "ask": "How much should move?",
+   "scope": "Main picture",
+   "options": [
+    {
+     "id": "still",
+     "name": "Nothing moves",
+     "does": "Pages answer at once",
+     "traits": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "fit": {
+      "leads": 1,
+      "prestige": 0,
+      "discovery": 2
+     },
+     "check": "No animation runs without being asked for."
+    },
+    {
+     "id": "drift",
+     "name": "Slow drift",
+     "does": "The main picture moves closer, very slowly",
+     "traits": [
+      -0.8,
+      -0.2,
+      -0.1,
+      0.6
+     ],
+     "fit": {
+      "leads": 0,
+      "prestige": 2,
+      "discovery": -1
+     },
+     "check": "The main picture moves slowly, and stops when reduced motion is requested."
+    },
+    {
+     "id": "fade",
+     "name": "Pictures change",
+     "does": "The main picture fades to the next room",
+     "traits": [
+      -0.3,
+      0.1,
+      0.1,
+      0.3
+     ],
+     "fit": {
+      "leads": 0,
+      "prestige": 1,
+      "discovery": -1
+     },
+     "check": "Pictures change by fading, and hold still when reduced motion is requested."
+    }
+   ]
+  }
+ ],
+ "controls": [
+  {
+   "id": "space",
+   "name": "Spacing",
+   "low": "Tighter",
+   "high": "Airier",
+   "css_var": "--sp",
+   "min": 0.6,
+   "max": 1.6,
+   "step": 0.05,
+   "default": 1,
+   "targets": [
+    "nav",
+    "listings",
+    "contact",
+    "opening"
+   ]
+  },
+  {
+   "id": "density",
+   "name": "Density",
+   "low": "Fewer, larger",
+   "high": "More per screen",
+   "css_var": "--dn",
+   "min": 0.75,
+   "max": 1.5,
+   "step": 0.05,
+   "default": 1,
+   "targets": [
+    "listings",
+    "facts",
+    "opening"
+   ]
+  },
+  {
+   "id": "scale",
+   "name": "Headline size",
+   "low": "Smaller",
+   "high": "Larger",
+   "css_var": "--ts",
+   "min": 0.7,
+   "max": 1.3,
+   "step": 0.05,
+   "default": 1,
+   "targets": [
+    "type",
+    "opening"
+   ]
+  },
+  {
+   "id": "action",
+   "name": "Button prominence",
+   "low": "Quieter",
+   "high": "Louder",
+   "css_var": "--ap",
+   "min": 0.7,
+   "max": 1.5,
+   "step": 0.05,
+   "default": 1,
+   "targets": [
+    "contact",
+    "nav",
+    "opening"
+   ]
+  }
+ ],
+ "reasons": {
+  "leads": {
+   "opening": {
+    "text": "Visitors should know what the agency does for them, and what to do next, before they browse.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "type": {
+    "text": "Forms, prices and phone numbers are small text. Even strokes keep them readable.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "colour": {
+    "text": "One strong colour, used only for actions, makes the next step easy to find.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "nav": {
+    "text": "Keeps the most valuable action in view. Purplebricks puts “Book free house valuation” in its top bar.",
+    "basis": "observed",
+    "evidence": [
+     "obs:purplebricks-home-2026-12-20"
+    ],
+    "challenged_by": []
+   },
+   "listings": {
+    "text": "Enough homes to prove the agency is active without turning the page into a catalogue.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "facts": {
+    "text": "People can rule themselves in or out before they get in touch, so fewer enquiries are wasted.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "contact": {
+    "text": "Few questions, each one useful to the agent. Nielsen Norman Group’s advice is to cut every field you can.",
+    "basis": "advice",
+    "evidence": [
+     "nng:web-form-design"
+    ],
+    "challenged_by": []
+   },
+   "motion": {
+    "text": "Movement competes with the form for attention.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   }
+  },
+  "prestige": {
+   "opening": {
+    "text": "One picture and nothing to fill in makes the house the subject. Avanlieu’s homepage opens on one full-screen house.",
+    "basis": "observed",
+    "evidence": [
+     "obs:avanlieu-home-2026-12-20"
+    ],
+    "challenged_by": []
+   },
+   "type": {
+    "text": "Thin and thick strokes carry the fashion and art-book associations a luxury house trades on.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "colour": {
+    "text": "A dark ground makes photography glow and slows the page down.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "nav": {
+    "text": "Keeps the picture clear, at a known cost. In a desktop usability study, hidden menus were used in 27% of cases and visible ones in 48%.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": [
+     "nng:hamburger-menus"
+    ]
+   },
+   "listings": {
+    "text": "Scarcity is the message. One house at a time makes each feel chosen.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "facts": {
+    "text": "Leaving out the price invites a conversation, and may lose buyers who won’t ask. The Modern House does show its prices.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": [
+     "obs:themodernhouse-home-2026-12-20"
+    ]
+   },
+   "contact": {
+    "text": "A discreet invitation fits a client who expects to be the one who calls.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "motion": {
+    "text": "A slow approach feels like arriving. It must stop for people who ask for less motion.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   }
+  },
+  "discovery": {
+   "opening": {
+    "text": "People arrive with a place in mind. Zillow’s homepage opens with a search box.",
+    "basis": "observed",
+    "evidence": [
+     "obs:zillow-home-2026-12-20"
+    ],
+    "challenged_by": []
+   },
+   "type": {
+    "text": "Dense results need letters that hold up at small sizes.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "colour": {
+    "text": "A quiet page lets many different photographs sit side by side.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "nav": {
+    "text": "Visible links get used more. In a desktop usability study, visible menus were used in 48% of cases and hidden ones in 27%.",
+    "basis": "measured",
+    "evidence": [
+     "nng:hamburger-menus"
+    ],
+    "challenged_by": []
+   },
+   "listings": {
+    "text": "Lists sort easily and take less space than cards, which suits someone working through many homes.",
+    "basis": "advice",
+    "evidence": [
+     "nng:card-view-vs-list-view"
+    ],
+    "challenged_by": []
+   },
+   "facts": {
+    "text": "Comparison breaks down when details are missing or inconsistent, so every home shows the same set.",
+    "basis": "advice",
+    "evidence": [
+     "nng:comparison-tables"
+    ],
+    "challenged_by": []
+   },
+   "contact": {
+    "text": "Most visitors aren’t ready to call. Rightmove’s homepage invites them to save homes and create alerts.",
+    "basis": "observed",
+    "evidence": [
+     "obs:rightmove-home-2026-12-20"
+    ],
+    "challenged_by": []
+   },
+   "motion": {
+    "text": "Someone scanning fifty homes shouldn’t wait for an animation.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   }
+  }
+ },
+ "evidence": {
+  "nng:hamburger-menus": {
+   "label": "Nielsen Norman Group, 2016, 179 participants",
+   "url": "https://www.nngroup.com/articles/hamburger-menus/"
+  },
+  "nng:web-form-design": {
+   "label": "Nielsen Norman Group, 2016",
+   "url": "https://www.nngroup.com/articles/web-form-design/"
+  },
+  "nng:comparison-tables": {
+   "label": "Nielsen Norman Group, 2024",
+   "url": "https://www.nngroup.com/articles/comparison-tables/"
+  },
+  "nng:card-view-vs-list-view": {
+   "label": "Nielsen Norman Group, 2025",
+   "url": "https://www.nngroup.com/videos/card-view-vs-list-view/"
+  },
+  "obs:zillow-home-2026-12-20": {
+   "label": "zillow.com, 20 December 2026",
+   "url": "https://www.zillow.com/"
+  },
+  "obs:themodernhouse-home-2026-12-20": {
+   "label": "themodernhouse.com, 20 December 2026",
+   "url": "https://www.themodernhouse.com/"
+  },
+  "obs:purplebricks-home-2026-12-20": {
+   "label": "purplebricks.co.uk, 20 December 2026",
+   "url": "https://www.purplebricks.co.uk/"
+  },
+  "obs:rightmove-home-2026-12-20": {
+   "label": "rightmove.co.uk, 20 December 2026",
+   "url": "https://www.rightmove.co.uk/"
+  },
+  "obs:avanlieu-home-2026-12-20": {
+   "label": "avanlieu.com, our own project",
+   "url": "https://avanlieu.com/"
+  }
+ },
+ "clashes": [
+  {
+   "id": "map-single",
+   "when": {
+    "opening": "map",
+    "listings": "single"
+   },
+   "text": "A map is useful when there are many homes on it. Showing one at a time leaves it with a single pin.",
+   "fix": {
+    "listings": "grid"
+   }
+  },
+  {
+   "id": "search-single",
+   "when": {
+    "opening": "search",
+    "listings": "single"
+   },
+   "text": "You open with a search, then show one home. People will wonder where the other results went.",
+   "fix": {
+    "listings": "grid"
+   }
+  },
+  {
+   "id": "rows-name",
+   "when": {
+    "listings": "rows",
+    "facts": "name"
+   },
+   "text": "A comparison list with only names has nothing to compare.",
+   "fix": {
+    "facts": "essentials"
+   }
+  },
+  {
+   "id": "didone-full",
+   "when": {
+    "type": "didone",
+    "facts": "full"
+   },
+   "text": "The thin strokes of this serif vanish at the small sizes full figures need. We hit this on Avanlieu.",
+   "fix": {
+    "facts": "essentials"
+   }
+  },
+  {
+   "id": "call-bar",
+   "when": {
+    "nav": "call",
+    "contact": "bar"
+   },
+   "text": "The phone number is in the top bar and again in the bottom bar. One of them is noise.",
+   "fix": {
+    "contact": "qualify"
+   }
+  },
+  {
+   "id": "map-drift",
+   "must": true,
+   "when": {
+    "opening": "map",
+    "motion": "drift"
+   },
+   "text": "You open with a map, so there is no main picture to move.",
+   "fix": {
+    "motion": "still"
+   }
+  },
+  {
+   "id": "map-fade",
+   "must": true,
+   "when": {
+    "opening": "map",
+    "motion": "fade"
+   },
+   "text": "You open with a map, so there is no main picture to change.",
+   "fix": {
+    "motion": "still"
+   }
+  },
+  {
+   "id": "portrait-alert",
+   "when": {
+    "opening": "portrait",
+    "contact": "alert"
+   },
+   "text": "People are asked to save a search they were never offered.",
+   "fix": {
+    "contact": "quiet"
+   }
+  }
+ ],
+ "critical": {
+  "leads": [
+   "opening",
+   "contact",
+   "facts"
+  ],
+  "prestige": [
+   "opening",
+   "listings",
+   "colour"
+  ],
+  "discovery": [
+   "opening",
+   "listings",
+   "facts",
+   "nav"
+  ]
+ },
+ "must_work": {
+  "leads": [
+   "The enquiry form sends, and confirms that it sent.",
+   "Phone numbers open the dialler on a phone.",
+   "Every field has a label and a clear error message."
+  ],
+  "prestige": [
+   "Pictures keep their proportions on every screen and load in a light version on phones.",
+   "Text over pictures stays readable.",
+   "The whole site can be used without animation."
+  ],
+  "discovery": [
+   "Search, filters and sorting keep their state when someone goes back.",
+   "An empty result says how to widen the search.",
+   "Every home has its own address that can be shared."
+  ]
+ },
+ "tokens": {
+  "type": {
+   "didone": {
+    "display": "Bodoni Moda",
+    "text": "Hanken Grotesk"
+   },
+   "grotesk": {
+    "display": "Hanken Grotesk",
+    "text": "Hanken Grotesk"
+   },
+   "condensed": {
+    "display": "Sofia Sans Extra Condensed",
+    "text": "Hanken Grotesk"
+   }
+  },
+  "colour": {
+   "gallery": {
+    "ground": "#FFFFFF",
+    "text": "#111111",
+    "action": "#111111",
+    "onAction": "#FFFFFF"
+   },
+   "plaster": {
+    "ground": "#EBCFC3",
+    "text": "#3A1712",
+    "action": "#7A2A1D",
+    "onAction": "#FFFFFF"
+   },
+   "night": {
+    "ground": "#10302A",
+    "text": "#EAF0E4",
+    "action": "#E7C98B",
+    "onAction": "#10302A"
+   },
+   "signal": {
+    "ground": "#FFFFFF",
+    "text": "#10203F",
+    "action": "#0B46D9",
+    "onAction": "#FFFFFF"
+   }
+  }
+ }
+}
