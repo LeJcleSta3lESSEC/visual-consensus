@@ -85,10 +85,24 @@ export function validatePack(p, { builtin = false } = {}) {
     const t = p.template;
     if (!t || typeof t.html !== 'string' || typeof t.css !== 'string') bad('template', 'needs "html" and "css" strings');
     else if (JSON.stringify(t).length > 400_000) bad('template', 'is larger than 400 KB');
+    else {
+      const m = cssProblem(t.css); if (m) bad('template.css', `may not load or run anything (found "${m}")`);
+      for (const [k, v] of Object.entries(t.slots || {})) if (!isId(k) || typeof v !== 'string') bad(`template.slots.${k}`, 'must be a named piece of HTML');
+    }
+    dims.forEach((d, i) => (d.options || []).forEach((o, j) => {
+      const at = `dimensions[${i}].options[${j}]`, a = o.apply || {};
+      for (const [k, v] of Object.entries(a.attrs || {})) if (!/^data-[a-z0-9-]{1,40}$/.test(k) || typeof v !== 'string' || v.length > 80) bad(`${at}.apply.attrs`, `"${k}" must be a short data- attribute`);
+      for (const [k, v] of Object.entries(a.vars || {})) if (!/^--[a-z][a-z0-9-]{0,30}$/.test(k) || typeof v !== 'string' || v.length > 120 || /[;{}<>]/.test(v) || cssProblem(v)) bad(`${at}.apply.vars`, `"${k}" must be a plain CSS value`);
+      for (const [k, v] of Object.entries(a.slots || {})) if (!isId(k) || typeof v !== 'string') bad(`${at}.apply.slots`, `"${k}" must be a named piece of HTML`);
+      if (!Array.isArray(o.tests) || !o.tests.length || !o.tests.every(c => c && typeof c === 'object' && isStr(c.selector, 200))) bad(at, 'needs "tests": at least one machine check with a selector, so the build can be verified');
+    }));
   }
   if (JSON.stringify(p).length > 2_000_000) bad('pack', 'is larger than 2 MB');
   return e;
 }
+
+// Pack CSS may style its own sketch and nothing else: no loading, no escapes that could hide a load.
+export const cssProblem = css => (/@import|@font-face|@namespace|url\s*\(|image-set\s*\(|expression\s*\(|javascript:|behavior\s*:|-moz-binding|<\s*\/?\s*style|\\/i.exec(String(css)) || [null])[0];
 
 /* ---------- sessions ---------- */
 

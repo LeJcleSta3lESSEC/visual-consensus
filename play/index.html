@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Playground · Visual Consensus</title>
+<meta name="description" content="Compare designs, select any part, try alternatives, then sign an agreement your coding agent can build from.">
+<meta name="theme-color" content="#E6F0FB">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/mock.css">
+</head>
+<body>
+<div class="sky" aria-hidden="true"><i></i><i></i><i></i></div>
+<a class="skip" href="#stage">Skip to the design</a>
+<header class="bar">
+  <a class="mark" href="../"><svg viewBox="0 0 44 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#FFD60A"/><circle cx="30" cy="14" r="14" fill="#fff"/><path d="M22 2.5a14 14 0 0 1 0 23 14 14 0 0 1 0-23Z" fill="#1B1B7A"/></svg><span>Visual Consensus</span></a>
+  <nav aria-label="Site"><a href="./" aria-current="page">Playground</a><a href="../atlas/">Atlas</a><a class="wide" href="../method/">Method</a><a class="wide" href="../agent/">Use with your agent</a></nav>
+</header>
+<main class="play">
+  <h1 class="skip">Playground</h1>
+  <div class="deck">
+    <button class="small" id="proj" aria-haspopup="dialog">Project: <b id="proj-name">…</b></button>
+    <fieldset class="seg" id="goal" aria-label="The website has to"></fieldset>
+    <span class="grow"></span>
+    <div class="seg" id="steps" role="tablist" aria-label="Where you are"><button role="tab" data-step="compare">Compare</button><button role="tab" data-step="shape">Shape</button><button role="tab" data-step="agree">Agree</button></div>
+    <button class="icon" id="undo" aria-label="Undo" title="Undo (Ctrl+Z)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3"/></svg></button>
+    <button class="icon" id="redo" aria-label="Redo" title="Redo (Ctrl+Shift+Z)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 14 5-5-5-5M20 9H10a6 6 0 0 0 0 12h3"/></svg></button>
+  </div>
+  <div id="rail" class="rail" role="group" aria-label="The decisions and where each one stands"></div>
+  <p id="say" class="say" aria-live="polite"></p>
+  <div id="stage"><noscript><p>The playground needs JavaScript.</p></noscript></div>
+  <p class="fine" style="margin-top:36px">Everything here runs in your browser. No AI model is called and nothing you choose is sent anywhere. The example businesses are fictional. <a href="../method/#scope">Technical scope</a></p>
+</main>
+<dialog id="dlg" aria-labelledby="dlg-h"></dialog>
+<script type="module" src="../js/play.js"></script>
+</body>
+</html>
