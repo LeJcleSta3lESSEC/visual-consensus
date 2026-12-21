@@ -216,7 +216,6 @@ dialog::backdrop { background: rgb(11 16 48 / .45); backdrop-filter: blur(3px); 
   .hero, .night, .two, .shape, .settle, .signed { grid-template-columns: minmax(0, 1fr); }
   .steps3, .scope dl { grid-template-columns: 1fr; }
   .panel { position: static; max-height: none; }
-  .bar nav a.wide { display: none; }
 }
 @media (max-width: 640px) {
   .duo { grid-template-columns: minmax(0, 1fr); }
@@ -260,3 +259,11 @@ body.dark .btn.alt { background: #1A2259; color: #fff; }
 .a-log { list-style: none; display: grid; gap: 10px; margin-top: 18px; } .a-log li { display: grid; grid-template-columns: 9.5em 1fr; gap: 14px; } .a-log time { color: var(--soft); font-variant-numeric: tabular-nums; }
 .a-learn { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; margin-top: 20px; } .a-learn article { background: rgb(255 255 255 / .06); border: 1px solid var(--line); border-radius: 18px; padding: 18px; display: grid; gap: 8px; align-content: start; } .a-learn h3 { color: #fff; font-size: 1.05rem; } .a-learn p { font-size: .97rem; }
 @media (max-width: 900px) { .a-head, .a-main { grid-template-columns: 1fr; } .a-card { position: static; max-height: none; } .a-log li { grid-template-columns: 1fr; gap: 0; } }
+
+/* Small screens keep all four destinations; the long label shortens. */
+.bar nav .s { display: none; }
+@media (max-width: 900px) { .bar nav .l { display: none; } .bar nav .s { display: inline; } }
+@media (max-width: 640px) { .bar { gap: 8px; } .bar nav { gap: 14px; font-size: .97rem; } .seg small { display: none; } .mark span { display: none; } }
+@media (max-width: 380px) { .bar nav { gap: 10px; font-size: .92rem; } }
+body.dark .seg { background: rgb(255 255 255 / .08); } body.dark .seg button { color: #fff; }
+body.dark .seg button[aria-pressed=true] { background: #fff; color: #0B1030; }

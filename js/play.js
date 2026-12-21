@@ -370,7 +370,7 @@ dlg.addEventListener('click', async e => {
 });
 dlg.addEventListener('change', e => { if ('import' in e.target.dataset && e.target.files[0]) importFile(e.target.files[0]); });
 document.addEventListener('keydown', e => {
-  if (dlg.open || e.target.matches('input, select, textarea, [contenteditable]')) return;
+  if (dlg.open || e.target.matches?.('input, select, textarea, [contenteditable]')) return;
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z') { e.preventDefault(); return undoRedo(e.shiftKey); }
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'y') { e.preventDefault(); return undoRedo(true); }
   if (step !== 'compare' || e.metaKey || e.ctrlKey || e.altKey || !pair) return;

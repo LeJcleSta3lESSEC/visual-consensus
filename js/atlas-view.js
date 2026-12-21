@@ -5,12 +5,12 @@
 const hash = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619); return (h >>> 0) / 4294967296; };
 const TAU = Math.PI * 2;
 
-export function layout(index) {
+export function layout(index, narrow = false) {
   const cats = index.categories.filter(c => index.records.some(r => r.categories?.[0] === c.id || r.categories?.includes(c.id)));
-  const n = cats.length, cols = n > 6 ? 4 : n > 3 ? 3 : Math.max(n, 1), rows = Math.ceil(n / cols);
+  const n = cats.length, cols = narrow ? Math.min(2, Math.max(n, 1)) : n > 6 ? 4 : n > 3 ? 3 : Math.max(n, 1), rows = Math.ceil(n / cols);
   const centre = {}, count = {};
   cats.forEach((c, i) => {
-    const col = i % cols, row = Math.floor(i / cols), odd = row % 2 ? .5 : 0;
+    const col = i % cols, row = Math.floor(i / cols), odd = !narrow && row % 2 ? .5 : 0;
     centre[c.id] = { x: (col + .5 + odd * .6) / (cols + .3), y: (row + .5) / rows * .86 + .07 + (hash(c.id) - .5) * .06, name: c.name };
   });
   const stars = index.records.filter(r => r.status !== 'rejected').map(r => {
@@ -22,11 +22,11 @@ export function layout(index) {
 }
 
 export function mount(canvas, index, { onPick, onHover, labels = true, still = false } = {}) {
-  const ctx = canvas.getContext('2d'), { centre, stars } = layout(index);
+  const ctx = canvas.getContext('2d'); let narrow = canvas.getBoundingClientRect().width < 560, { centre, stars } = layout(index, narrow);
   const calm = still || matchMedia('(prefers-reduced-motion: reduce)').matches;
   let W = 0, H = 0, dpr = 1, match = () => true, selected = null, hover = null, raf = 0, links = [];
   const pos = (s, t) => ({ x: (s.x + (calm ? 0 : Math.sin(t / 9000 + s.phase) * .004)) * W, y: (s.y + (calm ? 0 : Math.cos(t / 11000 + s.phase) * .004)) * H });
-  function size() { const b = canvas.getBoundingClientRect(); dpr = Math.min(devicePixelRatio || 1, 2); W = b.width; H = b.height; canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr); draw(performance.now()); }
+  function size() { const b = canvas.getBoundingClientRect(); dpr = Math.min(devicePixelRatio || 1, 2); W = b.width; H = b.height; if ((W < 560) !== narrow) { narrow = W < 560; ({ centre, stars } = layout(index, narrow)); } canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr); draw(performance.now()); }
   function draw(t) {
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
     const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#0B1030'); g.addColorStop(1, '#141B4D'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
@@ -54,7 +54,7 @@ export function mount(canvas, index, { onPick, onHover, labels = true, still = f
       ctx.globalAlpha = 1;
     }
     if (labels) { ctx.font = `500 ${Math.max(12, Math.min(15, W / 70))}px 'Anek Latin', system-ui, sans-serif`; ctx.textAlign = 'center'; ctx.fillStyle = 'rgba(214,224,255,.82)';
-      for (const [id, c] of Object.entries(centre)) { const r = unit * (.2 + Math.min(stars.filter(s => s.cat === id).length, 20) * .006); ctx.fillText(c.name, c.x * W, Math.min(H - 8, c.y * H + r * .72 + 14)); } }
+      for (const [id, c] of Object.entries(centre)) { const r = unit * (.2 + Math.min(stars.filter(s => s.cat === id).length, 20) * .006); const tw = ctx.measureText(c.name).width / 2 + 8; ctx.fillText(c.name, Math.max(tw, Math.min(W - tw, c.x * W)), Math.min(H - 8, c.y * H + r * (narrow ? .5 : .72) + 14)); } }
     if (!calm) raf = requestAnimationFrame(draw);
   }
   const at = e => { const b = canvas.getBoundingClientRect(), x = e.clientX - b.left, y = e.clientY - b.top, t = performance.now(); let best = null, bd = 18 * 18;

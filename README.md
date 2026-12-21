@@ -1,71 +1,47 @@
 # Visual Consensus
 
-**Design by agreement, not assumption.**
+**Show your AI what you mean.** Design by agreement, not assumption.
 
-AI coding agents build websites quickly and make design decisions nobody approved. Visual Consensus settles those decisions first. You compare working designs, it learns what you prefer, and your coding agent gets a signed, checkable agreement to build from.
+AI coding agents build websites quickly and make design decisions nobody approved. Visual Consensus settles those decisions first: you choose between real designs, it writes down what you agreed, and a check tells you whether the build followed it.
 
-**Try a session:** https://lejclesta3lessec.github.io/visual-consensus/
+Live demo: https://lejclesta3lessec.github.io/visual-consensus/
 
-## What it does
+## What is here
 
-**Agree.** Adaptive paired comparisons, verdicts and notes on single elements, and warnings when choices conflict with each other or with the business goal. The result exports as text or JSON.
+| Page | What it is |
+|---|---|
+| `index.html` | Landing page with a live proof and the Atlas teaser |
+| `play/` | The playground: Compare, Shape (design and experience modes), Agree |
+| `atlas/` | The Living Atlas: the sources behind the suggestions, drawn from `atlas/data/index.json` |
+| `method/` | The method, the Avanlieu origin, the offer, technical scope |
+| `agent/` | Using it with a coding agent: skill file, worked example, file formats |
 
-**Know.** Recommendations that depend on the goal. The real estate layer covers 3 goals, 8 decisions and 28 options, and every recommendation states its reason and what that reason rests on.
-
-**Fix.** A check that reads a rendered page (elements, computed styles, layout) and names each decision that wasn't followed. Automated correction is the direction for this layer.
-
-## The agreement
-
-Each decision records what was chosen, why, what was ruled out, any note, and how to check it:
-
-```json
-{
-  "id": "nav",
-  "choice": "full",
-  "label": "Every link visible",
-  "state": "agreed",
-  "reason": "Visible links get used more. …",
-  "basis": "Measured in a published study",
-  "rejected": ["Name and a menu"],
-  "note": null,
-  "check": "At least five links are visible in the bar on desktop."
-}
-```
-
-The full file also carries the objective, exact fonts and colours, tensions the client accepted, and what must keep working.
-
-## Technical scope
-
-- The session is a static site: a small preference model and hand-written rules in the browser. It makes no AI model calls and has no dependencies, build step or tracking.
-- Knowledge is hand-written for one industry. Alternatives come from 28 prepared options.
-- The coding agent in the final check is simulated by a script. The inspection is real, but reads only pages the demo generates. Inspecting other websites and automated correction aren't implemented.
-- The effect on design outcomes hasn't been measured. A pilot will compare it with plain prompting.
-
-## Code
-
-- `js/knowledge.js`: decisions, options, goals, the reason and basis for each recommendation, and conflict rules.
-- `js/engine.js`: the preference model, pair selection, conflicts and the exported agreement.
-- `js/mock.js`: draws a website from any set of decisions, and reads the decisions back from a rendered page.
-- `js/app.js`: the session interface.
+Static files, vanilla ES modules, no build step, no dependencies, no network calls from the pages except to their own JSON.
 
 ## Run and test
 
 ```
-npm start        # serves http://localhost:4173 (needs Python)
-npm test         # engine tests (needs Node 20 or later)
+npm start                              # serves on http://localhost:4173
+npm test                               # engine and Atlas pipeline tests (Node 20+)
 ```
 
-Two browser tests run from the console of the served page:
+Browser tests need a real layout engine. With the server running, open `/play/` and run in the console:
 
 ```js
-(await import('/tests/run-session.js')).default()      // plays whole sessions by clicking
-(await import('/tests/inspect-browser.js')).default()  // draws random designs and reads them back
+(await import('/tests/browser.js')).run()
 ```
 
-## Deploy
+## Main pieces
 
-Every push to `main` is published by GitHub Pages from the root of the repository. Any static host works the same way: serve this folder as it is.
+- `js/engine.js`: pure logic. Packs are validated, sessions are lists of events, state is a replay of them. Agreements, Markdown, DESIGN.md and session files are produced here.
+- `packs/`: built-in project packs (`estate`, `shop`) and their catalogue.
+- `js/render.js`, `js/render-estate.js`: draw a design from a pack. Imported packs go through an allow-list sanitiser and a shadow root; they cannot run scripts or load outside resources.
+- `js/verify.js`: checks a rendered page against an agreement. Pass, fail or unknown; a missing element never passes.
+- `tools/vc.mjs`: command-line companion for agents (`validate`, `agreement`, `diff`).
+- `tools/atlas/`: the Atlas ingestion pipeline. `node tools/atlas/ingest.mjs` refreshes `atlas/data/`. See its README for sources, terms and the prepared (not enabled) schedule.
 
-## Credits
+## Honest scope
 
-Fonts are under the SIL Open Font License (see `assets/fonts`): Anek Latin, Bodoni Moda, Hanken Grotesk and Sofia Sans Extra Condensed. The pictures are computer-generated and belong to Avanlieu; they aren't licensed for reuse. The agency and homes in the demo are fictional.
+The preference model is a small statistical model with hand-written rules. Options are prepared per pack, not generated. The Atlas pipeline is run by hand; its first reviews were written with an AI agent and await a human reading. The effect on design outcomes has not been measured. The example businesses are fictional.
+
+Fonts are under the SIL Open Font License (see `assets/fonts`).
