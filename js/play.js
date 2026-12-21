@@ -95,7 +95,7 @@ function render() {
   $(`#goal [value="${st.objective}"]`).checked = true;
   $('#undo').disabled = !E.canUndo(session); $('#redo').disabled = !E.canRedo(session);
   $$('#steps button').forEach(b => b.setAttribute('aria-selected', b.dataset.step === step));
-  stage.classList.remove('stage'); void stage.offsetWidth; stage.classList.add('stage');
+  if (stage.dataset.step !== step) { stage.dataset.step = step; stage.classList.remove('stage'); void stage.offsetWidth; stage.classList.add('stage'); }
   ({ compare: drawCompare, shape: drawShape, agree: drawAgree })[step]();
   drawRail();
   if (inside && focusKey) $(`[data-key="${focusKey}"]`, stage)?.focus({ preventScroll: true });

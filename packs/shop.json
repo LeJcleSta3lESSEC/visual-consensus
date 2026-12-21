@@ -1,0 +1,1066 @@
+{
+ "format": "visual-consensus/pack",
+ "version": "0.2",
+ "id": "shop",
+ "revision": 1,
+ "name": "Furniture product page",
+ "summary": "A product page for one chair. A shop that wants orders, a young brand that wants to be remembered, and an expensive piece people research.",
+ "brand": "Halden (fictional)",
+ "renderer": "template",
+ "objectives": [
+  {
+   "id": "purchase",
+   "name": "Sell the product",
+   "who": "A design shop with steady traffic that wants more completed orders",
+   "line": "Make the next step obvious."
+  },
+  {
+   "id": "desire",
+   "name": "Build desire",
+   "who": "A young brand that has to be remembered before it is compared",
+   "line": "Make the object unforgettable."
+  },
+  {
+   "id": "certainty",
+   "name": "Answer every doubt",
+   "who": "An expensive piece that people research for weeks",
+   "line": "Leave no question unanswered."
+  }
+ ],
+ "traits": [
+  "pace",
+  "density",
+  "push",
+  "formality"
+ ],
+ "trait_words": {
+  "pace": [
+   "slow and atmospheric",
+   "quick and direct"
+  ],
+  "density": [
+   "plenty of empty space",
+   "a lot of information at once"
+  ],
+  "push": [
+   "letting people come to you",
+   "asking for the sale early"
+  ],
+  "formality": [
+   "everyday and plain",
+   "formal and composed"
+  ]
+ },
+ "basis": {
+  "measured": "Measured in a published study",
+  "research": "Published research",
+  "standard": "Published standard",
+  "advice": "Published expert advice",
+  "observed": "Seen on a live site we looked at",
+  "judgement": "Our design judgement"
+ },
+ "dimensions": [
+  {
+   "id": "gallery",
+   "name": "Pictures",
+   "ask": "How should the product be shown?",
+   "scope": "Product pictures",
+   "options": [
+    {
+     "id": "single",
+     "name": "One large picture",
+     "does": "A single image fills the picture area",
+     "traits": [
+      -0.8,
+      -0.8,
+      -0.2,
+      0.6
+     ],
+     "fit": {
+      "purchase": 0,
+      "desire": 2,
+      "certainty": -1
+     },
+     "check": "The picture area shows exactly one image.",
+     "tests": [
+      {
+       "selector": ".gal img",
+       "count": {
+        "is": 1
+       }
+      }
+     ],
+     "apply": {
+      "slots": {
+       "gallery": "<div class=\"g1\"><img src=\"assets/img/shop/chair-front.svg\" alt=\"The chair from the front\"></div>"
+      }
+     }
+    },
+    {
+     "id": "grid",
+     "name": "Four at once",
+     "does": "Front, side, detail and in a room, all visible",
+     "traits": [
+      0.6,
+      0.9,
+      0,
+      -0.4
+     ],
+     "fit": {
+      "purchase": 1,
+      "desire": -1,
+      "certainty": 2
+     },
+     "check": "Four pictures are visible together, including one of the product in a room.",
+     "tests": [
+      {
+       "selector": ".gal .grid img",
+       "count": {
+        "is": 4
+       }
+      }
+     ],
+     "apply": {
+      "slots": {
+       "gallery": "<div class=\"grid\"><img src=\"assets/img/shop/chair-front.svg\" alt=\"The chair from the front\"><img src=\"assets/img/shop/chair-side.svg\" alt=\"The chair from the side\"><img src=\"assets/img/shop/chair-detail.svg\" alt=\"The woven paper-cord seat, close up\"><img src=\"assets/img/shop/chair-room.svg\" alt=\"The chair in a room, beside a window and a lamp\"></div>"
+      }
+     }
+    },
+    {
+     "id": "strip",
+     "name": "One large, with thumbnails",
+     "does": "A main picture and three smaller ones to switch between",
+     "traits": [
+      0.3,
+      0.3,
+      0.2,
+      0
+     ],
+     "fit": {
+      "purchase": 2,
+      "desire": 0,
+      "certainty": 1
+     },
+     "check": "One main picture with at least three thumbnails that switch it.",
+     "tests": [
+      {
+       "selector": ".gal .thumbs button",
+       "count": {
+        "min": 3
+       }
+      },
+      {
+       "selector": ".gal .big",
+       "exists": true
+      }
+     ],
+     "apply": {
+      "slots": {
+       "gallery": "<div class=\"big\"><img src=\"assets/img/shop/chair-front.svg\" alt=\"The chair from the front\"><img src=\"assets/img/shop/chair-side.svg\" alt=\"The chair from the side\"><img src=\"assets/img/shop/chair-room.svg\" alt=\"The chair in a room, beside a window and a lamp\"></div><div class=\"thumbs\"><button data-act=\"choose\" data-group=\"view\" data-value=\"1\" aria-pressed=\"true\" aria-label=\"Front\"><img src=\"assets/img/shop/chair-front.svg\" alt=\"The chair from the front\"></button><button data-act=\"choose\" data-group=\"view\" data-value=\"2\" aria-pressed=\"false\" aria-label=\"Side\"><img src=\"assets/img/shop/chair-side.svg\" alt=\"The chair from the side\"></button><button data-act=\"choose\" data-group=\"view\" data-value=\"3\" aria-pressed=\"false\" aria-label=\"In a room\"><img src=\"assets/img/shop/chair-room.svg\" alt=\"The chair in a room, beside a window and a lamp\"></button></div>"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "info",
+   "name": "What comes first",
+   "ask": "What should people read first?",
+   "scope": "Product information column",
+   "options": [
+    {
+     "id": "price",
+     "name": "Price and buying",
+     "does": "Price, finish and the button, then the story",
+     "traits": [
+      0.7,
+      0.2,
+      0.8,
+      -0.3
+     ],
+     "fit": {
+      "purchase": 2,
+      "desire": -1,
+      "certainty": 0
+     },
+     "check": "Price and the buy action come before the story and the specifications.",
+     "tests": [
+      {
+       "selector": ".pricebox",
+       "style": {
+        "prop": "order",
+        "is": "1"
+       }
+      }
+     ],
+     "apply": {
+      "attrs": {
+       "data-info": "price"
+      }
+     }
+    },
+    {
+     "id": "story",
+     "name": "The story",
+     "does": "Why the piece exists, then the price",
+     "traits": [
+      -0.9,
+      -0.4,
+      -0.6,
+      0.6
+     ],
+     "fit": {
+      "purchase": -1,
+      "desire": 2,
+      "certainty": -1
+     },
+     "check": "The story comes before the price.",
+     "tests": [
+      {
+       "selector": ".story",
+       "style": {
+        "prop": "order",
+        "is": "1"
+       }
+      }
+     ],
+     "apply": {
+      "attrs": {
+       "data-info": "story"
+      }
+     }
+    },
+    {
+     "id": "specs",
+     "name": "Measurements",
+     "does": "Dimensions and materials, then the price",
+     "traits": [
+      0.4,
+      0.9,
+      0,
+      -0.2
+     ],
+     "fit": {
+      "purchase": 0,
+      "desire": -2,
+      "certainty": 2
+     },
+     "check": "Dimensions and materials come before the price.",
+     "tests": [
+      {
+       "selector": ".specs",
+       "style": {
+        "prop": "order",
+        "is": "1"
+       }
+      }
+     ],
+     "apply": {
+      "attrs": {
+       "data-info": "specs"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "action",
+   "name": "Buy action",
+   "ask": "How loudly should the page ask?",
+   "scope": "Price block and page bottom",
+   "options": [
+    {
+     "id": "inline",
+     "name": "One button by the price",
+     "does": "A single button next to the price",
+     "traits": [
+      0.2,
+      0,
+      0.4,
+      0
+     ],
+     "fit": {
+      "purchase": 1,
+      "desire": 0,
+      "certainty": 2
+     },
+     "check": "Exactly one buy button, placed with the price, and no fixed bar.",
+     "tests": [
+      {
+       "selector": ".buy-btn",
+       "count": {
+        "is": 1
+       }
+      },
+      {
+       "selector": ".sticky",
+       "exists": false
+      }
+     ],
+     "apply": {
+      "slots": {
+       "buy": "<button class=\"buy-btn\" data-act=\"add\">Add to bag</button>",
+       "sticky": ""
+      }
+     }
+    },
+    {
+     "id": "sticky",
+     "name": "Always in view",
+     "does": "The button by the price, and a bar that stays at the bottom",
+     "traits": [
+      0.7,
+      0.3,
+      1,
+      -0.5
+     ],
+     "fit": {
+      "purchase": 2,
+      "desire": -2,
+      "certainty": 0
+     },
+     "check": "A bar with the product name, price and buy button stays at the bottom of the screen.",
+     "tests": [
+      {
+       "selector": ".sticky .buy-btn",
+       "exists": true
+      }
+     ],
+     "apply": {
+      "slots": {
+       "buy": "<button class=\"buy-btn\" data-act=\"add\">Add to bag</button>",
+       "sticky": "<div class=\"sticky\"><span>Fold lounge chair · €1,480</span><button class=\"buy-btn\" data-act=\"add\">Add to bag</button></div>"
+      }
+     }
+    },
+    {
+     "id": "quiet",
+     "name": "A quiet link",
+     "does": "A text link instead of a button",
+     "traits": [
+      -0.7,
+      -0.5,
+      -1,
+      0.7
+     ],
+     "fit": {
+      "purchase": -2,
+      "desire": 2,
+      "certainty": -1
+     },
+     "check": "The buy action is a text link; there is no filled button and no fixed bar.",
+     "tests": [
+      {
+       "selector": ".buy-link",
+       "exists": true
+      },
+      {
+       "selector": ".buy-btn",
+       "exists": false
+      }
+     ],
+     "apply": {
+      "slots": {
+       "buy": "<a href=\"#\" class=\"buy-link\" data-act=\"add\">Add to bag</a>",
+       "sticky": ""
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "delivery",
+   "name": "Delivery and returns",
+   "ask": "When should people learn what delivery costs?",
+   "scope": "Next to the buy action",
+   "options": [
+    {
+     "id": "upfront",
+     "name": "Stated beside the button",
+     "does": "Time, cost and returns in three lines",
+     "traits": [
+      0.5,
+      0.6,
+      0.3,
+      -0.3
+     ],
+     "fit": {
+      "purchase": 2,
+      "desire": -1,
+      "certainty": 2
+     },
+     "check": "Delivery time, delivery cost and the return period are readable without opening anything.",
+     "tests": [
+      {
+       "selector": ".dl li",
+       "count": {
+        "min": 3
+       }
+      }
+     ],
+     "apply": {
+      "slots": {
+       "delivery": "<ul class=\"dl\"><li>Delivered in 2 to 3 weeks</li><li>Delivery €60, carried to the room you choose</li><li>30 days to send it back</li></ul>"
+      }
+     }
+    },
+    {
+     "id": "fold",
+     "name": "One tap away",
+     "does": "A closed section that opens in place",
+     "traits": [
+      0,
+      -0.2,
+      0,
+      0.1
+     ],
+     "fit": {
+      "purchase": 1,
+      "desire": 1.5,
+      "certainty": 1
+     },
+     "check": "Delivery and returns open in place from a labelled control beside the buy action.",
+     "tests": [
+      {
+       "selector": ".dl-fold summary",
+       "exists": true
+      }
+     ],
+     "apply": {
+      "slots": {
+       "delivery": "<details class=\"dl-fold\"><summary>Delivery and returns</summary><p>Delivered in 2 to 3 weeks. Delivery is €60, carried to the room you choose. You have 30 days to send it back.</p></details>"
+      }
+     }
+    },
+    {
+     "id": "link",
+     "name": "On another page",
+     "does": "A link to the delivery policy",
+     "traits": [
+      -0.5,
+      -0.7,
+      -0.3,
+      0.4
+     ],
+     "fit": {
+      "purchase": -1,
+      "desire": 1,
+      "certainty": -2
+     },
+     "check": "A link to the delivery and returns policy sits beside the buy action.",
+     "tests": [
+      {
+       "selector": ".dl-link",
+       "exists": true
+      }
+     ],
+     "apply": {
+      "slots": {
+       "delivery": "<a href=\"#\" class=\"dl-link\">Delivery and returns</a>"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "type",
+   "name": "Typography",
+   "ask": "Which voice fits the brand?",
+   "scope": "Product title and brand name",
+   "options": [
+    {
+     "id": "serif",
+     "name": "High-contrast serif",
+     "does": "Thin and thick strokes, like a magazine title",
+     "traits": [
+      -0.6,
+      -0.3,
+      -0.2,
+      1
+     ],
+     "fit": {
+      "purchase": 0,
+      "desire": 2,
+      "certainty": 0
+     },
+     "check": "The product title is set in Bodoni Moda.",
+     "tests": [
+      {
+       "selector": ".ttl",
+       "style": {
+        "prop": "font-family",
+        "includes": "Bodoni Moda"
+       }
+      }
+     ],
+     "apply": {
+      "attrs": {
+       "data-type": "serif"
+      },
+      "vars": {
+       "--fd": "'Bodoni Moda'"
+      }
+     }
+    },
+    {
+     "id": "sans",
+     "name": "Plain sans",
+     "does": "Even strokes that stay readable when small",
+     "traits": [
+      0.5,
+      0.3,
+      0.2,
+      -0.5
+     ],
+     "fit": {
+      "purchase": 2,
+      "desire": 0,
+      "certainty": 2
+     },
+     "check": "The product title is set in Hanken Grotesk.",
+     "tests": [
+      {
+       "selector": ".ttl",
+       "style": {
+        "prop": "font-family",
+        "includes": "Hanken Grotesk"
+       }
+      }
+     ],
+     "apply": {
+      "attrs": {
+       "data-type": "sans"
+      },
+      "vars": {
+       "--fd": "'Hanken Grotesk'"
+      }
+     }
+    },
+    {
+     "id": "condensed",
+     "name": "Tall condensed",
+     "does": "Narrow, loud letters, like a poster",
+     "traits": [
+      0.3,
+      0.4,
+      0.5,
+      0.1
+     ],
+     "fit": {
+      "purchase": 1,
+      "desire": 1,
+      "certainty": -1
+     },
+     "check": "The product title is set in Sofia Sans Extra Condensed.",
+     "tests": [
+      {
+       "selector": ".ttl",
+       "style": {
+        "prop": "font-family",
+        "includes": "Sofia Sans Extra Condensed"
+       }
+      }
+     ],
+     "apply": {
+      "attrs": {
+       "data-type": "condensed"
+      },
+      "vars": {
+       "--fd": "'Sofia Sans Extra Condensed'"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "colour",
+   "name": "Colour",
+   "ask": "What should the page feel like before you read it?",
+   "scope": "Whole page",
+   "options": [
+    {
+     "id": "white",
+     "name": "White and green",
+     "does": "White page, one green for every action",
+     "traits": [
+      0.4,
+      0.2,
+      0.3,
+      -0.4
+     ],
+     "fit": {
+      "purchase": 2,
+      "desire": -1,
+      "certainty": 1
+     },
+     "check": "Page ground is #FFFFFF and the action colour is #1F5A3A.",
+     "tests": [
+      {
+       "selector": ":root",
+       "style": {
+        "prop": "background-color",
+        "is": "#FFFFFF"
+       }
+      }
+     ],
+     "apply": {
+      "vars": {
+       "--g": "#FFFFFF",
+       "--t": "#151515",
+       "--a": "#1F5A3A",
+       "--oa": "#FFFFFF"
+      }
+     }
+    },
+    {
+     "id": "paper",
+     "name": "Warm paper",
+     "does": "Off-white ground, dark brown text",
+     "traits": [
+      -0.3,
+      -0.1,
+      -0.1,
+      0.4
+     ],
+     "fit": {
+      "purchase": 0,
+      "desire": 1,
+      "certainty": 2
+     },
+     "check": "Page ground is #F6F1E7.",
+     "tests": [
+      {
+       "selector": ":root",
+       "style": {
+        "prop": "background-color",
+        "is": "#F6F1E7"
+       }
+      }
+     ],
+     "apply": {
+      "vars": {
+       "--g": "#F6F1E7",
+       "--t": "#1E1B16",
+       "--a": "#1E1B16",
+       "--oa": "#F6F1E7"
+      }
+     }
+    },
+    {
+     "id": "ink",
+     "name": "Dark room",
+     "does": "Near-black ground, brass for actions",
+     "traits": [
+      -0.7,
+      -0.4,
+      -0.2,
+      0.8
+     ],
+     "fit": {
+      "purchase": -1,
+      "desire": 2,
+      "certainty": -1
+     },
+     "check": "Page ground is #16181D.",
+     "tests": [
+      {
+       "selector": ":root",
+       "style": {
+        "prop": "background-color",
+        "is": "#16181D"
+       }
+      }
+     ],
+     "apply": {
+      "vars": {
+       "--g": "#16181D",
+       "--t": "#ECE7DD",
+       "--a": "#E3B76A",
+       "--oa": "#16181D"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "nav",
+   "name": "Navigation",
+   "ask": "How much of the shop should stay in view?",
+   "scope": "Top bar, every page",
+   "options": [
+    {
+     "id": "full",
+     "name": "Every category visible",
+     "does": "Seating, tables, lighting, storage and the journal in the bar",
+     "traits": [
+      0.6,
+      0.7,
+      0.1,
+      -0.3
+     ],
+     "fit": {
+      "purchase": 2,
+      "desire": -1,
+      "certainty": 1.5
+     },
+     "check": "At least five category links are in the bar.",
+     "tests": [
+      {
+       "selector": ".nv .links a",
+       "count": {
+        "min": 5
+       }
+      }
+     ],
+     "apply": {
+      "slots": {
+       "navlinks": "<nav class=\"links\" aria-label=\"Shop\"><a href=\"#\">Seating</a><a href=\"#\">Tables</a><a href=\"#\">Lighting</a><a href=\"#\">Storage</a><a href=\"#\">Journal</a></nav>"
+      }
+     }
+    },
+    {
+     "id": "minimal",
+     "name": "Name, menu and bag",
+     "does": "Categories sit behind a menu",
+     "traits": [
+      -0.6,
+      -0.8,
+      -0.3,
+      0.5
+     ],
+     "fit": {
+      "purchase": -1,
+      "desire": 2,
+      "certainty": 0
+     },
+     "check": "Only the name, a labelled menu button and the bag show in the bar.",
+     "tests": [
+      {
+       "selector": ".nv .menu",
+       "exists": true
+      },
+      {
+       "selector": ".nv .links a",
+       "count": {
+        "is": 0
+       }
+      }
+     ],
+     "apply": {
+      "slots": {
+       "navlinks": "<button class=\"menu\" data-act=\"toggle\" data-target=\"menu\" aria-expanded=\"false\">Menu</button><div class=\"menu-panel\" data-panel=\"menu\" hidden><a href=\"#\">Seating</a><a href=\"#\">Tables</a><a href=\"#\">Lighting</a><a href=\"#\">Storage</a><a href=\"#\">Journal</a></div>"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "controls": [
+  {
+   "id": "space",
+   "name": "Spacing",
+   "low": "Tighter",
+   "high": "Airier",
+   "css_var": "--sp",
+   "min": 0.6,
+   "max": 1.6,
+   "step": 0.05,
+   "default": 1,
+   "targets": [
+    "nav",
+    "gallery",
+    "info"
+   ]
+  },
+  {
+   "id": "density",
+   "name": "Picture size",
+   "low": "Taller pictures",
+   "high": "Shorter pictures",
+   "css_var": "--dn",
+   "min": 0.75,
+   "max": 1.5,
+   "step": 0.05,
+   "default": 1,
+   "targets": [
+    "gallery"
+   ]
+  },
+  {
+   "id": "scale",
+   "name": "Title size",
+   "low": "Smaller",
+   "high": "Larger",
+   "css_var": "--ts",
+   "min": 0.7,
+   "max": 1.3,
+   "step": 0.05,
+   "default": 1,
+   "targets": [
+    "type",
+    "info"
+   ]
+  },
+  {
+   "id": "action",
+   "name": "Button prominence",
+   "low": "Quieter",
+   "high": "Louder",
+   "css_var": "--ap",
+   "min": 0.7,
+   "max": 1.5,
+   "step": 0.05,
+   "default": 1,
+   "targets": [
+    "action"
+   ]
+  }
+ ],
+ "reasons": {
+  "purchase": {
+   "gallery": {
+    "text": "Someone close to buying wants to check angles quickly without losing the main picture.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "info": {
+    "text": "A visitor who arrives ready to buy should not have to scroll to learn the price.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "action": {
+    "text": "On a long product page the button scrolls away. A bar keeps the next step one tap from anywhere.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "delivery": {
+    "text": "Delivery cost is part of the price. Stating it before the bag avoids a surprise at the last step.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "type": {
+    "text": "Prices, options and delivery terms are small text. Even strokes keep them readable.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "colour": {
+    "text": "One colour kept for actions makes the next step easy to find on a quiet page.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "nav": {
+    "text": "Visible categories let someone who came for a chair notice the table that goes with it.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   }
+  },
+  "desire": {
+   "gallery": {
+    "text": "One picture, given room, lets the object be looked at the way it would be in a shop window.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "info": {
+    "text": "A brand nobody knows yet has to give a reason to care before it names a price.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "action": {
+    "text": "A loud button turns an introduction into a pitch. The action stays available without competing with the object.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "delivery": {
+    "text": "Terms stay one tap away: findable for anyone who wants them, without turning the first screen into small print.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "type": {
+    "text": "Thin and thick strokes carry the editorial associations a design brand trades on.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "colour": {
+    "text": "A dark ground makes a pale object glow and slows the page down.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "nav": {
+    "text": "A quiet bar keeps attention on the piece. People browse less; that is the price of focus.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   }
+  },
+  "certainty": {
+   "gallery": {
+    "text": "People deciding on an expensive piece want every angle and the scale in a room before they commit.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "info": {
+    "text": "The first question about furniture is whether it fits. Measurements answer it before anything else is worth reading.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "action": {
+    "text": "One clear button, where the decision is made, is enough for someone who will read the whole page anyway.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "delivery": {
+    "text": "For a large item, how it arrives and whether it can go back are part of the decision.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "type": {
+    "text": "Tables of measurements need letters that hold up at small sizes.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "colour": {
+    "text": "A warm, low-glare ground suits long reading and keeps wood tones honest.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   },
+   "nav": {
+    "text": "Someone researching will compare with other pieces, so the way to them stays visible.",
+    "basis": "judgement",
+    "evidence": [],
+    "challenged_by": []
+   }
+  }
+ },
+ "evidence": {},
+ "clashes": [
+  {
+   "id": "quiet-link",
+   "when": {
+    "action": "quiet",
+    "delivery": "link"
+   },
+   "text": "The buy action is a quiet link and the delivery terms are on another page. Someone ready to buy has to hunt twice.",
+   "fix": {
+    "delivery": "fold"
+   }
+  },
+  {
+   "id": "specs-single",
+   "when": {
+    "info": "specs",
+    "gallery": "single"
+   },
+   "text": "Measurements come first, but there is only one picture to check them against.",
+   "fix": {
+    "gallery": "grid"
+   }
+  },
+  {
+   "id": "serif-specs",
+   "when": {
+    "type": "serif",
+    "info": "specs"
+   },
+   "text": "Measurements lead the page, in a voice chosen for atmosphere. The title and the table will pull in different directions.",
+   "fix": {
+    "type": "sans"
+   }
+  }
+ ],
+ "critical": {
+  "purchase": [
+   "action",
+   "delivery",
+   "info"
+  ],
+  "desire": [
+   "gallery",
+   "info",
+   "colour"
+  ],
+  "certainty": [
+   "info",
+   "delivery",
+   "gallery"
+  ]
+ },
+ "must_work": {
+  "purchase": [
+   "Add to bag works from every place it appears and shows the new count.",
+   "Delivery cost is stated before checkout.",
+   "The bag opens and closes with a keyboard."
+  ],
+  "desire": [
+   "Pictures keep their proportions on every screen.",
+   "Text stays readable on the dark ground.",
+   "Everything works without animation."
+  ],
+  "certainty": [
+   "Every dimension and material is text, not part of a picture.",
+   "Delivery time, cost and returns are stated in words.",
+   "The measurements can be read with a screen reader."
+  ]
+ },
+ "tokens": {
+  "type": {
+   "serif": {
+    "display": "Bodoni Moda",
+    "text": "Hanken Grotesk"
+   },
+   "sans": {
+    "display": "Hanken Grotesk",
+    "text": "Hanken Grotesk"
+   },
+   "condensed": {
+    "display": "Sofia Sans Extra Condensed",
+    "text": "Hanken Grotesk"
+   }
+  },
+  "colour": {
+   "white": {
+    "ground": "#FFFFFF",
+    "text": "#151515",
+    "action": "#1F5A3A",
+    "onAction": "#FFFFFF"
+   },
+   "paper": {
+    "ground": "#F6F1E7",
+    "text": "#1E1B16",
+    "action": "#1E1B16",
+    "onAction": "#F6F1E7"
+   },
+   "ink": {
+    "ground": "#16181D",
+    "text": "#ECE7DD",
+    "action": "#E3B76A",
+    "onAction": "#16181D"
+   }
+  }
+ },
+ "template": {
+  "html": "<header class=\"nv\" data-vc=\"nav\"><b class=\"logo\">Halden</b><vc-slot name=\"navlinks\"></vc-slot><a href=\"#\" class=\"bag\" data-act=\"toggle\" data-target=\"cart\">Bag <span data-cart-count>0</span></a></header>\n<div class=\"pd\"><section class=\"gal\" data-vc=\"gallery\" aria-label=\"Pictures\"><vc-slot name=\"gallery\"></vc-slot></section>\n<section class=\"info\" data-vc=\"info\"><h1 class=\"ttl\" data-vc=\"type\">Fold lounge chair</h1><p class=\"sub\">Designed by the Halden studio. Made to order in oak, walnut or black ash.</p>\n<div class=\"pricebox\" data-vc=\"action\"><p class=\"price\">€1,480 <small>in <span data-echo=\"finish\">oak</span>, tax included</small></p>\n<div class=\"opts\" role=\"group\" aria-label=\"Finish\"><button data-act=\"choose\" data-group=\"finish\" data-label=\"oak\" aria-pressed=\"true\">Oak</button><button data-act=\"choose\" data-group=\"finish\" data-label=\"walnut\" aria-pressed=\"false\">Walnut</button><button data-act=\"choose\" data-group=\"finish\" data-label=\"black ash\" aria-pressed=\"false\">Black ash</button></div>\n<vc-slot name=\"buy\"></vc-slot><div class=\"dlv\" data-vc=\"delivery\"><vc-slot name=\"delivery\"></vc-slot></div></div>\n<div class=\"story\"><em>A chair that gives a little when you sit.</em>The seat is woven paper cord over a steam-bent frame. It takes two people a day and a half to make one.</div>\n<table class=\"specs\"><tbody><tr><th scope=\"row\">Width</th><td>68 cm</td></tr><tr><th scope=\"row\">Depth</th><td>74 cm</td></tr><tr><th scope=\"row\">Height</th><td>76 cm</td></tr><tr><th scope=\"row\">Seat height</th><td>38 cm</td></tr><tr><th scope=\"row\">Weight</th><td>9.5 kg</td></tr><tr><th scope=\"row\">Frame</th><td>Solid wood, oiled</td></tr><tr><th scope=\"row\">Seat</th><td>Woven paper cord</td></tr></tbody></table></section></div>\n<vc-slot name=\"sticky\"></vc-slot>\n<aside class=\"cart\" data-panel=\"cart\" hidden aria-label=\"Bag\"><h2>Your bag</h2><p class=\"row\"><span>Fold lounge chair × <span data-cart-count>0</span></span><span>€1,480 each</span></p><p class=\"row\"><span>Delivery</span><span>€60</span></p><button data-act=\"checkout\">Go to checkout</button><button class=\"x\" data-act=\"toggle\" data-target=\"cart\">Keep looking</button></aside>",
+  "css": ".p{--sp:1;--dn:1;--ts:1;--ap:1;background:var(--g);color:var(--t);font:400 1.95cqi/1.45 'Hanken Grotesk',sans-serif;display:flex;flex-direction:column}\n.p *{margin:0}\n.nv{display:flex;align-items:center;gap:2em;padding:0 2.4em;height:calc(4.6em*var(--sp));position:relative;flex:none}\n.logo{font:600 1.6em/1 var(--fd),serif;letter-spacing:.02em;margin-right:auto}\n.links{display:flex;gap:1.8em;font-weight:500}.links a,.bag{color:inherit;text-decoration:none}\n.bag{font-weight:600}.bag span{display:inline-block;min-width:1.6em;text-align:center;background:var(--a);color:var(--oa);border-radius:9em;margin-left:.3em}\n.menu{font:inherit;font-weight:500;background:none;border:0;color:inherit;padding:0}\n.menu-panel{position:absolute;right:2.4em;top:100%;background:var(--g);box-shadow:0 .4em 1.6em rgb(0 0 0/.18);display:grid;padding:.6em 0;z-index:4}.menu-panel a{padding:.5em 1.4em;color:inherit;text-decoration:none}\n.pd{display:grid;grid-template-columns:1.25fr 1fr;gap:calc(2.6em*var(--sp));padding:calc(1.2em*var(--sp)) 2.4em calc(3em*var(--sp));align-items:start}\n.gal img{display:block;width:100%;object-fit:cover}\n.g1 img{aspect-ratio:calc(1.1*var(--dn))}\n.grid{display:grid;grid-template-columns:1fr 1fr;gap:calc(.8em*var(--sp))}.grid img{aspect-ratio:calc(1*var(--dn))}\n.big{position:relative}.big img{aspect-ratio:calc(1.2*var(--dn))}.big img+img{position:absolute;inset:0;height:100%;opacity:0}\n[data-chosen-view=\"2\"] .big img:nth-child(2),[data-chosen-view=\"3\"] .big img:nth-child(3){opacity:1}\n.thumbs{display:flex;gap:.8em;margin-top:.8em}.thumbs button{padding:0;border:.18em solid transparent;background:none;width:5.6em}.thumbs button[aria-pressed=true]{border-color:var(--t)}.thumbs img{aspect-ratio:1}\n.info{display:flex;flex-direction:column;gap:calc(1.5em*var(--sp))}\n.ttl{font:400 calc(3.6em*var(--ts))/1 var(--fd),serif;letter-spacing:-.02em;order:0;text-wrap:balance}\n[data-type=sans] .ttl{font-weight:650;letter-spacing:-.035em;font-size:calc(3.2em*var(--ts))}[data-type=condensed] .ttl{font-weight:800;font-size:calc(5em*var(--ts));line-height:.86}\n.sub{order:0;opacity:.85;margin-top:calc(-.9em*var(--sp))}\n.pricebox{order:2;display:grid;gap:1em}.price{font-size:1.7em;font-weight:600;font-variant-numeric:tabular-nums}.price small{font-size:.55em;font-weight:400;opacity:.85;display:block}\n.story{order:3;font-size:1.1em;line-height:1.5}.story em{font-family:var(--fd),serif;font-style:normal;font-size:1.3em;line-height:1.2;display:block;margin-bottom:.4em}\n.specs{order:4;border-collapse:collapse;width:100%;font-size:.95em}.specs th,.specs td{text-align:left;padding:.5em 0;border-top:1px solid color-mix(in srgb,var(--t) 22%,var(--g));font-weight:400}.specs th{opacity:.8;width:42%}\n[data-info=price] .pricebox{order:1}[data-info=price] .story{order:2}[data-info=price] .specs{order:3}\n[data-info=story] .story{order:1}[data-info=story] .pricebox{order:2}[data-info=story] .specs{order:3}\n[data-info=specs] .specs{order:1}[data-info=specs] .pricebox{order:2}[data-info=specs] .story{order:3}\n.opts{display:flex;gap:.6em;flex-wrap:wrap}.opts button{font:inherit;padding:.4em .9em;border:1px solid color-mix(in srgb,var(--t) 40%,var(--g));background:none;color:inherit}.opts button[aria-pressed=true]{background:var(--t);color:var(--g)}\n.buy-btn{font:inherit;font-weight:650;border:0;background:var(--a);color:var(--oa);padding:calc(.9em*var(--ap)) calc(1.6em*var(--ap));font-size:calc(1em*(.7 + .3*var(--ap)));justify-self:start}\n.buy-link{color:inherit;font-weight:600;text-underline-offset:.25em;justify-self:start;font-size:calc(1em*(.7 + .3*var(--ap)))}\n.dl{list-style:none;padding:0;display:grid;gap:.3em;font-size:.95em}.dl li::before{content:'– '}\n.dl-fold summary{font-weight:600}.dl-fold p{margin-top:.5em;font-size:.95em}.dl-link{color:inherit;font-size:.95em}\n.sticky{position:sticky;bottom:0;margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:1em;padding:.8em 2.4em;background:var(--g);border-top:1px solid color-mix(in srgb,var(--t) 22%,var(--g));font-weight:600;z-index:3}\n.cart{position:absolute;right:1.2em;top:4.8em;z-index:5;width:22em;max-width:calc(100% - 2.4em);background:var(--g);color:var(--t);box-shadow:0 .6em 2.4em rgb(0 0 0/.28);padding:1.4em;display:grid;gap:.8em}\n.cart h2{font:600 1.2em/1.2 'Hanken Grotesk',sans-serif}.cart .row{display:flex;justify-content:space-between;gap:1em}.cart button{font:inherit;font-weight:650;border:0;background:var(--a);color:var(--oa);padding:.8em}.cart .x{background:none;color:inherit;font-weight:400;text-decoration:underline;padding:0;justify-self:start}\n:is(a,button,summary):focus-visible{outline:.2em solid var(--a);outline-offset:.15em}\n@container (max-width:430px){.p{font-size:3.3cqi}.nv{padding:0 1.2em;gap:1.2em}.links{display:none}.pd{grid-template-columns:1fr;padding:calc(.8em*var(--sp)) 1.2em calc(2em*var(--sp));gap:calc(1.4em*var(--sp))}.sticky{padding:.7em 1.2em}.ttl{font-size:calc(2.8em*var(--ts))}[data-type=condensed] .ttl{font-size:calc(3.8em*var(--ts))}}",
+  "slots": {
+   "sticky": ""
+  }
+ }
+}

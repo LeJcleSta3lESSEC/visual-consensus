@@ -1,1 +1,14 @@
-[{"id":"estate","file":"estate.json","name":"Real estate homepage","summary":"A property agency homepage. Three agencies, the same photographs, three different jobs to do."}]
+[
+ {
+  "id": "estate",
+  "file": "estate.json",
+  "name": "Real estate homepage",
+  "summary": "A property agency homepage. Three agencies, the same photographs, three different jobs to do."
+ },
+ {
+  "id": "shop",
+  "file": "shop.json",
+  "name": "Furniture product page",
+  "summary": "A product page for one chair: sell it, build desire for the brand, or answer every doubt."
+ }
+]

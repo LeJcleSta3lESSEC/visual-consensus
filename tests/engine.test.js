@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import * as E from '../js/engine.js';
 
 const load = id => JSON.parse(fs.readFileSync(new URL(`../packs/${id}.json`, import.meta.url), 'utf8'));
-const PACKS = fs.readdirSync(new URL('../packs/', import.meta.url)).filter(f => f.endsWith('.json')).map(f => load(f.slice(0, -5)));
+const PACKS = fs.readdirSync(new URL('../packs/', import.meta.url)).filter(f => f.endsWith('.json') && f !== 'index.json').map(f => load(f.slice(0, -5)));
 const estate = PACKS.find(p => p.id === 'estate');
 const play = (pack, s, ev) => { const r = E.act(pack, s, ev); assert.equal(r.refused, null, r.refused); return r.state; };
 const agreeAll = (pack, s, spec) => { let st; for (const d of pack.dimensions) st = play(pack, s, { t: 'keep', d: d.id, o: spec[d.id] }); return st; };
