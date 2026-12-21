@@ -1,0 +1,4 @@
+{ "meta": { "count": 2 }, "results": [
+  { "id": "https://openalex.org/W1000001", "doi": "https://doi.org/10.1000/SHARED.1", "title": "A shared study of menus", "publication_date": "2019-04-02", "type": "article", "authorships": [ { "author": { "display_name": "Ada Example" } } ], "primary_location": { "source": { "display_name": "Journal of Fixtures" } } },
+  { "id": "https://openalex.org/W1000002", "doi": null, "title": "Beta Only: A Work Without a DOI", "publication_date": "2018-01-01", "type": "article", "authorships": [], "primary_location": null }
+] }

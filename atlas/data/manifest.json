@@ -1,0 +1,876 @@
+{
+  "generated": "2026-12-21T02:41:38.420Z",
+  "last_success": "2026-12-21T02:41:38.420Z",
+  "schedule": {
+    "enabled": false,
+    "cadence": "daily",
+    "note": "prepared, not enabled"
+  },
+  "sources": [
+    {
+      "id": "manual",
+      "name": "Curated references and own observations",
+      "type": "manual",
+      "status": "ok",
+      "last_ok": "2026-12-21T02:41:38.420Z",
+      "last_attempt": "2026-12-21T02:41:38.420Z",
+      "error": null,
+      "fetched": 20,
+      "new": 0,
+      "updated": 0,
+      "records": 20,
+      "requests": 0,
+      "off_topic": 0,
+      "quarantined": 0
+    },
+    {
+      "id": "wcag",
+      "name": "W3C Web Content Accessibility Guidelines 2.2",
+      "type": "feed",
+      "status": "ok",
+      "last_ok": "2026-12-21T02:41:38.420Z",
+      "last_attempt": "2026-12-21T02:41:38.420Z",
+      "error": null,
+      "fetched": 14,
+      "new": 0,
+      "updated": 0,
+      "records": 14,
+      "requests": 1,
+      "off_topic": 0,
+      "quarantined": 0
+    },
+    {
+      "id": "arxiv",
+      "name": "arXiv API",
+      "type": "api",
+      "status": "ok",
+      "last_ok": "2026-12-21T02:41:38.420Z",
+      "last_attempt": "2026-12-21T02:41:38.420Z",
+      "error": null,
+      "fetched": 19,
+      "new": 0,
+      "updated": 0,
+      "records": 10,
+      "requests": 7,
+      "off_topic": 7,
+      "quarantined": 0
+    },
+    {
+      "id": "crossref",
+      "name": "Crossref REST API",
+      "type": "api",
+      "status": "ok",
+      "last_ok": "2026-12-21T02:41:38.420Z",
+      "last_attempt": "2026-12-21T02:41:38.420Z",
+      "error": null,
+      "fetched": 22,
+      "new": 0,
+      "updated": 0,
+      "records": 15,
+      "requests": 6,
+      "off_topic": 6,
+      "quarantined": 0
+    },
+    {
+      "id": "openalex",
+      "name": "OpenAlex API",
+      "type": "api",
+      "status": "ok",
+      "last_ok": "2026-12-21T02:41:38.420Z",
+      "last_attempt": "2026-12-21T02:41:38.420Z",
+      "error": null,
+      "fetched": 10,
+      "new": 0,
+      "updated": 0,
+      "records": 2,
+      "requests": 2,
+      "off_topic": 8,
+      "quarantined": 0
+    }
+  ],
+  "counts": {
+    "records": 60,
+    "by_status": {
+      "candidate": 18,
+      "reviewed": 42
+    },
+    "by_kind": {
+      "observation": 5,
+      "paper": 26,
+      "reference": 15,
+      "standard": 14
+    },
+    "by_basis": {
+      "advice": 8,
+      "measured": 7,
+      "observed": 5,
+      "research": 8,
+      "standard": 14,
+      "unreviewed": 18
+    },
+    "by_category": {
+      "accessibility": 14,
+      "aesthetics-perception": 7,
+      "commerce": 13,
+      "forms": 10,
+      "navigation": 8,
+      "preference-learning": 8,
+      "real-estate": 5,
+      "typography-composition": 11
+    },
+    "rules": 45,
+    "links": 60
+  },
+  "warnings": [],
+  "events": [
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "arxiv:1803.01537",
+      "title": "Predicting Webpage Aesthetics with Heatmap Entropy",
+      "note": "reviewed (research, read: abstract); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "arxiv:2510.08783",
+      "title": "MLLM as a UI Judge: Benchmarking Multimodal LLMs for Predicting Human Perception of User Interfaces",
+      "note": "reviewed (research, read: abstract); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "arxiv:2511.20513",
+      "title": "DesignPref: Capturing Personal Preferences in Visual Design Generation",
+      "note": "reviewed (research, read: abstract); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "arxiv:2604.09876",
+      "title": "Efficient Personalization of Generative User Interfaces",
+      "note": "reviewed (research, read: abstract); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "arxiv:2605.04165",
+      "title": "FlowEval: Reference-based Evaluation of Generated User Interfaces",
+      "note": "reviewed (research, read: abstract); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "arxiv:2609.34854",
+      "title": "AUV-Bench: Aesthetic Understanding and Generation Evaluation for User Interfaces",
+      "note": "reviewed (research, read: abstract); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "baymard:cart-abandonment-rate",
+      "title": "Cart Abandonment Rate: 50 Statistics & Why People Abandon (2026)",
+      "note": "reviewed (measured, read: page); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "baymard:checkout-flow-average-form-fields",
+      "title": "Checkout Optimization: 5 Ways to Minimize Form Fields in Checkout",
+      "note": "reviewed (measured, read: page); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "baymard:current-state-ecommerce-product-page-ux",
+      "title": "Product Page UX Best Practices 2026",
+      "note": "reviewed (measured, read: page); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "baymard:current-state-of-checkout-ux",
+      "title": "Checkout UX Best Practices 2026",
+      "note": "reviewed (measured, read: page); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "baymard:ensure-sufficient-image-resolution-and-zoom",
+      "title": "25% of E-Commerce Sites Don't Have Product Images with Sufficient Resolution or Level of Zoom",
+      "note": "reviewed (measured, read: page); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "baymard:inline-form-validation",
+      "title": "Usability Testing of Inline Form Validation",
+      "note": "reviewed (measured, read: page); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "baymard:line-length-readability",
+      "title": "Readability: The Optimal Line Length",
+      "note": "reviewed (advice, read: page); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "doi:10.1080/01449290500330448",
+      "title": "Attention web designers: You have 50 milliseconds to make a good first impression!",
+      "note": "reviewed (research, read: abstract); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "doi:10.1145/2470654.2481281",
+      "title": "Predicting users' first impressions of website aesthetics with a quantification of perceived visual complexity and colorfulness",
+      "note": "reviewed (research, read: abstract); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "nng:aesthetic-usability-effect",
+      "title": "The Aesthetic-Usability Effect",
+      "note": "reviewed (advice, read: page); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "nng:breadcrumbs",
+      "title": "Breadcrumbs: 11 Design Guidelines for Desktop and Mobile",
+      "note": "reviewed (advice, read: page); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "nng:card-view-vs-list-view",
+      "title": "Card View vs. List View (Video)",
+      "note": "reviewed (advice, read: page); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "nng:comparison-tables",
+      "title": "Comparison Tables for Products, Services, and Features",
+      "note": "reviewed (advice, read: page); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "nng:errors-forms-design-guidelines",
+      "title": "10 Design Guidelines for Reporting Errors in Forms",
+      "note": "reviewed (advice, read: page); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "nng:hamburger-menus",
+      "title": "Hamburger Menus and Hidden Navigation Hurt UX Metrics",
+      "note": "reviewed (measured, read: page); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "nng:legibility-readability-comprehension",
+      "title": "Legibility, Readability, and Comprehension: Making Users Read Your Words",
+      "note": "reviewed (advice, read: page); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "nng:web-form-design",
+      "title": "Website Forms Usability: Top 10 Recommendations",
+      "note": "reviewed (advice, read: page); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "obs:avanlieu-home-2026-12-20",
+      "title": "Avanlieu homepage, observed 20 December 2026",
+      "note": "reviewed (observed, read: page); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "obs:purplebricks-home-2026-12-20",
+      "title": "Purplebricks homepage, observed 20 December 2026",
+      "note": "reviewed (observed, read: page); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "obs:rightmove-home-2026-12-20",
+      "title": "Rightmove homepage, observed 20 December 2026",
+      "note": "reviewed (observed, read: page); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "obs:themodernhouse-home-2026-12-20",
+      "title": "The Modern House homepage, observed 20 December 2026",
+      "note": "reviewed (observed, read: page); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "obs:zillow-home-2026-12-20",
+      "title": "Zillow homepage, observed 20 December 2026",
+      "note": "reviewed (observed, read: page); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "wcag22:1.4.1",
+      "title": "WCAG 2.2 Success Criterion 1.4.1 Use of Color (Level A)",
+      "note": "reviewed (standard, read: full); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "wcag22:1.4.10",
+      "title": "WCAG 2.2 Success Criterion 1.4.10 Reflow (Level AA)",
+      "note": "reviewed (standard, read: full); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "wcag22:1.4.11",
+      "title": "WCAG 2.2 Success Criterion 1.4.11 Non-text Contrast (Level AA)",
+      "note": "reviewed (standard, read: full); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "wcag22:1.4.12",
+      "title": "WCAG 2.2 Success Criterion 1.4.12 Text Spacing (Level AA)",
+      "note": "reviewed (standard, read: full); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "wcag22:1.4.3",
+      "title": "WCAG 2.2 Success Criterion 1.4.3 Contrast (Minimum) (Level AA)",
+      "note": "reviewed (standard, read: full); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "wcag22:1.4.4",
+      "title": "WCAG 2.2 Success Criterion 1.4.4 Resize Text (Level AA)",
+      "note": "reviewed (standard, read: full); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "wcag22:2.4.11",
+      "title": "WCAG 2.2 Success Criterion 2.4.11 Focus Not Obscured (Minimum) (Level AA)",
+      "note": "reviewed (standard, read: full); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "wcag22:2.4.6",
+      "title": "WCAG 2.2 Success Criterion 2.4.6 Headings and Labels (Level AA)",
+      "note": "reviewed (standard, read: full); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "wcag22:2.4.7",
+      "title": "WCAG 2.2 Success Criterion 2.4.7 Focus Visible (Level AA)",
+      "note": "reviewed (standard, read: full); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "wcag22:2.5.8",
+      "title": "WCAG 2.2 Success Criterion 2.5.8 Target Size (Minimum) (Level AA)",
+      "note": "reviewed (standard, read: full); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "wcag22:3.2.3",
+      "title": "WCAG 2.2 Success Criterion 3.2.3 Consistent Navigation (Level AA)",
+      "note": "reviewed (standard, read: full); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "wcag22:3.3.1",
+      "title": "WCAG 2.2 Success Criterion 3.3.1 Error Identification (Level A)",
+      "note": "reviewed (standard, read: full); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "wcag22:3.3.2",
+      "title": "WCAG 2.2 Success Criterion 3.3.2 Labels or Instructions (Level A)",
+      "note": "reviewed (standard, read: full); version 2"
+    },
+    {
+      "at": "2026-12-21T02:37:04.457Z",
+      "type": "reviewed",
+      "id": "wcag22:3.3.7",
+      "title": "WCAG 2.2 Success Criterion 3.3.7 Redundant Entry (Level A)",
+      "note": "reviewed (standard, read: full); version 2"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "source_ok",
+      "id": "manual",
+      "title": "Curated references and own observations",
+      "note": "first successful collection"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "source_ok",
+      "id": "wcag",
+      "title": "W3C Web Content Accessibility Guidelines 2.2",
+      "note": "first successful collection"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "source_ok",
+      "id": "arxiv",
+      "title": "arXiv API",
+      "note": "first successful collection"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "source_ok",
+      "id": "crossref",
+      "title": "Crossref REST API",
+      "note": "first successful collection"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "source_ok",
+      "id": "openalex",
+      "title": "OpenAlex API",
+      "note": "first successful collection"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "nng:hamburger-menus",
+      "title": "Hamburger Menus and Hidden Navigation Hurt UX Metrics",
+      "note": "new reference candidate from manual"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "nng:web-form-design",
+      "title": "Website Forms Usability: Top 10 Recommendations",
+      "note": "new reference candidate from manual"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "nng:comparison-tables",
+      "title": "Comparison Tables for Products, Services, and Features",
+      "note": "new reference candidate from manual"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "nng:card-view-vs-list-view",
+      "title": "Card View vs. List View (Video)",
+      "note": "new reference candidate from manual"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "nng:legibility-readability-comprehension",
+      "title": "Legibility, Readability, and Comprehension: Making Users Read Your Words",
+      "note": "new reference candidate from manual"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "nng:aesthetic-usability-effect",
+      "title": "The Aesthetic-Usability Effect",
+      "note": "new reference candidate from manual"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "nng:breadcrumbs",
+      "title": "Breadcrumbs: 11 Design Guidelines for Desktop and Mobile",
+      "note": "new reference candidate from manual"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "nng:errors-forms-design-guidelines",
+      "title": "10 Design Guidelines for Reporting Errors in Forms",
+      "note": "new reference candidate from manual"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "baymard:cart-abandonment-rate",
+      "title": "Cart Abandonment Rate: 50 Statistics & Why People Abandon (2026)",
+      "note": "new reference candidate from manual"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "baymard:checkout-flow-average-form-fields",
+      "title": "Checkout Optimization: 5 Ways to Minimize Form Fields in Checkout",
+      "note": "new reference candidate from manual"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "baymard:current-state-of-checkout-ux",
+      "title": "Checkout UX Best Practices 2026",
+      "note": "new reference candidate from manual"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "baymard:current-state-ecommerce-product-page-ux",
+      "title": "Product Page UX Best Practices 2026",
+      "note": "new reference candidate from manual"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "baymard:ensure-sufficient-image-resolution-and-zoom",
+      "title": "25% of E-Commerce Sites Don't Have Product Images with Sufficient Resolution or Level of Zoom",
+      "note": "new reference candidate from manual"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "baymard:inline-form-validation",
+      "title": "Usability Testing of Inline Form Validation",
+      "note": "new reference candidate from manual"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "baymard:line-length-readability",
+      "title": "Readability: The Optimal Line Length",
+      "note": "new reference candidate from manual"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "obs:zillow-home-2026-12-20",
+      "title": "Zillow homepage, observed 20 December 2026",
+      "note": "new observation candidate from manual"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "obs:themodernhouse-home-2026-12-20",
+      "title": "The Modern House homepage, observed 20 December 2026",
+      "note": "new observation candidate from manual"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "obs:purplebricks-home-2026-12-20",
+      "title": "Purplebricks homepage, observed 20 December 2026",
+      "note": "new observation candidate from manual"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "obs:rightmove-home-2026-12-20",
+      "title": "Rightmove homepage, observed 20 December 2026",
+      "note": "new observation candidate from manual"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "obs:avanlieu-home-2026-12-20",
+      "title": "Avanlieu homepage, observed 20 December 2026",
+      "note": "new observation candidate from manual"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "wcag22:1.4.1",
+      "title": "WCAG 2.2 Success Criterion 1.4.1 Use of Color (Level A)",
+      "note": "new standard candidate from wcag"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "wcag22:1.4.3",
+      "title": "WCAG 2.2 Success Criterion 1.4.3 Contrast (Minimum) (Level AA)",
+      "note": "new standard candidate from wcag"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "wcag22:1.4.4",
+      "title": "WCAG 2.2 Success Criterion 1.4.4 Resize Text (Level AA)",
+      "note": "new standard candidate from wcag"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "wcag22:1.4.10",
+      "title": "WCAG 2.2 Success Criterion 1.4.10 Reflow (Level AA)",
+      "note": "new standard candidate from wcag"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "wcag22:1.4.11",
+      "title": "WCAG 2.2 Success Criterion 1.4.11 Non-text Contrast (Level AA)",
+      "note": "new standard candidate from wcag"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "wcag22:1.4.12",
+      "title": "WCAG 2.2 Success Criterion 1.4.12 Text Spacing (Level AA)",
+      "note": "new standard candidate from wcag"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "wcag22:2.4.6",
+      "title": "WCAG 2.2 Success Criterion 2.4.6 Headings and Labels (Level AA)",
+      "note": "new standard candidate from wcag"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "wcag22:2.4.7",
+      "title": "WCAG 2.2 Success Criterion 2.4.7 Focus Visible (Level AA)",
+      "note": "new standard candidate from wcag"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "wcag22:2.4.11",
+      "title": "WCAG 2.2 Success Criterion 2.4.11 Focus Not Obscured (Minimum) (Level AA)",
+      "note": "new standard candidate from wcag"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "wcag22:2.5.8",
+      "title": "WCAG 2.2 Success Criterion 2.5.8 Target Size (Minimum) (Level AA)",
+      "note": "new standard candidate from wcag"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "wcag22:3.2.3",
+      "title": "WCAG 2.2 Success Criterion 3.2.3 Consistent Navigation (Level AA)",
+      "note": "new standard candidate from wcag"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "wcag22:3.3.1",
+      "title": "WCAG 2.2 Success Criterion 3.3.1 Error Identification (Level A)",
+      "note": "new standard candidate from wcag"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "wcag22:3.3.2",
+      "title": "WCAG 2.2 Success Criterion 3.3.2 Labels or Instructions (Level A)",
+      "note": "new standard candidate from wcag"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "wcag22:3.3.7",
+      "title": "WCAG 2.2 Success Criterion 3.3.7 Redundant Entry (Level A)",
+      "note": "new standard candidate from wcag"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "arxiv:2511.20513",
+      "title": "DesignPref: Capturing Personal Preferences in Visual Design Generation",
+      "note": "new paper candidate from arxiv"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "arxiv:2604.09876",
+      "title": "Efficient Personalization of Generative User Interfaces",
+      "note": "new paper candidate from arxiv"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "arxiv:2605.04165",
+      "title": "FlowEval: Reference-based Evaluation of Generated User Interfaces",
+      "note": "new paper candidate from arxiv"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "arxiv:2602.18445",
+      "title": "Emergent Dark Patterns in AI-Generated User Interfaces",
+      "note": "new paper candidate from arxiv"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "arxiv:2609.34854",
+      "title": "AUV-Bench: Aesthetic Understanding and Generation Evaluation for User Interfaces",
+      "note": "new paper candidate from arxiv"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "arxiv:2501.05434",
+      "title": "GraspR: A Computational Model of Spatial User Preferences for Adaptive Grasp UI Design",
+      "note": "new paper candidate from arxiv"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "arxiv:2510.08783",
+      "title": "MLLM as a UI Judge: Benchmarking Multimodal LLMs for Predicting Human Perception of User Interfaces",
+      "note": "new paper candidate from arxiv"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "arxiv:1803.01537",
+      "title": "Predicting Webpage Aesthetics with Heatmap Entropy",
+      "note": "new paper candidate from arxiv"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "arxiv:2408.00774",
+      "title": "Fuzzy Logic Approach For Visual Analysis Of Websites With K-means Clustering-based Color Extraction",
+      "note": "new paper candidate from arxiv"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "arxiv:2201.00117",
+      "title": "Usability and Aesthetics: Better Together for Automated Repair of Web Pages",
+      "note": "new paper candidate from arxiv"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "doi:10.1080/01449290500330448",
+      "title": "Attention web designers: You have 50 milliseconds to make a good first impression!",
+      "note": "new paper candidate from crossref"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "doi:10.1145/2470654.2481281",
+      "title": "Predicting users' first impressions of website aesthetics with a quantification of perceived visual complexity and colorfulness",
+      "note": "new paper candidate from crossref"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "doi:10.1109/dexa.2007.53",
+      "title": "A Process Improvement Approach to Improve Web Form Design and Usability",
+      "note": "new paper candidate from crossref"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "doi:10.1109/dexa.2007.4312958",
+      "title": "A Process Improvement Approach to Improve Web Form Design and Usability",
+      "note": "new paper candidate from crossref"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "doi:10.1109/ascc.2015.7244385",
+      "title": "Analytical methods for web form usability",
+      "note": "new paper candidate from crossref"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "doi:10.3390/jtaer16060111",
+      "title": "Empty the Shopping Cart? The Effect of Shopping Cart Item Sorting on Online Shopping Cart Abandonment Behavior",
+      "note": "new paper candidate from crossref"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "doi:10.61194/ijjm.v6i1.1502",
+      "title": "E-commerce Revitalization Ease Study: The Role of User-Generated Content and Swift Guanxi in Reducing Shopping Cart Abandonment to Checkout Conversion on Shopee E-Commerce",
+      "note": "new paper candidate from crossref"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "doi:10.1016/j.jretconser.2021.102553",
+      "title": "Following you wherever you go: Mobile shopping ‘cart-checkout’ abandonment",
+      "note": "new paper candidate from crossref"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "doi:10.56975/ijcrt.v14i4.305320",
+      "title": "Green Nudges at Checkout: A Conceptual Framework for Sustainability Messaging and Cart Abandonment in E-Commerce",
+      "note": "new paper candidate from crossref"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "doi:10.5539/ies.v6n3p26",
+      "title": "Reading on the Computer Screen: Does Font Type has Effects on Web Text Readability?",
+      "note": "new paper candidate from crossref"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "doi:10.1167/jov.25.9.2645",
+      "title": "Font Size, X-Height, and Readability: How Typography Affects Reading Speed Across Different Sizes",
+      "note": "new paper candidate from crossref"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "doi:10.1093/iwc/iwab020",
+      "title": "Effects of the Font Size and Line Spacing of Simplified Chinese Characters on Smartphone Readability",
+      "note": "new paper candidate from crossref"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "doi:10.1166/asl.2018.10773",
+      "title": "High Readability of Font Type and Font Size Among Dyslexic Students",
+      "note": "new paper candidate from crossref"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "doi:10.21195/jidr.2014.13.3.004",
+      "title": "A Study on Web Design of Credit Card Companies for Usability and Promotional Abilities - Focused on Global Navigation and Quick Menu -",
+      "note": "new paper candidate from crossref"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "doi:10.17280/jdd.2009.9.3.005",
+      "title": "Usability of Mobile Internet Interface: Full Browsing Navigation and Menu Tasks",
+      "note": "new paper candidate from crossref"
+    },
+    {
+      "at": "2026-12-21T02:34:15.319Z",
+      "type": "added",
+      "id": "doi:10.1016/j.artint.2010.05.005",
+      "title": "Automatically generating personalized user interfaces with Supple",
+      "note": "new paper candidate from openalex"
+    }
+  ]
+}

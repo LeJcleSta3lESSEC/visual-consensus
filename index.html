@@ -3,177 +3,74 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Visual Consensus: design by agreement, not assumption</title>
-<meta name="description" content="AI builds websites fast and makes design decisions you never approved. Settle them first, then give your coding agent an agreement it can build from.">
-<meta name="theme-color" content="#C9CDCB">
+<title>Visual Consensus: show your AI what you mean</title>
+<meta name="description" content="Choose between real designs instead of describing one. Visual Consensus turns your choices into a signed agreement your coding agent builds from, and checks the build against it.">
+<meta name="theme-color" content="#E6F0FB">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Visual Consensus">
-<meta property="og:description" content="Settle the design decisions before your coding agent makes them for you.">
-<meta property="og:image" content="https://lejclesta3lessec.github.io/visual-consensus/assets/og.jpg">
-<meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
 <link rel="stylesheet" href="assets/mock.css">
+<script>/* Links to the earlier one-page version still land in the right place. */
+(function(){var m={'#session':'play/','#method':'method/','#intelligence':'method/#know','#origin':'method/#origin','#offer':'method/#offer','#scope':'method/#scope'}[location.hash];if(m)location.replace(m);})();</script>
 </head>
 <body>
-<a class="skip" href="#session">Skip to the session</a>
-<header class="top wrap">
-  <a class="mark" href="#main"><svg viewBox="0 0 44 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#FFD60A"/><circle cx="30" cy="14" r="14" fill="#fff"/><path d="M22 2.5a14 14 0 0 1 0 23 14 14 0 0 1 0-23Z" fill="#1B1B7A"/></svg>Visual Consensus</a>
-  <nav aria-label="Page"><a href="#session">Try it</a><a href="#method">Method</a><a href="#origin">Origin</a><a href="#offer">First product</a></nav>
+<div class="sky" aria-hidden="true"><i></i><i></i><i></i></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="mark" href="./"><svg viewBox="0 0 44 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#FFD60A"/><circle cx="30" cy="14" r="14" fill="#fff"/><path d="M22 2.5a14 14 0 0 1 0 23 14 14 0 0 1 0-23Z" fill="#1B1B7A"/></svg><span>Visual Consensus</span></a>
+  <nav aria-label="Site"><a href="play/">Playground</a><a href="atlas/">Atlas</a><a href="method/">Method</a><a class="wide" href="agent/">Use with your agent</a></nav>
 </header>
-
 <main id="main">
-<section class="hero wrap">
-  <h1>Design by agreement, not assumption</h1>
-  <p class="lead">AI can build your website in minutes, and it will make design decisions you never approved. Visual Consensus settles them first. Compare working designs, see your preferences take shape, and give your coding agent a signed agreement to build from.</p>
-  <p class="cue" id="cue">Three property agencies, the same photographs, three different jobs to do. <strong>Pick one to start.</strong></p>
-  <div class="three" id="three"></div>
-</section>
-
-<section id="session" class="session" aria-labelledby="session-h">
-  <div class="wrap">
-    <div class="session-head">
-      <h2 id="session-h" tabindex="-1">Your session</h2>
-      <fieldset class="goal"><legend>The website has to</legend><div id="goal"></div></fieldset>
-    </div>
-    <div id="strip" class="strip" role="group" aria-label="The eight decisions and where each one stands"></div>
-    <p id="say" class="say" aria-live="polite"></p>
-    <div id="stage"><noscript><p>The session needs JavaScript. The rest of this page can be read without it.</p></noscript></div>
-    <p class="fine">The session runs entirely in your browser, with a fictional agency as the example. <a href="#scope">Technical scope</a></p>
+<section class="wrap hero">
+  <div>
+    <h1>Show your AI what you mean</h1>
+    <p class="lead">AI can build a website in minutes, and it will make design decisions you never approved. Visual Consensus lets you choose between real designs, writes down what you agreed, and checks that the build followed it.</p>
+    <div class="cta"><a class="btn" href="play/">Try a design</a><a class="btn alt" href="agent/">Use with your agent</a></div>
+    <p class="fine">Design by agreement, not assumption. Free to try, nothing to install, nothing sent anywhere.</p>
+  </div>
+  <div class="split">
+    <div class="proof" id="split"><div class="layer a"></div><div class="layer b"></div><input id="split-range" type="range" min="0" max="100" value="50" aria-label="Slide between the two readings of the same prompt"><span class="seam"></span><span class="tag a"></span><span class="tag b"></span></div>
+    <div class="splitcap"><p class="fine" id="split-say" aria-live="polite">Loading a live example.</p>
+      <div class="seg" id="split-pick" role="group" aria-label="Example"><button data-ex="estate" aria-pressed="true">Property agency</button><button data-ex="shop" aria-pressed="false">Furniture shop</button></div></div>
+    <p style="margin-top:12px"><a id="split-try" href="play/">Decide between them yourself</a></p>
   </div>
 </section>
 
-<section class="why wrap">
+<section class="band"><div class="wrap">
   <h2>Every prompt leaves decisions unmade</h2>
-  <div class="cols">
-    <div>
-      <p>Ask for a real estate website that feels premium and you haven’t said which typeface, how people get around, how many homes to show at once, or whether to show prices. The agent has to pick something for each. You find out what it picked once the page is built, then try to correct it with another prompt just as open to interpretation.</p>
-      <p>A model with better general taste would still be guessing at yours. In one study, 20 people with interface design training judged the same 600 pairs of generated screens. On average, two of them preferred the same screen 62% of the time, where chance alone would give about 50%. <a href="https://arxiv.org/abs/2511.20513">DesignPref, 2025 preprint</a></p>
-      <p>The missing information is yours, and it’s easier to give by choosing between two designs than by describing one. So we start with comparisons and end with decisions anyone can read.</p>
-    </div>
-    <figure class="loops">
-      <div class="loop"><h3>Prompt and correct</h3><div class="blocks"><i class="build">Build</i><i class="look">Look</i><i class="build">Rebuild</i><i class="look">Look</i><i class="build">Rebuild</i><i class="look">Look</i></div></div>
-      <div class="loop"><h3>Agree, then build</h3><div class="blocks"><i class="look">Look</i><i class="look">Look</i><i class="look">Look</i><i class="look">Look</i><i class="sign">Sign</i><i class="build">Build</i><i class="look">Check</i></div></div>
-      <figcaption>The principle, drawn rather than measured: do the looking before the building.</figcaption>
-    </figure>
-  </div>
-</section>
+  <p class="lead">Ask for a website that feels premium and you haven’t said which typeface, how people get around, or what the first screen is for. The agent picks something for each. You find out what it picked once the page is built.</p>
+  <p style="margin-top:1em">A model with better general taste would still be guessing at yours. In one study, 20 people with interface design training judged the same 600 pairs of generated screens. On average, two of them preferred the same screen 62% of the time, where chance alone would give about 50%. <a href="https://arxiv.org/abs/2511.20513">DesignPref, 2025 preprint</a></p>
+  <ol class="steps3">
+    <li><h3>Agree</h3><p>Compare two designs, or select any part of one and try alternatives. Rule things out, lock what you like, move a slider. Every choice is recorded and can be undone.</p></li>
+    <li><h3>Know</h3><p>Each suggestion states its reason and what that reason rests on: a published standard, research, expert advice, something seen on a live site, or our judgement. Your taste is kept separate from it.</p></li>
+    <li><h3>Fix</h3><p>You sign one agreement. Your coding agent builds from it, and a check reads the finished page and names every decision that wasn’t followed.</p></li>
+  </ol>
+  <div class="cta"><a class="btn alt" href="method/">How the method works</a></div>
+</div></section>
 
-<section id="method" class="status">
-  <div class="wrap">
-    <h2>From preference to a build you can check</h2>
-    <div class="parts">
-      <article>
-        <h3>Agree</h3>
-        <p class="gist">Find out what someone wants, settle the disagreements, and write the result down.</p>
-        <p>Each comparison changes up to three decisions. What comes next depends on what’s still unsettled. You can choose a whole direction, judge a single element, or leave a note for the builder.</p>
-        <p>When two choices contradict each other, or one works against the business goal, you see why and get a way to fix it. Nothing counts as agreed until you confirm it. The result exports as text or structured JSON, ready for a coding agent.</p>
-      </article>
-      <article>
-        <h3>Know</h3>
-        <p class="gist">Connect every design decision to what the business needs.</p>
-        <p>The real estate knowledge layer covers three business goals, eight decisions and 28 options. Change the goal and the recommendations change with it.</p>
-        <p>Every recommendation gives its reason and says what that reason rests on: a measurement, published advice, a live site or design judgement. You can disagree with it on the merits, and your choice goes on record.</p>
-      </article>
-      <article>
-        <h3>Fix</h3>
-        <p class="gist">Hold the build to what was approved.</p>
-        <p>The check reads the rendered page, including its elements, computed styles and layout, and names each decision that wasn’t followed. You can try it at the end of the session, on pages the demo generates.</p>
-        <p>Automated correction is where this layer is heading: propose a change, get it approved, apply it through the coding agent, and check again.</p>
-      </article>
-    </div>
+<section class="band" style="padding-top:0"><div class="wrap"><div class="night">
+  <div>
+    <h2>The Living Atlas</h2>
+    <p class="lead" style="margin-top:18px">The reasons behind our suggestions come from somewhere. The Atlas is where: published standards, research papers and reference articles, gathered by a pipeline, and cited only once the source has been read and its limits written down.</p>
+    <dl class="facts" id="atlas-facts"></dl>
+    <p class="fine" id="atlas-fresh" style="margin-top:14px"></p>
+    <div class="cta"><a class="btn sun" href="atlas/">Explore the Atlas</a></div>
   </div>
-</section>
+  <canvas id="atlas-sky" role="img" aria-label="The Atlas drawn as a night sky"></canvas>
+</div></div></section>
 
-<section id="intelligence" class="intel">
-  <div class="wrap">
-    <h2>Same industry, different problem</h2>
-    <p class="lead2">An agency chasing valuations, a luxury house and a marketplace need different answers to the same eight questions. Select a recommendation to see the reasoning behind it.</p>
-    <div class="intel-grid">
-      <div class="scroll"><table id="matrix"></table></div>
-      <aside id="why-cell" class="why-cell" aria-live="polite"></aside>
-    </div>
-    <p id="tally" class="fine"></p>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>A design agreement for your website</h2>
+  <p class="lead">One website, one fixed price, settled before your coding agent starts building. For freelancers and small agencies who build client sites with AI, and founders building their own.</p>
+  <div class="two">
+    <div><h3>What you receive</h3><ul><li>A comparison session prepared around your project, your content and your business goal.</li><li>A signed agreement covering every decision: what was chosen, why, what was ruled out, and how to check it.</li><li>A review of the finished build that names anything that departs from the agreement.</li></ul></div>
+    <div><h3>Where it comes from</h3><p>We built it because we needed it. Launching our own real estate project with AI coding agents, we stopped describing and started pointing: 97 numbered references, 30 selected, 81 written decisions by the end of launch day. <a href="method/#origin">The Avanlieu story</a></p><p>We prepare and review the first projects ourselves. <a href="method/#offer">What the offer covers</a></p></div>
   </div>
-</section>
-
-<section id="origin" class="origin wrap">
-  <h2>We built it because we needed it</h2>
-  <div class="cols">
-    <div>
-      <p>In December 2026 we were building <a href="https://avanlieu.com/">Avanlieu</a>, our real estate project, with AI coding agents. The agents could build whatever we described. Describing it was the hard part.</p>
-      <p>So we stopped describing. We numbered 97 design references, taken from live websites and our own pages, and pointed at the ones we meant. Thirty were selected.</p>
-    </div>
-    <div>
-      <p>Those selections became a written register: one entry per decision, with its source and where it applied. The agents built from the register instead of from our adjectives. By the end of launch day it held 81 decisions.</p>
-      <p>The board also showed us what a proper tool would need. Ninety-seven references is too many to judge at once, and contradictions between choices only surfaced when someone read them all. Visual Consensus compares two directions at a time and raises conflicts as they appear.</p>
-    </div>
-  </div>
-  <dl class="path"><div><dt>97</dt><dd>numbered references</dd></div><div><dt>30</dt><dd>selected</dd></div><div><dt>81</dt><dd>decisions in the register by the end of launch day</dd></div></dl>
-  <table class="reg">
-    <caption>How four selections became instructions</caption>
-    <thead><tr><th scope="col">Number</th><th scope="col">Selected reference</th><th scope="col">Decision in the register</th></tr></thead>
-    <tbody>
-      <tr><td><i class="dot">7</i></td><td>Saturated sky filling the screen, very large serif title</td><td>Opening of the homepage and the showroom, with a new image made for it</td></tr>
-      <tr><td><i class="dot">14</i></td><td>Facts set as large serif figures with small units</td><td>Facts and figures on every company page</td></tr>
-      <tr><td><i class="dot">30</i></td><td>The process drawn as rooms of a floor plan</td><td>Replaces the clay model on the homepage</td></tr>
-      <tr><td><i class="dot">38</i></td><td>Opening picture that recedes as you scroll</td><td>Homepage and showroom</td></tr>
-    </tbody>
-  </table>
-</section>
-
-<section id="offer" class="plan">
-  <div class="wrap">
-    <h2>The first product: a design agreement for your website</h2>
-    <p class="lead2">One website, one fixed price, settled before your coding agent starts building.</p>
-    <div class="cols">
-      <div>
-        <h3>Who it’s for</h3>
-        <p>Freelancers and small agencies who build client websites with AI, and founders building their own.</p>
-        <h3>What it replaces</h3>
-        <p>The loop of prompting, building, objecting and prompting again, where the only record of what was decided is a chat history.</p>
-        <h3>Why pay for it</h3>
-        <p>A freelancer gets the client’s sign-off before the work starts, and something to point to when opinions change. A founder gets a brief that says what they meant.</p>
-      </div>
-      <div>
-        <h3>What you receive</h3>
-        <ul>
-          <li>A comparison session prepared around your project, your content and your business goal.</li>
-          <li>A signed agreement covering every decision: what was chosen, why, what was ruled out, and how to check it.</li>
-          <li>The same agreement as text and JSON, for the coding agent you already use.</li>
-          <li>A review of the finished build that names anything that departs from the agreement.</li>
-        </ul>
-        <p>We prepare and review the first projects ourselves.</p>
-      </div>
-    </div>
-    <h3 class="next-h">From this demo to your project</h3>
-    <ol class="next">
-      <li><strong>Today: one worked example.</strong> A complete session for a real estate website, from first comparison to final check.</li>
-      <li><strong>Next: your project.</strong> The same process on your content, sold as a single agreement. A pilot will compare it with plain prompting on the same tasks.</li>
-      <li><strong>Then: inside your tools.</strong> Coding agents read the agreement directly, and the check runs on any website and proposes corrections for approval.</li>
-    </ol>
-    <p class="ask">Have a website to settle? <a href="mailto:jadekarrakchoupro2@gmail.com?subject=A%20website%20to%20settle">Email us about it</a></p>
-    <p class="fine"><a href="mailto:jadekarrakchoupro2@gmail.com?subject=A%20website%20to%20settle">jadekarrakchoupro2@gmail.com</a>, or <a href="https://github.com/LeJcleSta3lESSEC/visual-consensus/issues/new?title=I%20have%20a%20project%20to%20try">open an issue on GitHub</a></p>
-  </div>
-</section>
-
-<section id="scope" class="scope wrap">
-  <h2>Technical scope</h2>
-  <dl>
-    <div><dt>Preference model</dt><dd>A small statistical model and hand-written rules, running in your browser. The demo makes no AI model calls and sends nothing you choose anywhere.</dd></div>
-    <div><dt>Knowledge</dt><dd>Written by hand for one industry, after looking at published guidance and the homepages of four property sites and Avanlieu in December 2026.</dd></div>
-    <div><dt>Alternatives</dt><dd>Drawn from 28 prepared options. Generating them for a new project isn’t automated yet.</dd></div>
-    <div><dt>Final check</dt><dd>The coding agent is simulated by a script that either follows the agreement or breaks two decisions. The inspection is real, but reads only pages this demo generates. Inspecting other websites and correcting them automatically aren’t implemented.</dd></div>
-    <div><dt>Validation</dt><dd>The software is tested. Its effect on design outcomes hasn’t been measured; that’s the purpose of the pilot.</dd></div>
-    <div><dt>Example content</dt><dd>Orsel and its homes are fictional. The pictures are computer-generated, made for Avanlieu.</dd></div>
-  </dl>
-</section>
+  <p class="ask" style="margin-top:44px">Have a website to settle? <a href="mailto:jadekarrakchoupro2@gmail.com?subject=A%20website%20to%20settle">Email us about it</a></p>
+  <p class="fine" style="margin-top:8px"><a href="mailto:jadekarrakchoupro2@gmail.com?subject=A%20website%20to%20settle">jadekarrakchoupro2@gmail.com</a>, or <a href="https://github.com/LeJcleSta3lESSEC/visual-consensus/issues/new?title=I%20have%20a%20project%20to%20try">open an issue on GitHub</a></p>
+</div></section>
 </main>
-
-<footer class="wrap foot"><span>Visual Consensus</span><a href="https://github.com/LeJcleSta3lESSEC/visual-consensus">Source code</a></footer>
-
-<dialog id="pick" aria-labelledby="pick-h"></dialog>
-<script type="module" src="js/app.js"></script>
+<footer class="wrap foot"><span>Visual Consensus</span><nav aria-label="Footer"><a href="play/">Playground</a><a href="atlas/">Atlas</a><a href="method/">Method</a><a href="agent/">Use with your agent</a><a href="method/#scope">Technical scope</a><a href="https://github.com/LeJcleSta3lESSEC/visual-consensus">Source code</a></nav></footer>
+<script type="module" src="js/landing.js"></script>
 </body>
 </html>

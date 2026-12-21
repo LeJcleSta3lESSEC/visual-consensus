@@ -1,0 +1,5 @@
+{ "status": "ok", "message": { "items": [
+  { "DOI": "10.1000/shared.1", "title": ["A Shared Study of Menus"], "author": [ { "given": "Ada", "family": "Example" }, { "given": "Ben", "family": "Sample" } ], "issued": { "date-parts": [[2019, 4, 2]] }, "container-title": ["Journal of Fixtures"], "publisher": "Fixture Press", "URL": "https://doi.org/10.1000/shared.1", "type": "journal-article" },
+  { "DOI": "10.1000/alpha.2", "title": ["Alpha Only: Menus in Practice"], "author": [ { "given": "Cy", "family": "Test" } ], "issued": { "date-parts": [[2020]] }, "container-title": ["Journal of Fixtures"], "URL": "https://doi.org/10.1000/alpha.2", "type": "journal-article" },
+  { "DOI": "10.48550/arXiv.2401.00001", "title": ["A Preprint Listed by Two Sources"], "author": [ { "given": "Dee", "family": "Preprint" } ], "issued": { "date-parts": [[2024, 1, 1]] }, "publisher": "arXiv", "URL": "https://doi.org/10.48550/arXiv.2401.00001", "type": "journal-article" }
+] } }

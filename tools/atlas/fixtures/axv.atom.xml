@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:arxiv="http://arxiv.org/schemas/atom">
+  <entry>
+    <id>http://arxiv.org/abs/2401.00001v2</id>
+    <title>A Preprint Listed by
+      Two Sources</title>
+    <summary>Fixture abstract. It must never appear in the published index.</summary>
+    <published>2024-01-01T00:00:00Z</published>
+    <author><name>Dee Preprint</name></author>
+    <author><name>Eli Second</name></author>
+  </entry>
+</feed>

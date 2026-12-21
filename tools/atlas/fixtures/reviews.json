@@ -1,0 +1,5 @@
+{ "reviews": {
+  "note:visible-menus": { "concept": "Fixture concept: showing the main menu openly makes it more likely to be used than hiding it.", "basis": "measured", "read": "page", "limitations": "Fixture only.", "categories": ["navigation"], "goals": ["discovery"], "related": ["doi:10.1000/shared.1", "note:does-not-exist"], "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review" },
+  "doi:10.1000/shared.1": { "concept": "Fixture concept: a shared study that two sources both list, used to prove de-duplication.", "basis": "research", "read": "abstract", "limitations": null, "categories": ["navigation"], "goals": [], "related": [], "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review" },
+  "note:short-forms": { "concept": "too short", "basis": "advice", "read": "page", "reviewed_at": "2026-12-21", "reviewer": "x" }
+} }

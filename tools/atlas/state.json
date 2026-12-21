@@ -1,0 +1,400 @@
+{
+  "format": "visual-consensus/atlas-state",
+  "version": 1,
+  "updated": "2026-12-21T02:41:38.420Z",
+  "last_success": "2026-12-21T02:41:38.420Z",
+  "sources": {
+    "manual": {
+      "status": "ok",
+      "last_ok": "2026-12-21T02:41:38.420Z",
+      "last_attempt": "2026-12-21T02:41:38.420Z",
+      "error": null
+    },
+    "wcag": {
+      "status": "ok",
+      "last_ok": "2026-12-21T02:41:38.420Z",
+      "last_attempt": "2026-12-21T02:41:38.420Z",
+      "error": null
+    },
+    "arxiv": {
+      "status": "ok",
+      "last_ok": "2026-12-21T02:41:38.420Z",
+      "last_attempt": "2026-12-21T02:41:38.420Z",
+      "error": null
+    },
+    "crossref": {
+      "status": "ok",
+      "last_ok": "2026-12-21T02:41:38.420Z",
+      "last_attempt": "2026-12-21T02:41:38.420Z",
+      "error": null
+    },
+    "openalex": {
+      "status": "ok",
+      "last_ok": "2026-12-21T02:41:38.420Z",
+      "last_attempt": "2026-12-21T02:41:38.420Z",
+      "error": null
+    }
+  },
+  "records": {
+    "arxiv:1803.01537": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "7225555d89a86fae",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "arxiv:2201.00117": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 1,
+      "hash": "28d27a8b7b525e60",
+      "changed": "2026-12-21T02:34:15.319Z"
+    },
+    "arxiv:2408.00774": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 1,
+      "hash": "defdc929fbdac23f",
+      "changed": "2026-12-21T02:34:15.319Z"
+    },
+    "arxiv:2501.05434": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 1,
+      "hash": "29503dc6e17fea4b",
+      "changed": "2026-12-21T02:34:15.319Z"
+    },
+    "arxiv:2510.08783": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "d3614f02bb8bc05e",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "arxiv:2511.20513": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "16ee24f29bd14717",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "arxiv:2602.18445": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 1,
+      "hash": "c060bb4e2a16a37e",
+      "changed": "2026-12-21T02:34:15.319Z"
+    },
+    "arxiv:2604.09876": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "bcf6a85a8b082f01",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "arxiv:2605.04165": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "249a51c2f71c4ee1",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "arxiv:2609.34854": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "625434681affb14d",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "baymard:cart-abandonment-rate": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "842a0bf7632078e8",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "baymard:checkout-flow-average-form-fields": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "bd530e669f1bbed8",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "baymard:current-state-ecommerce-product-page-ux": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "c102e643425e0aec",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "baymard:current-state-of-checkout-ux": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "9d838916f7ec96c2",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "baymard:ensure-sufficient-image-resolution-and-zoom": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "cc8c5a1894d83134",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "baymard:inline-form-validation": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "901e3e940709183b",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "baymard:line-length-readability": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "5bf3ae3b5c0d54a5",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "doi:10.1016/j.artint.2010.05.005": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 1,
+      "hash": "f73887961f537af5",
+      "changed": "2026-12-21T02:34:15.319Z"
+    },
+    "doi:10.1016/j.jretconser.2021.102553": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 1,
+      "hash": "c8a6576103936268",
+      "changed": "2026-12-21T02:34:15.319Z"
+    },
+    "doi:10.1080/01449290500330448": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "e868f84011715103",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "doi:10.1093/iwc/iwab020": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 1,
+      "hash": "4573a1af956050b4",
+      "changed": "2026-12-21T02:34:15.319Z"
+    },
+    "doi:10.1109/ascc.2015.7244385": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 1,
+      "hash": "4f6ef2fc0f369be1",
+      "changed": "2026-12-21T02:34:15.319Z"
+    },
+    "doi:10.1109/dexa.2007.4312958": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 1,
+      "hash": "7c4d8781dac1b73f",
+      "changed": "2026-12-21T02:34:15.319Z"
+    },
+    "doi:10.1109/dexa.2007.53": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 1,
+      "hash": "bc0fafd3e9b6cf0e",
+      "changed": "2026-12-21T02:34:15.319Z"
+    },
+    "doi:10.1145/2470654.2481281": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "a9ec426ca44b2b3a",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "doi:10.1166/asl.2018.10773": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 1,
+      "hash": "03c1d2cbbd10fc49",
+      "changed": "2026-12-21T02:34:15.319Z"
+    },
+    "doi:10.1167/jov.25.9.2645": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 1,
+      "hash": "da269303a7258adb",
+      "changed": "2026-12-21T02:34:15.319Z"
+    },
+    "doi:10.17280/jdd.2009.9.3.005": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 1,
+      "hash": "243b21cdaac130de",
+      "changed": "2026-12-21T02:34:15.319Z"
+    },
+    "doi:10.21195/jidr.2014.13.3.004": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 1,
+      "hash": "adf7275743863d8d",
+      "changed": "2026-12-21T02:34:15.319Z"
+    },
+    "doi:10.3390/jtaer16060111": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 1,
+      "hash": "68eabdee4a4e28ee",
+      "changed": "2026-12-21T02:34:15.319Z"
+    },
+    "doi:10.5539/ies.v6n3p26": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 1,
+      "hash": "b893d40aa0960f11",
+      "changed": "2026-12-21T02:34:15.319Z"
+    },
+    "doi:10.56975/ijcrt.v14i4.305320": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 1,
+      "hash": "694551fa0073787b",
+      "changed": "2026-12-21T02:34:15.319Z"
+    },
+    "doi:10.61194/ijjm.v6i1.1502": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 1,
+      "hash": "4643ba53a44fad98",
+      "changed": "2026-12-21T02:34:15.319Z"
+    },
+    "nng:aesthetic-usability-effect": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "d0351a9832e7c683",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "nng:breadcrumbs": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "282d64eed1eb7e0c",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "nng:card-view-vs-list-view": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "280160b193bdc083",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "nng:comparison-tables": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "c737107d7919e87e",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "nng:errors-forms-design-guidelines": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "4a785a29668ad046",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "nng:hamburger-menus": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "4655cb69353f2cea",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "nng:legibility-readability-comprehension": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "c1d57912bfce0490",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "nng:web-form-design": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "0cc187861add1981",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "obs:avanlieu-home-2026-12-20": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "e892b19d274cbfa6",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "obs:purplebricks-home-2026-12-20": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "e76c3a0a04c6bc36",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "obs:rightmove-home-2026-12-20": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "69533b23f1445219",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "obs:themodernhouse-home-2026-12-20": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "32ea048fa76b737d",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "obs:zillow-home-2026-12-20": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "9954fa0b8eb20aee",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "wcag22:1.4.1": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "6aba28293d4e0fd2",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "wcag22:1.4.10": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "9f266b185304d5a4",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "wcag22:1.4.11": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "706ac93a6e731797",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "wcag22:1.4.12": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "cc04915e26e5ac51",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "wcag22:1.4.3": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "1c34a4295a488831",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "wcag22:1.4.4": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "49f273ed6bd9c657",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "wcag22:2.4.11": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "97424fa9fcec71a7",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "wcag22:2.4.6": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "ea8d8c294e228db0",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "wcag22:2.4.7": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "726ce00d26ab1fae",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "wcag22:2.5.8": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "439169bc1c1352c2",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "wcag22:3.2.3": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "77866400d0edc059",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "wcag22:3.3.1": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "41e459705973f888",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "wcag22:3.3.2": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "e1125329b6355141",
+      "changed": "2026-12-21T02:37:04.457Z"
+    },
+    "wcag22:3.3.7": {
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "version": 2,
+      "hash": "9e2c8403ee9adbc8",
+      "changed": "2026-12-21T02:37:04.457Z"
+    }
+  }
+}

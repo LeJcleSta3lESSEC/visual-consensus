@@ -820,8 +820,10 @@
   "purchase": {
    "gallery": {
     "text": "Someone close to buying wants to check angles quickly without losing the main picture.",
-    "basis": "judgement",
-    "evidence": [],
+    "basis": "measured",
+    "evidence": [
+     "baymard:ensure-sufficient-image-resolution-and-zoom"
+    ],
     "challenged_by": []
    },
    "info": {
@@ -838,14 +840,18 @@
    },
    "delivery": {
     "text": "Delivery cost is part of the price. Stating it before the bag avoids a surprise at the last step.",
-    "basis": "judgement",
-    "evidence": [],
+    "basis": "measured",
+    "evidence": [
+     "baymard:cart-abandonment-rate"
+    ],
     "challenged_by": []
    },
    "type": {
     "text": "Prices, options and delivery terms are small text. Even strokes keep them readable.",
-    "basis": "judgement",
-    "evidence": [],
+    "basis": "advice",
+    "evidence": [
+     "nng:legibility-readability-comprehension"
+    ],
     "challenged_by": []
    },
    "colour": {
@@ -856,8 +862,10 @@
    },
    "nav": {
     "text": "Visible categories let someone who came for a chair notice the table that goes with it.",
-    "basis": "judgement",
-    "evidence": [],
+    "basis": "measured",
+    "evidence": [
+     "nng:hamburger-menus"
+    ],
     "challenged_by": []
    }
   },
@@ -884,7 +892,9 @@
     "text": "Terms stay one tap away: findable for anyone who wants them, without turning the first screen into small print.",
     "basis": "judgement",
     "evidence": [],
-    "challenged_by": []
+    "challenged_by": [
+     "baymard:cart-abandonment-rate"
+    ]
    },
    "type": {
     "text": "Thin and thick strokes carry the editorial associations a design brand trades on.",
@@ -902,14 +912,18 @@
     "text": "A quiet bar keeps attention on the piece. People browse less; that is the price of focus.",
     "basis": "judgement",
     "evidence": [],
-    "challenged_by": []
+    "challenged_by": [
+     "nng:hamburger-menus"
+    ]
    }
   },
   "certainty": {
    "gallery": {
     "text": "People deciding on an expensive piece want every angle and the scale in a room before they commit.",
-    "basis": "judgement",
-    "evidence": [],
+    "basis": "measured",
+    "evidence": [
+     "baymard:ensure-sufficient-image-resolution-and-zoom"
+    ],
     "challenged_by": []
    },
    "info": {
@@ -926,14 +940,18 @@
    },
    "delivery": {
     "text": "For a large item, how it arrives and whether it can go back are part of the decision.",
-    "basis": "judgement",
-    "evidence": [],
+    "basis": "measured",
+    "evidence": [
+     "baymard:cart-abandonment-rate"
+    ],
     "challenged_by": []
    },
    "type": {
     "text": "Tables of measurements need letters that hold up at small sizes.",
-    "basis": "judgement",
-    "evidence": [],
+    "basis": "advice",
+    "evidence": [
+     "nng:legibility-readability-comprehension"
+    ],
     "challenged_by": []
    },
    "colour": {
@@ -944,13 +962,30 @@
    },
    "nav": {
     "text": "Someone researching will compare with other pieces, so the way to them stays visible.",
-    "basis": "judgement",
-    "evidence": [],
+    "basis": "measured",
+    "evidence": [
+     "nng:hamburger-menus"
+    ],
     "challenged_by": []
    }
   }
  },
- "evidence": {},
+ "evidence": {
+  "baymard:cart-abandonment-rate": {
+   "label": "Baymard Institute: cart abandonment statistics",
+   "url": "https://baymard.com/blog/cart-abandonment-rate"
+  },
+  "baymard:ensure-sufficient-image-resolution-and-zoom": {
+   "label": "Baymard Institute: product image resolution and zoom"
+  },
+  "nng:legibility-readability-comprehension": {
+   "label": "Nielsen Norman Group: legibility, readability and comprehension"
+  },
+  "nng:hamburger-menus": {
+   "label": "Nielsen Norman Group: hamburger menus and hidden navigation",
+   "url": "https://www.nngroup.com/articles/hamburger-menus/"
+  }
+ },
  "clashes": [
   {
    "id": "quiet-link",

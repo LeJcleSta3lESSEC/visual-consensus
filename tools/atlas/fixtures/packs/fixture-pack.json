@@ -1,0 +1,15 @@
+{ "id": "fixture-pack", "name": "Fixture pack",
+  "objectives": [ { "id": "discovery", "name": "Discovery" }, { "id": "leads", "name": "Leads" } ],
+  "dimensions": [
+    { "id": "menu", "name": "Menu", "options": [ { "id": "hidden", "name": "Hidden menu", "fit": { "discovery": 0.2, "leads": 0.5 } }, { "id": "visible", "name": "Visible menu", "fit": { "discovery": 0.9, "leads": 0.6 } } ] },
+    { "id": "form", "name": "Form", "options": [ { "id": "long", "name": "Long form", "fit": { "discovery": 0.4, "leads": 0.1 } }, { "id": "short", "name": "Short form", "fit": { "discovery": 0.5, "leads": 0.8 } } ] }
+  ],
+  "reasons": {
+    "discovery": {
+      "menu": { "text": "A visible menu is used more than a hidden one. <b>markup must be stripped</b>", "basis": "measured", "evidence": ["note:visible-menus", "note:not-in-atlas"], "challenged_by": ["doi:10.1000/alpha.2"] }
+    },
+    "leads": {
+      "form": { "text": "Short forms are completed more often.", "basis": "advice", "evidence": ["note:short-forms"], "challenged_by": [] }
+    }
+  }
+}

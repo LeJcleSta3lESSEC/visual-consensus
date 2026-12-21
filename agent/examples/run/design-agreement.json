@@ -1,0 +1,332 @@
+{
+  "format": "visual-consensus/agreement",
+  "version": "0.2",
+  "created": "2026-12-21T02:41:08.352Z",
+  "revision": 9,
+  "project": {
+    "pack": "vc-landing",
+    "pack_revision": 1,
+    "name": "Visual Consensus landing page",
+    "brand": "Visual Consensus"
+  },
+  "objective": {
+    "id": "try",
+    "name": "Get people to try it",
+    "audience": "A visitor who has never heard of the product"
+  },
+  "status": "approved",
+  "decisions": [
+    {
+      "id": "headline",
+      "name": "Headline",
+      "scope": "First screen",
+      "choice": {
+        "id": "show",
+        "label": "Show your AI what you mean",
+        "means": "A plain promise about what the visitor can do"
+      },
+      "state": "agreed",
+      "settled_by": "you kept it",
+      "recommendation": {
+        "id": "show",
+        "label": "Show your AI what you mean",
+        "reason": "A first-time visitor needs to know what they can do here before they care why.",
+        "basis": "judgement",
+        "basis_label": "Our design judgement",
+        "evidence": [],
+        "challenged_by": []
+      },
+      "follows_recommendation": true,
+      "preference": {
+        "id": "show",
+        "label": "Show your AI what you mean",
+        "strength": "stated",
+        "comparisons": 1
+      },
+      "reason": "A first-time visitor needs to know what they can do here before they care why.",
+      "alternatives": [
+        {
+          "id": "agree",
+          "label": "Design by agreement, not assumption",
+          "status": "not chosen"
+        },
+        {
+          "id": "stop",
+          "label": "Stop correcting your AI’s design guesses",
+          "status": "not chosen"
+        }
+      ],
+      "note": null,
+      "tests": [
+        {
+          "id": "headline.show",
+          "describe": "The main heading reads “Show your AI what you mean”.",
+          "checks": [
+            {
+              "selector": "main h1",
+              "text": "Show your AI what you mean"
+            }
+          ],
+          "state": "untested"
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "name": "Proof on the first screen",
+      "scope": "First screen, beside the headline",
+      "choice": {
+        "id": "split",
+        "label": "One frame, two readings",
+        "means": "A slider reveals two designs built from the same prompt"
+      },
+      "state": "locked",
+      "settled_by": "you kept it",
+      "recommendation": {
+        "id": "split",
+        "label": "One frame, two readings",
+        "reason": "The product’s claim is that showing beats describing. The first screen should do that, not say it.",
+        "basis": "judgement",
+        "basis_label": "Our design judgement",
+        "evidence": [],
+        "challenged_by": []
+      },
+      "follows_recommendation": true,
+      "preference": {
+        "id": "split",
+        "label": "One frame, two readings",
+        "strength": "stated",
+        "comparisons": 1
+      },
+      "reason": "The product’s claim is that showing beats describing. The first screen should do that, not say it.",
+      "alternatives": [
+        {
+          "id": "pair",
+          "label": "Two designs side by side",
+          "status": "not chosen"
+        },
+        {
+          "id": "words",
+          "label": "Words only",
+          "status": "not chosen"
+        }
+      ],
+      "note": null,
+      "tests": [
+        {
+          "id": "proof.split",
+          "describe": "The first screen holds one frame with a slider between two live designs.",
+          "checks": [
+            {
+              "selector": ".hero .split input[type=range]",
+              "exists": true
+            },
+            {
+              "selector": ".hero .split .layer",
+              "count": {
+                "is": 2
+              }
+            }
+          ],
+          "state": "untested"
+        }
+      ]
+    },
+    {
+      "id": "action",
+      "name": "Next step",
+      "scope": "Buttons under the headline",
+      "choice": {
+        "id": "two",
+        "label": "Try it, or use it with your agent",
+        "means": "Two buttons: the playground and the agent guide"
+      },
+      "state": "agreed",
+      "settled_by": "you chose it",
+      "recommendation": {
+        "id": "two",
+        "label": "Try it, or use it with your agent",
+        "reason": "Two kinds of visitor arrive: people with a website and people with an agent. Each gets one obvious door.",
+        "basis": "judgement",
+        "basis_label": "Our design judgement",
+        "evidence": [],
+        "challenged_by": []
+      },
+      "follows_recommendation": true,
+      "preference": {
+        "id": "two",
+        "label": "Try it, or use it with your agent",
+        "strength": "stated",
+        "comparisons": 1
+      },
+      "reason": "Two kinds of visitor arrive: people with a website and people with an agent. Each gets one obvious door.",
+      "alternatives": [
+        {
+          "id": "one",
+          "label": "Try it",
+          "status": "not chosen"
+        },
+        {
+          "id": "ask",
+          "label": "Try it, or talk to us",
+          "status": "not chosen"
+        }
+      ],
+      "note": null,
+      "tests": [
+        {
+          "id": "action.two",
+          "describe": "Exactly two buttons under the headline: one opens the playground, one the agent guide.",
+          "checks": [
+            {
+              "selector": ".hero .cta .btn",
+              "count": {
+                "is": 2
+              }
+            },
+            {
+              "selector": ".hero .cta a[href=\"play/\"]",
+              "exists": true
+            },
+            {
+              "selector": ".hero .cta a[href=\"agent/\"]",
+              "exists": true
+            }
+          ],
+          "state": "untested"
+        }
+      ]
+    },
+    {
+      "id": "atlas",
+      "name": "The Atlas on this page",
+      "scope": "Below the method",
+      "choice": {
+        "id": "live",
+        "label": "A live view of it",
+        "means": "A dark section drawing the real index, with its counts"
+      },
+      "state": "agreed",
+      "settled_by": "you kept it",
+      "recommendation": {
+        "id": "live",
+        "label": "A live view of it",
+        "reason": "A live view shows the sources exist and are current, which a sentence cannot.",
+        "basis": "judgement",
+        "basis_label": "Our design judgement",
+        "evidence": [],
+        "challenged_by": []
+      },
+      "follows_recommendation": true,
+      "preference": {
+        "id": "live",
+        "label": "A live view of it",
+        "strength": "stated",
+        "comparisons": 1
+      },
+      "reason": "A live view shows the sources exist and are current, which a sentence cannot.",
+      "alternatives": [
+        {
+          "id": "line",
+          "label": "One line and a link",
+          "status": "not chosen"
+        },
+        {
+          "id": "none",
+          "label": "Only in the menu",
+          "status": "not chosen"
+        }
+      ],
+      "note": null,
+      "tests": [
+        {
+          "id": "atlas.live",
+          "describe": "The page has a section that draws the Atlas index and states its counts.",
+          "checks": [
+            {
+              "selector": ".night canvas",
+              "exists": true
+            },
+            {
+              "selector": "#atlas-facts",
+              "exists": true
+            }
+          ],
+          "state": "untested"
+        }
+      ]
+    },
+    {
+      "id": "offer",
+      "name": "The paid service",
+      "scope": "End of the page",
+      "choice": {
+        "id": "end",
+        "label": "Its own section, with the email",
+        "means": "What you receive, and how to ask, at the end of the page"
+      },
+      "state": "agreed",
+      "settled_by": "you chose it",
+      "recommendation": {
+        "id": "link",
+        "label": "A link to the method page",
+        "reason": "Someone who tried it and liked it should find the paid route without hunting.",
+        "basis": "judgement",
+        "basis_label": "Our design judgement",
+        "evidence": [],
+        "challenged_by": []
+      },
+      "follows_recommendation": false,
+      "preference": {
+        "id": "end",
+        "label": "Its own section, with the email",
+        "strength": "stated",
+        "comparisons": 1
+      },
+      "reason": "The client’s own preference, chosen over the recommendation for this objective.",
+      "alternatives": [
+        {
+          "id": "link",
+          "label": "A link to the method page",
+          "status": "not chosen"
+        }
+      ],
+      "note": null,
+      "tests": [
+        {
+          "id": "offer.end",
+          "describe": "The page ends with the offer and a visible email address.",
+          "checks": [
+            {
+              "selector": "main a[href^=\"mailto:\"]",
+              "exists": true
+            },
+            {
+              "selector": "main .ask",
+              "exists": true
+            }
+          ],
+          "state": "untested"
+        }
+      ]
+    }
+  ],
+  "values": [],
+  "tokens": {},
+  "accepted_tensions": [],
+  "protected": [
+    "The slider works with a mouse, a finger and the arrow keys.",
+    "The page is usable at 375 pixels wide.",
+    "Nothing moves for people who ask for reduced motion."
+  ],
+  "history": {
+    "events": 9,
+    "comparisons": 1,
+    "single_change_comparisons": 0,
+    "guessed_right": 1,
+    "guessed_of": 1
+  },
+  "consent": {
+    "share_with_atlas": false
+  }
+}

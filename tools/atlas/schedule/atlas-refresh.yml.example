@@ -1,0 +1,48 @@
+# Living Atlas daily refresh: PREPARED, NOT ENABLED.
+#
+# This file does nothing where it is. To switch the daily refresh on, the repository owner must:
+#   1. Copy it to  .github/workflows/atlas-refresh.yml  (repository root = the site folder) and push.
+#   2. In GitHub: Settings > Actions > General > Workflow permissions > "Read and write permissions"
+#      (the job commits the refreshed data back to the branch).
+#   3. Set "enabled": true in the "schedule" block of tools/atlas/sources.json so the public
+#      manifest stops saying "prepared, not enabled".
+#   4. If the site is served by GitHub Pages from this branch, each commit redeploys it. Note that a
+#      commit is made on every successful run, because last_checked timestamps move even when no
+#      record changed.
+# No secrets, keys or accounts are needed. The run uses only public, permitted metadata sources
+# listed in tools/atlas/sources.json and respects their rate limits (about 30 s per run).
+name: Atlas refresh
+
+on:
+  schedule:
+    - cron: "17 5 * * *"      # once a day, 05:17 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atlas-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Offline tests
+        run: node --test tools/atlas/atlas.test.mjs
+      - name: Ingest
+        # exit code 2 = no source succeeded and nothing was published; the job fails and nothing is committed
+        run: node tools/atlas/ingest.mjs
+      - name: Commit refreshed data
+        run: |
+          git config user.name "atlas-refresh"
+          git config user.email "atlas-refresh@users.noreply.github.com"
+          git add atlas/data/index.json atlas/data/manifest.json tools/atlas/state.json
+          git diff --cached --quiet || git commit -m "Atlas: scheduled refresh"
+          git push

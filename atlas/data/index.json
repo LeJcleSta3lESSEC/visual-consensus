@@ -1,0 +1,2828 @@
+{
+  "format": "visual-consensus/atlas",
+  "version": 1,
+  "generated": "2026-12-21T02:41:38.420Z",
+  "categories": [
+    {
+      "id": "preference-learning",
+      "name": "Preference learning"
+    },
+    {
+      "id": "real-estate",
+      "name": "Real estate"
+    },
+    {
+      "id": "commerce",
+      "name": "Commerce"
+    },
+    {
+      "id": "accessibility",
+      "name": "Accessibility"
+    },
+    {
+      "id": "typography-composition",
+      "name": "Typography and composition"
+    },
+    {
+      "id": "navigation",
+      "name": "Navigation"
+    },
+    {
+      "id": "forms",
+      "name": "Forms"
+    },
+    {
+      "id": "aesthetics-perception",
+      "name": "Aesthetics and perception"
+    }
+  ],
+  "sources": [
+    {
+      "id": "manual",
+      "name": "Curated references and own observations",
+      "type": "manual",
+      "url": null,
+      "license": "Links and our own short commentary. No article text, screenshots or brand assets are copied.",
+      "attribution": null
+    },
+    {
+      "id": "wcag",
+      "name": "W3C Web Content Accessibility Guidelines 2.2",
+      "type": "feed",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "license": "W3C Document License (2023 version), https://www.w3.org/copyright/document-license-2023/ : copying and distribution permitted with a link to the original and the copyright notice; no derivative technical specifications.",
+      "attribution": "Copyright © 2020-2024 World Wide Web Consortium. https://www.w3.org/copyright/document-license-2023/"
+    },
+    {
+      "id": "arxiv",
+      "name": "arXiv API",
+      "type": "api",
+      "url": "https://arxiv.org/",
+      "license": "arXiv descriptive metadata (title, authors, identifiers, abstract, categories) is available under CC0 1.0 per the Terms of Use for arXiv APIs. The papers themselves keep their own licences and are not copied.",
+      "attribution": "Thank you to arXiv for use of its open access interoperability."
+    },
+    {
+      "id": "crossref",
+      "name": "Crossref REST API",
+      "type": "api",
+      "url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+      "license": "Crossref states that no sign-up is required, that almost none of the metadata is subject to copyright and that it may be used for any purpose; some abstracts may be copyrighted, so abstracts are not requested.",
+      "attribution": null
+    },
+    {
+      "id": "openalex",
+      "name": "OpenAlex API",
+      "type": "api",
+      "url": "https://openalex.org/",
+      "license": "OpenAlex data is released under CC0.",
+      "attribution": null
+    }
+  ],
+  "records": [
+    {
+      "id": "arxiv:1803.01537",
+      "source": "arxiv",
+      "seen_in": [
+        "arxiv"
+      ],
+      "kind": "paper",
+      "title": "Predicting Webpage Aesthetics with Heatmap Entropy",
+      "url": "https://arxiv.org/abs/1803.01537",
+      "doi": null,
+      "authors": [
+        "Zhenyu Gu",
+        "Chenhao Jin",
+        "Zhanxun Dong",
+        "Danni Chang"
+      ],
+      "publisher": "arXiv",
+      "published": "2018-03-05",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "aesthetics-perception"
+      ],
+      "goals": [],
+      "status": "reviewed",
+      "basis": "research",
+      "read": "abstract",
+      "concept": "Where eyes land in the first seconds relates to how good a page is judged to look: with 30 observers and 40 web pages shown for 3 seconds each, a measure of how spread out the gaze was correlated with aesthetic ratings (r = -0.65 for the improved measure) and separated good-looking from bad-looking pages with roughly 85% accuracy.",
+      "limitations": "Preprint; abstract only. Thirty observers and forty pages; a correlation, not proof that calmer attention causes higher ratings.",
+      "related": [
+        "doi:10.1145/2470654.2481281",
+        "doi:10.1080/01449290500330448"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "7225555d89a86fae",
+      "version": 2
+    },
+    {
+      "id": "arxiv:2201.00117",
+      "source": "arxiv",
+      "seen_in": [
+        "arxiv"
+      ],
+      "kind": "paper",
+      "title": "Usability and Aesthetics: Better Together for Automated Repair of Web Pages",
+      "url": "https://arxiv.org/abs/2201.00117",
+      "doi": null,
+      "authors": [
+        "Thanh Le-Cong",
+        "Xuan Bach D. Le",
+        "Quyet-Thang Huynh",
+        "Phi-Le Nguyen"
+      ],
+      "publisher": "arXiv",
+      "published": "2022-01-01",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "aesthetics-perception"
+      ],
+      "goals": [],
+      "status": "candidate",
+      "basis": null,
+      "read": "metadata",
+      "concept": null,
+      "limitations": null,
+      "related": [],
+      "reviewed_at": null,
+      "reviewer": null,
+      "hash": "28d27a8b7b525e60",
+      "version": 1
+    },
+    {
+      "id": "arxiv:2408.00774",
+      "source": "arxiv",
+      "seen_in": [
+        "arxiv"
+      ],
+      "kind": "paper",
+      "title": "Fuzzy Logic Approach For Visual Analysis Of Websites With K-means Clustering-based Color Extraction",
+      "url": "https://arxiv.org/abs/2408.00774",
+      "doi": null,
+      "authors": [
+        "Tamiris Abildayeva",
+        "Pakizar Shamoi"
+      ],
+      "publisher": "arXiv",
+      "published": "2024-07-16",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "aesthetics-perception"
+      ],
+      "goals": [],
+      "status": "candidate",
+      "basis": null,
+      "read": "metadata",
+      "concept": null,
+      "limitations": null,
+      "related": [],
+      "reviewed_at": null,
+      "reviewer": null,
+      "hash": "defdc929fbdac23f",
+      "version": 1
+    },
+    {
+      "id": "arxiv:2501.05434",
+      "source": "arxiv",
+      "seen_in": [
+        "arxiv"
+      ],
+      "kind": "paper",
+      "title": "GraspR: A Computational Model of Spatial User Preferences for Adaptive Grasp UI Design",
+      "url": "https://arxiv.org/abs/2501.05434",
+      "doi": "10.1145/3746059.3747744",
+      "authors": [
+        "Arthur Caetano",
+        "Yunhao Luo",
+        "Adwait Sharma",
+        "Misha Sra"
+      ],
+      "publisher": "arXiv",
+      "published": "2025-01-09",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "preference-learning"
+      ],
+      "goals": [],
+      "status": "candidate",
+      "basis": null,
+      "read": "metadata",
+      "concept": null,
+      "limitations": null,
+      "related": [],
+      "reviewed_at": null,
+      "reviewer": null,
+      "hash": "29503dc6e17fea4b",
+      "version": 1
+    },
+    {
+      "id": "arxiv:2510.08783",
+      "source": "arxiv",
+      "seen_in": [
+        "arxiv"
+      ],
+      "kind": "paper",
+      "title": "MLLM as a UI Judge: Benchmarking Multimodal LLMs for Predicting Human Perception of User Interfaces",
+      "url": "https://arxiv.org/abs/2510.08783",
+      "doi": null,
+      "authors": [
+        "Reuben A. Luera",
+        "Ryan Rossi",
+        "Franck Dernoncourt",
+        "Samyadeep Basu",
+        "Sungchul Kim",
+        "Subhojyoti Mukherjee",
+        "Puneet Mathur",
+        "Ruiyi Zhang",
+        "Jihyung Kil",
+        "Nedim Lipka",
+        "Seunghyun Yoon",
+        "Jiuxiang Gu"
+      ],
+      "publisher": "arXiv",
+      "published": "2025-10-09",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "preference-learning"
+      ],
+      "goals": [],
+      "status": "reviewed",
+      "basis": "research",
+      "read": "abstract",
+      "concept": "Multimodal language models can stand in for people's opinions of an interface only partly: benchmarked against crowdsourced human judgements of 30 interfaces, the models came close to human preferences on some qualities and diverged on others.",
+      "limitations": "Preprint; abstract only. Thirty interfaces is a small set, and the abstract does not say which qualities matched and which did not.",
+      "related": [
+        "arxiv:2511.20513",
+        "arxiv:2609.34854"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "d3614f02bb8bc05e",
+      "version": 2
+    },
+    {
+      "id": "arxiv:2511.20513",
+      "source": "arxiv",
+      "seen_in": [
+        "arxiv"
+      ],
+      "kind": "paper",
+      "title": "DesignPref: Capturing Personal Preferences in Visual Design Generation",
+      "url": "https://arxiv.org/abs/2511.20513",
+      "doi": null,
+      "authors": [
+        "Yi-Hao Peng",
+        "Jeffrey P. Bigham",
+        "Jason Wu"
+      ],
+      "publisher": "arXiv",
+      "published": "2025-11-25",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "preference-learning"
+      ],
+      "goals": [
+        "personalisation"
+      ],
+      "status": "reviewed",
+      "basis": "research",
+      "read": "abstract",
+      "concept": "Trained designers often disagree about which generated interface is better: in about 12,000 pairwise comparisons rated by 20 professional designers, agreement on the simple better-or-worse choice was low (Krippendorff's alpha 0.25, mean pairwise agreement 0.624). Judges tuned to one designer predicted that designer's choices better than a judge trained on the majority vote.",
+      "limitations": "Preprint, not peer reviewed as far as we know. We read the abstract; the 0.624 agreement figure was checked in the paper's HTML full text, the rest of the paper was not read. Screens were generated UI designs judged by designers, not live websites judged by customers.",
+      "related": [
+        "arxiv:2604.09876",
+        "arxiv:2510.08783"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "16ee24f29bd14717",
+      "version": 2
+    },
+    {
+      "id": "arxiv:2602.18445",
+      "source": "arxiv",
+      "seen_in": [
+        "arxiv"
+      ],
+      "kind": "paper",
+      "title": "Emergent Dark Patterns in AI-Generated User Interfaces",
+      "url": "https://arxiv.org/abs/2602.18445",
+      "doi": null,
+      "authors": [
+        "Daksh Pandey"
+      ],
+      "publisher": "arXiv",
+      "published": "2026-01-14",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "preference-learning"
+      ],
+      "goals": [],
+      "status": "candidate",
+      "basis": null,
+      "read": "metadata",
+      "concept": null,
+      "limitations": null,
+      "related": [],
+      "reviewed_at": null,
+      "reviewer": null,
+      "hash": "c060bb4e2a16a37e",
+      "version": 1
+    },
+    {
+      "id": "arxiv:2604.09876",
+      "source": "arxiv",
+      "seen_in": [
+        "arxiv",
+        "openalex"
+      ],
+      "kind": "paper",
+      "title": "Efficient Personalization of Generative User Interfaces",
+      "url": "https://arxiv.org/abs/2604.09876",
+      "doi": null,
+      "authors": [
+        "Yi-Hao Peng",
+        "Jeffrey P. Bigham",
+        "Jason Wu"
+      ],
+      "publisher": "arXiv",
+      "published": "2026-04-10",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "preference-learning"
+      ],
+      "goals": [
+        "personalisation"
+      ],
+      "status": "reviewed",
+      "basis": "research",
+      "read": "abstract",
+      "concept": "A person's taste in generated interfaces can be learned from a handful of A-or-B choices. Twenty participants judged the same 600 pairs and disagreed substantially (alpha 0.25); a method that models a new user as a weighted mix of earlier users, from eight adaptively chosen comparisons, produced interfaces that 12 new users preferred over the baselines, including shared guidelines and their own written preferences.",
+      "limitations": "Preprint. We read the abstract; the 'eight adaptively selected comparisons' detail was checked in the paper's HTML full text. Small samples (20 and 12 people); generated UIs rather than complete live websites.",
+      "related": [
+        "arxiv:2511.20513"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "bcf6a85a8b082f01",
+      "version": 2
+    },
+    {
+      "id": "arxiv:2605.04165",
+      "source": "arxiv",
+      "seen_in": [
+        "arxiv"
+      ],
+      "kind": "paper",
+      "title": "FlowEval: Reference-based Evaluation of Generated User Interfaces",
+      "url": "https://arxiv.org/abs/2605.04165",
+      "doi": null,
+      "authors": [
+        "Jason Wu",
+        "Priyan Vaithilingam",
+        "Eldon Schoop",
+        "Jeffrey Nichols",
+        "Titus Barik"
+      ],
+      "publisher": "arXiv",
+      "published": "2026-05-05",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "preference-learning"
+      ],
+      "goals": [],
+      "status": "reviewed",
+      "basis": "research",
+      "read": "abstract",
+      "concept": "A generated interface can be checked by whether it supports the same interaction flows as a real site: comparing navigation traces from real websites with traces from their generated counterparts gave scores that, in a small study with expert evaluators, correlated strongly with the experts' judgements.",
+      "limitations": "Preprint; abstract only. The authors themselves call the validation study small-scale.",
+      "related": [
+        "arxiv:2609.34854"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "249a51c2f71c4ee1",
+      "version": 2
+    },
+    {
+      "id": "arxiv:2609.34854",
+      "source": "arxiv",
+      "seen_in": [
+        "arxiv"
+      ],
+      "kind": "paper",
+      "title": "AUV-Bench: Aesthetic Understanding and Generation Evaluation for User Interfaces",
+      "url": "https://arxiv.org/abs/2609.34854",
+      "doi": null,
+      "authors": [
+        "Zhijie Deng",
+        "Ling Li",
+        "Junhao Ji",
+        "Siwei Lyu",
+        "Zhipeng Xu",
+        "Zulong Chen",
+        "Rongyao Fang",
+        "Shuai Bai",
+        "Xuming Hu",
+        "Jiaheng Wei"
+      ],
+      "publisher": "arXiv",
+      "published": "2026-09-28",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "preference-learning",
+        "aesthetics-perception"
+      ],
+      "goals": [],
+      "status": "reviewed",
+      "basis": "research",
+      "read": "abstract",
+      "concept": "Current AI models judge interface aesthetics better than they act on that judgement: on a benchmark built with professional designers around 1,395 web interfaces, 12 models agreed moderately with designers on overall aesthetic scores, but getting the full diagnosis right peaked at 24.7%, and a correct diagnosis did not reliably lead to a successful repair.",
+      "limitations": "Preprint; abstract only. A benchmark of model behaviour, not a study of website visitors.",
+      "related": [
+        "arxiv:2510.08783"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "625434681affb14d",
+      "version": 2
+    },
+    {
+      "id": "baymard:cart-abandonment-rate",
+      "source": "manual",
+      "seen_in": [
+        "manual"
+      ],
+      "kind": "reference",
+      "title": "Cart Abandonment Rate: 50 Statistics & Why People Abandon (2026)",
+      "url": "https://baymard.com/blog/cart-abandonment-rate",
+      "doi": null,
+      "authors": [
+        "Richard Lam"
+      ],
+      "publisher": "Baymard Institute",
+      "published": "2026-10-28",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "commerce"
+      ],
+      "goals": [
+        "purchase"
+      ],
+      "status": "reviewed",
+      "basis": "measured",
+      "read": "page",
+      "concept": "About seven in ten online shopping carts are abandoned: Baymard's average of 50 published studies is 70.22%. Leaving aside people who were only browsing, the reasons shoppers gave most often were extra costs such as shipping, tax and fees (40%), slow delivery (20%), not trusting the site with card details (19%), being made to create an account (18%) and a checkout that was too long or complicated (17%).",
+      "limitations": "An unweighted average of studies from 2006 to 2025 with differing methods; the reasons come from Baymard's survey of US online shoppers. The page is updated over time, so the figures are as read on 21 December 2026. We read the top sections only.",
+      "related": [
+        "baymard:checkout-flow-average-form-fields",
+        "baymard:current-state-of-checkout-ux"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "842a0bf7632078e8",
+      "version": 2
+    },
+    {
+      "id": "baymard:checkout-flow-average-form-fields",
+      "source": "manual",
+      "seen_in": [
+        "manual"
+      ],
+      "kind": "reference",
+      "title": "Checkout Optimization: 5 Ways to Minimize Form Fields in Checkout",
+      "url": "https://baymard.com/research-articles/checkout-flow-average-form-fields",
+      "doi": null,
+      "authors": [
+        "Edward Scott"
+      ],
+      "publisher": "Baymard Institute",
+      "published": "2024-06-26",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "commerce",
+        "forms"
+      ],
+      "goals": [
+        "purchase"
+      ],
+      "status": "reviewed",
+      "basis": "measured",
+      "read": "page",
+      "concept": "In checkout the number of form fields matters more than the number of steps. Baymard's 2024 benchmark found the average checkout had 5.1 steps and 11.3 form fields, while most sites need only about 8 fields; fewer visible fields means less perceived effort.",
+      "limitations": "Figures are from Baymard's benchmark of large US and European retailers in 2024; the detailed research behind them is paid and was not read. We read the key takeaways and the first sections.",
+      "related": [
+        "nng:web-form-design",
+        "baymard:cart-abandonment-rate",
+        "wcag22:3.3.7"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "bd530e669f1bbed8",
+      "version": 2
+    },
+    {
+      "id": "baymard:current-state-ecommerce-product-page-ux",
+      "source": "manual",
+      "seen_in": [
+        "manual"
+      ],
+      "kind": "reference",
+      "title": "Product Page UX Best Practices 2026",
+      "url": "https://baymard.com/research-articles/current-state-ecommerce-product-page-ux",
+      "doi": null,
+      "authors": [
+        "Edward Scott"
+      ],
+      "publisher": "Baymard Institute",
+      "published": "2023-10-24",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "commerce"
+      ],
+      "goals": [
+        "purchase"
+      ],
+      "status": "reviewed",
+      "basis": "measured",
+      "read": "page",
+      "concept": "Product pages decide most purchases yet often underperform: in Baymard's benchmark only 48% of leading desktop sites and 38% of mobile sites had a decent or good product page experience, and test participants abandoned suitable products purely because of fixable page problems.",
+      "limitations": "Ratings are Baymard's own scoring of 155+ benchmarked sites; article first published 2023 and updated March 2026. We read the key takeaways and the state-of-play section, not the ten best practices.",
+      "related": [
+        "baymard:ensure-sufficient-image-resolution-and-zoom",
+        "nng:comparison-tables"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "c102e643425e0aec",
+      "version": 2
+    },
+    {
+      "id": "baymard:current-state-of-checkout-ux",
+      "source": "manual",
+      "seen_in": [
+        "manual"
+      ],
+      "kind": "reference",
+      "title": "Checkout UX Best Practices 2026",
+      "url": "https://baymard.com/research-articles/current-state-of-checkout-ux",
+      "doi": null,
+      "authors": [
+        "Edward Scott"
+      ],
+      "publisher": "Baymard Institute",
+      "published": "2024-11-13",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "commerce"
+      ],
+      "goals": [
+        "purchase"
+      ],
+      "status": "reviewed",
+      "basis": "measured",
+      "read": "page",
+      "concept": "Most checkouts still have clear room to improve: in Baymard's 2026 benchmark 59% of leading desktop and mobile sites rated mediocre or worse for checkout experience, and in its survey of over 1,000 shoppers 17% had recently abandoned a purchase because checkout was too long or complex.",
+      "limitations": "Ratings are Baymard's own scoring of leading US and European sites; the article says the underlying checkout research is being retested. We read the key statistics and the opening section, not the ten recommendations.",
+      "related": [
+        "baymard:cart-abandonment-rate",
+        "baymard:checkout-flow-average-form-fields"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "9d838916f7ec96c2",
+      "version": 2
+    },
+    {
+      "id": "baymard:ensure-sufficient-image-resolution-and-zoom",
+      "source": "manual",
+      "seen_in": [
+        "manual"
+      ],
+      "kind": "reference",
+      "title": "25% of E-Commerce Sites Don't Have Product Images with Sufficient Resolution or Level of Zoom",
+      "url": "https://baymard.com/research-articles/ensure-sufficient-image-resolution-and-zoom",
+      "doi": null,
+      "authors": [
+        "Edward Scott"
+      ],
+      "publisher": "Baymard Institute",
+      "published": "2020-04-02",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "commerce"
+      ],
+      "goals": [
+        "purchase"
+      ],
+      "status": "reviewed",
+      "basis": "measured",
+      "read": "page",
+      "concept": "Product images are the first thing most shoppers explore: in Baymard's testing 56% of users' first actions on a product page were to look through the images. Low-resolution images or too little zoom lowered people's opinion of the product and caused abandonment, yet 25% of benchmarked sites fell short on one or the other.",
+      "limitations": "Published 2020; the share of sites affected will have changed. We read the summary and the first section.",
+      "related": [
+        "baymard:current-state-ecommerce-product-page-ux"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "cc8c5a1894d83134",
+      "version": 2
+    },
+    {
+      "id": "baymard:inline-form-validation",
+      "source": "manual",
+      "seen_in": [
+        "manual"
+      ],
+      "kind": "reference",
+      "title": "Usability Testing of Inline Form Validation",
+      "url": "https://baymard.com/research-articles/inline-form-validation",
+      "doi": null,
+      "authors": [
+        "Edward Scott"
+      ],
+      "publisher": "Baymard Institute",
+      "published": "2024-01-09",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "forms",
+        "commerce"
+      ],
+      "goals": [
+        "purchase",
+        "leads"
+      ],
+      "status": "reviewed",
+      "basis": "measured",
+      "read": "page",
+      "concept": "Checking each field as it is completed spares people the stop-and-search of errors that only appear on submit, which in Baymard's testing contributed to form and checkout abandonment. It has to be done carefully: do not flag a field before the person has finished typing, and clear the message once the entry is corrected. Baymard's benchmark found 31% of sites had no inline validation.",
+      "limitations": "Published 2024. The article gives both 31% and 32% for sites without inline validation; we quote the headline figure. We read the key takeaways and the first two sections.",
+      "related": [
+        "nng:errors-forms-design-guidelines",
+        "wcag22:3.3.1"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "901e3e940709183b",
+      "version": 2
+    },
+    {
+      "id": "baymard:line-length-readability",
+      "source": "manual",
+      "seen_in": [
+        "manual"
+      ],
+      "kind": "reference",
+      "title": "Readability: The Optimal Line Length",
+      "url": "https://baymard.com/research-articles/line-length-readability",
+      "doi": null,
+      "authors": [
+        "Edward Scott"
+      ],
+      "publisher": "Baymard Institute",
+      "published": "2022-05-10",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "typography-composition",
+        "commerce"
+      ],
+      "goals": [],
+      "status": "reviewed",
+      "basis": "advice",
+      "read": "page",
+      "concept": "Body text reads best at roughly 50 to 75 characters per line. Lines that are much longer look intimidating and make it hard to find the next line, so people skip the text; lines that are much shorter break the reading rhythm.",
+      "limitations": "The range is a typographic convention the article takes from earlier sources (50 to 60 characters from Emil Ruder, up to 75 from others) and says Baymard's e-commerce testing confirmed; no measurements are given on the public page. We read the first two sections.",
+      "related": [
+        "nng:legibility-readability-comprehension",
+        "wcag22:1.4.10",
+        "wcag22:1.4.12"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "5bf3ae3b5c0d54a5",
+      "version": 2
+    },
+    {
+      "id": "doi:10.1016/j.artint.2010.05.005",
+      "source": "openalex",
+      "seen_in": [
+        "openalex"
+      ],
+      "kind": "paper",
+      "title": "Automatically generating personalized user interfaces with Supple",
+      "url": "https://doi.org/10.1016/j.artint.2010.05.005",
+      "doi": "10.1016/j.artint.2010.05.005",
+      "authors": [
+        "Krzysztof Z. Gajos",
+        "Daniel S. Weld",
+        "Jacob Otto Wobbrock"
+      ],
+      "publisher": "Artificial Intelligence",
+      "published": "2010-05-22",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "preference-learning"
+      ],
+      "goals": [],
+      "status": "candidate",
+      "basis": null,
+      "read": "metadata",
+      "concept": null,
+      "limitations": null,
+      "related": [],
+      "reviewed_at": null,
+      "reviewer": null,
+      "hash": "f73887961f537af5",
+      "version": 1
+    },
+    {
+      "id": "doi:10.1016/j.jretconser.2021.102553",
+      "source": "crossref",
+      "seen_in": [
+        "crossref"
+      ],
+      "kind": "paper",
+      "title": "Following you wherever you go: Mobile shopping ‘cart-checkout’ abandonment",
+      "url": "https://doi.org/10.1016/j.jretconser.2021.102553",
+      "doi": "10.1016/j.jretconser.2021.102553",
+      "authors": [
+        "Anuj Pal Kapoor",
+        "Madhu Vij"
+      ],
+      "publisher": "Journal of Retailing and Consumer Services",
+      "published": "2021-07",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "commerce"
+      ],
+      "goals": [],
+      "status": "candidate",
+      "basis": null,
+      "read": "metadata",
+      "concept": null,
+      "limitations": null,
+      "related": [],
+      "reviewed_at": null,
+      "reviewer": null,
+      "hash": "c8a6576103936268",
+      "version": 1
+    },
+    {
+      "id": "doi:10.1080/01449290500330448",
+      "source": "crossref",
+      "seen_in": [
+        "crossref"
+      ],
+      "kind": "paper",
+      "title": "Attention web designers: You have 50 milliseconds to make a good first impression!",
+      "url": "https://doi.org/10.1080/01449290500330448",
+      "doi": "10.1080/01449290500330448",
+      "authors": [
+        "Gitte Lindgaard",
+        "Gary Fernandes",
+        "Cathy Dudek",
+        "J. Brown"
+      ],
+      "publisher": "Behaviour & Information Technology",
+      "published": "2006-03",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "aesthetics-perception"
+      ],
+      "goals": [
+        "prestige"
+      ],
+      "status": "reviewed",
+      "basis": "research",
+      "read": "abstract",
+      "concept": "People form an opinion of a page's visual appeal almost instantly: across three studies, appeal ratings after a 50 ms glimpse were highly correlated with ratings after 500 ms, and ratings stayed consistent when the same pages were shown again.",
+      "limitations": "Abstract only (read through OpenAlex metadata). Published 2006 with homepages of that period. It measures visual appeal at a glance, not whether visitors then stay, trust or buy.",
+      "related": [
+        "doi:10.1145/2470654.2481281",
+        "nng:aesthetic-usability-effect"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "e868f84011715103",
+      "version": 2
+    },
+    {
+      "id": "doi:10.1093/iwc/iwab020",
+      "source": "crossref",
+      "seen_in": [
+        "crossref"
+      ],
+      "kind": "paper",
+      "title": "Effects of the Font Size and Line Spacing of Simplified Chinese Characters on Smartphone Readability",
+      "url": "https://doi.org/10.1093/iwc/iwab020",
+      "doi": "10.1093/iwc/iwab020",
+      "authors": [
+        "Shangshang Zhu",
+        "Xinyu Su",
+        "Yenan Dong"
+      ],
+      "publisher": "Interacting with Computers",
+      "published": "2021-03",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "typography-composition"
+      ],
+      "goals": [],
+      "status": "candidate",
+      "basis": null,
+      "read": "metadata",
+      "concept": null,
+      "limitations": null,
+      "related": [],
+      "reviewed_at": null,
+      "reviewer": null,
+      "hash": "4573a1af956050b4",
+      "version": 1
+    },
+    {
+      "id": "doi:10.1109/ascc.2015.7244385",
+      "source": "crossref",
+      "seen_in": [
+        "crossref"
+      ],
+      "kind": "paper",
+      "title": "Analytical methods for web form usability",
+      "url": "https://doi.org/10.1109/ascc.2015.7244385",
+      "doi": "10.1109/ascc.2015.7244385",
+      "authors": [
+        "Tomomi Nomura",
+        "Yasue Mitsukura"
+      ],
+      "publisher": "2015 10th Asian Control Conference (ASCC)",
+      "published": "2015-05",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "forms"
+      ],
+      "goals": [],
+      "status": "candidate",
+      "basis": null,
+      "read": "metadata",
+      "concept": null,
+      "limitations": null,
+      "related": [],
+      "reviewed_at": null,
+      "reviewer": null,
+      "hash": "4f6ef2fc0f369be1",
+      "version": 1
+    },
+    {
+      "id": "doi:10.1109/dexa.2007.4312958",
+      "source": "crossref",
+      "seen_in": [
+        "crossref"
+      ],
+      "kind": "paper",
+      "title": "A Process Improvement Approach to Improve Web Form Design and Usability",
+      "url": "https://doi.org/10.1109/dexa.2007.4312958",
+      "doi": "10.1109/dexa.2007.4312958",
+      "authors": [
+        "Sean Thompson",
+        "Torab Torabi"
+      ],
+      "publisher": "18th International Conference on Database and Expert Systems Applications (DEXA 2007)",
+      "published": "2007-09",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "forms"
+      ],
+      "goals": [],
+      "status": "candidate",
+      "basis": null,
+      "read": "metadata",
+      "concept": null,
+      "limitations": null,
+      "related": [],
+      "reviewed_at": null,
+      "reviewer": null,
+      "hash": "7c4d8781dac1b73f",
+      "version": 1
+    },
+    {
+      "id": "doi:10.1109/dexa.2007.53",
+      "source": "crossref",
+      "seen_in": [
+        "crossref"
+      ],
+      "kind": "paper",
+      "title": "A Process Improvement Approach to Improve Web Form Design and Usability",
+      "url": "https://doi.org/10.1109/dexa.2007.53",
+      "doi": "10.1109/dexa.2007.53",
+      "authors": [
+        "Sean Thompson",
+        "Torab Torabi"
+      ],
+      "publisher": "18th International Conference on Database and Expert Systems Applications (DEXA 2007)",
+      "published": "2007-09",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "forms"
+      ],
+      "goals": [],
+      "status": "candidate",
+      "basis": null,
+      "read": "metadata",
+      "concept": null,
+      "limitations": null,
+      "related": [],
+      "reviewed_at": null,
+      "reviewer": null,
+      "hash": "bc0fafd3e9b6cf0e",
+      "version": 1
+    },
+    {
+      "id": "doi:10.1145/2470654.2481281",
+      "source": "crossref",
+      "seen_in": [
+        "crossref"
+      ],
+      "kind": "paper",
+      "title": "Predicting users' first impressions of website aesthetics with a quantification of perceived visual complexity and colorfulness",
+      "url": "https://doi.org/10.1145/2470654.2481281",
+      "doi": "10.1145/2470654.2481281",
+      "authors": [
+        "Katharina Reinecke",
+        "Tom Yeh",
+        "Luke Miratrix",
+        "Rahmatri Mardiko",
+        "Yuechen Zhao",
+        "Jenny Liu",
+        "Krzysztof Z. Gajos"
+      ],
+      "publisher": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+      "published": "2013-04-27",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "aesthetics-perception"
+      ],
+      "goals": [
+        "prestige"
+      ],
+      "status": "reviewed",
+      "basis": "research",
+      "read": "abstract",
+      "concept": "First impressions of a website's looks can be predicted from how colourful and how visually complex it appears: using ratings of 450 websites from 548 volunteers, models of perceived colourfulness and complexity, combined with demographics such as age and education, explained about half of the variance in appeal ratings given after seeing a site for only 500 ms.",
+      "limitations": "Abstract only (read through OpenAlex metadata). Published 2013; web design conventions have moved since. Volunteers in an online study, and the role of demographics means there is no single best level of complexity for everyone.",
+      "related": [
+        "doi:10.1080/01449290500330448",
+        "arxiv:1803.01537"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "a9ec426ca44b2b3a",
+      "version": 2
+    },
+    {
+      "id": "doi:10.1166/asl.2018.10773",
+      "source": "crossref",
+      "seen_in": [
+        "crossref"
+      ],
+      "kind": "paper",
+      "title": "High Readability of Font Type and Font Size Among Dyslexic Students",
+      "url": "https://doi.org/10.1166/asl.2018.10773",
+      "doi": "10.1166/asl.2018.10773",
+      "authors": [
+        "Rozita Ismail",
+        "Azizah Jaafar"
+      ],
+      "publisher": "Advanced Science Letters",
+      "published": "2018-02-01",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "typography-composition"
+      ],
+      "goals": [],
+      "status": "candidate",
+      "basis": null,
+      "read": "metadata",
+      "concept": null,
+      "limitations": null,
+      "related": [],
+      "reviewed_at": null,
+      "reviewer": null,
+      "hash": "03c1d2cbbd10fc49",
+      "version": 1
+    },
+    {
+      "id": "doi:10.1167/jov.25.9.2645",
+      "source": "crossref",
+      "seen_in": [
+        "crossref"
+      ],
+      "kind": "paper",
+      "title": "Font Size, X-Height, and Readability: How Typography Affects Reading Speed Across Different Sizes",
+      "url": "https://doi.org/10.1167/jov.25.9.2645",
+      "doi": "10.1167/jov.25.9.2645",
+      "authors": [
+        "Ben Sawyer",
+        "Md Manumur Rashid",
+        "Hilary Palmen",
+        "Mert Kucuk",
+        "Nilsu Atilgan"
+      ],
+      "publisher": "Journal of Vision",
+      "published": "2025-07-15",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "typography-composition"
+      ],
+      "goals": [],
+      "status": "candidate",
+      "basis": null,
+      "read": "metadata",
+      "concept": null,
+      "limitations": null,
+      "related": [],
+      "reviewed_at": null,
+      "reviewer": null,
+      "hash": "da269303a7258adb",
+      "version": 1
+    },
+    {
+      "id": "doi:10.17280/jdd.2009.9.3.005",
+      "source": "crossref",
+      "seen_in": [
+        "crossref"
+      ],
+      "kind": "paper",
+      "title": "Usability of Mobile Internet Interface: Full Browsing Navigation and Menu Tasks",
+      "url": "https://doi.org/10.17280/jdd.2009.9.3.005",
+      "doi": "10.17280/jdd.2009.9.3.005",
+      "authors": [
+        "최준호",
+        "KIM JUNGKWON",
+        "정동훈"
+      ],
+      "publisher": "Journal of Digital Design",
+      "published": "2009-07",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "navigation"
+      ],
+      "goals": [],
+      "status": "candidate",
+      "basis": null,
+      "read": "metadata",
+      "concept": null,
+      "limitations": null,
+      "related": [],
+      "reviewed_at": null,
+      "reviewer": null,
+      "hash": "243b21cdaac130de",
+      "version": 1
+    },
+    {
+      "id": "doi:10.21195/jidr.2014.13.3.004",
+      "source": "crossref",
+      "seen_in": [
+        "crossref"
+      ],
+      "kind": "paper",
+      "title": "A Study on Web Design of Credit Card Companies for Usability and Promotional Abilities - Focused on Global Navigation and Quick Menu -",
+      "url": "https://doi.org/10.21195/jidr.2014.13.3.004",
+      "doi": "10.21195/jidr.2014.13.3.004",
+      "authors": [
+        "Yoon Sun Bae"
+      ],
+      "publisher": "Journal of Integrated Design Research",
+      "published": "2014-09",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "navigation"
+      ],
+      "goals": [],
+      "status": "candidate",
+      "basis": null,
+      "read": "metadata",
+      "concept": null,
+      "limitations": null,
+      "related": [],
+      "reviewed_at": null,
+      "reviewer": null,
+      "hash": "adf7275743863d8d",
+      "version": 1
+    },
+    {
+      "id": "doi:10.3390/jtaer16060111",
+      "source": "crossref",
+      "seen_in": [
+        "crossref"
+      ],
+      "kind": "paper",
+      "title": "Empty the Shopping Cart? The Effect of Shopping Cart Item Sorting on Online Shopping Cart Abandonment Behavior",
+      "url": "https://doi.org/10.3390/jtaer16060111",
+      "doi": "10.3390/jtaer16060111",
+      "authors": [
+        "Dan Jiang",
+        "Guangling Zhang",
+        "Lu Wang"
+      ],
+      "publisher": "Journal of Theoretical and Applied Electronic Commerce Research",
+      "published": "2021-07-07",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "commerce"
+      ],
+      "goals": [],
+      "status": "candidate",
+      "basis": null,
+      "read": "metadata",
+      "concept": null,
+      "limitations": null,
+      "related": [],
+      "reviewed_at": null,
+      "reviewer": null,
+      "hash": "68eabdee4a4e28ee",
+      "version": 1
+    },
+    {
+      "id": "doi:10.5539/ies.v6n3p26",
+      "source": "crossref",
+      "seen_in": [
+        "crossref"
+      ],
+      "kind": "paper",
+      "title": "Reading on the Computer Screen: Does Font Type has Effects on Web Text Readability?",
+      "url": "https://doi.org/10.5539/ies.v6n3p26",
+      "doi": "10.5539/ies.v6n3p26",
+      "authors": [
+        "Ahmad Zamzuri Mohamad Ali",
+        "Rahani Wahid",
+        "Khairulanuar Samsudin",
+        "Muhammad Zaffwan Idris"
+      ],
+      "publisher": "International Education Studies",
+      "published": "2013-01-23",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "typography-composition"
+      ],
+      "goals": [],
+      "status": "candidate",
+      "basis": null,
+      "read": "metadata",
+      "concept": null,
+      "limitations": null,
+      "related": [],
+      "reviewed_at": null,
+      "reviewer": null,
+      "hash": "b893d40aa0960f11",
+      "version": 1
+    },
+    {
+      "id": "doi:10.56975/ijcrt.v14i4.305320",
+      "source": "crossref",
+      "seen_in": [
+        "crossref"
+      ],
+      "kind": "paper",
+      "title": "Green Nudges at Checkout: A Conceptual Framework for Sustainability Messaging and Cart Abandonment in E-Commerce",
+      "url": "https://doi.org/10.56975/ijcrt.v14i4.305320",
+      "doi": "10.56975/ijcrt.v14i4.305320",
+      "authors": [
+        "Dr. Nitu Sharma",
+        "Garima Chhaparia"
+      ],
+      "publisher": "INTERNATIONAL JOURNAL OF CREATIVE RESEARCH THOUGHTS",
+      "published": "2026",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "commerce"
+      ],
+      "goals": [],
+      "status": "candidate",
+      "basis": null,
+      "read": "metadata",
+      "concept": null,
+      "limitations": null,
+      "related": [],
+      "reviewed_at": null,
+      "reviewer": null,
+      "hash": "694551fa0073787b",
+      "version": 1
+    },
+    {
+      "id": "doi:10.61194/ijjm.v6i1.1502",
+      "source": "crossref",
+      "seen_in": [
+        "crossref"
+      ],
+      "kind": "paper",
+      "title": "E-commerce Revitalization Ease Study: The Role of User-Generated Content and Swift Guanxi in Reducing Shopping Cart Abandonment to Checkout Conversion on Shopee E-Commerce",
+      "url": "https://doi.org/10.61194/ijjm.v6i1.1502",
+      "doi": "10.61194/ijjm.v6i1.1502",
+      "authors": [
+        "Helen Fransiska",
+        "Heriyadi",
+        "Ramadania",
+        "Wenny Pebrianti"
+      ],
+      "publisher": "Ilomata International Journal of Management",
+      "published": "2024-12-16",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "commerce"
+      ],
+      "goals": [],
+      "status": "candidate",
+      "basis": null,
+      "read": "metadata",
+      "concept": null,
+      "limitations": null,
+      "related": [],
+      "reviewed_at": null,
+      "reviewer": null,
+      "hash": "4643ba53a44fad98",
+      "version": 1
+    },
+    {
+      "id": "nng:aesthetic-usability-effect",
+      "source": "manual",
+      "seen_in": [
+        "manual"
+      ],
+      "kind": "reference",
+      "title": "The Aesthetic-Usability Effect",
+      "url": "https://www.nngroup.com/articles/aesthetic-usability-effect/",
+      "doi": null,
+      "authors": [
+        "Kate Moran"
+      ],
+      "publisher": "Nielsen Norman Group",
+      "published": "2024-02-03",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "aesthetics-perception"
+      ],
+      "goals": [
+        "prestige"
+      ],
+      "status": "reviewed",
+      "basis": "advice",
+      "read": "page",
+      "concept": "People tend to see attractive interfaces as easier to use and forgive small usability problems in them, but not large ones. The same effect can hide real problems in user testing, when participants praise the look of a design they struggled with.",
+      "limitations": "An explanatory article with one illustrative test session, not a new measurement. We read the first two thirds.",
+      "related": [
+        "doi:10.1080/01449290500330448"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "d0351a9832e7c683",
+      "version": 2
+    },
+    {
+      "id": "nng:breadcrumbs",
+      "source": "manual",
+      "seen_in": [
+        "manual"
+      ],
+      "kind": "reference",
+      "title": "Breadcrumbs: 11 Design Guidelines for Desktop and Mobile",
+      "url": "https://www.nngroup.com/articles/breadcrumbs/",
+      "doi": null,
+      "authors": [
+        "Page Laubheimer"
+      ],
+      "publisher": "Nielsen Norman Group",
+      "published": "2018-12-23",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "navigation"
+      ],
+      "goals": [
+        "discovery"
+      ],
+      "status": "reviewed",
+      "basis": "advice",
+      "read": "page",
+      "concept": "Breadcrumbs help visitors see where a page sits in the site, which matters most when they land deep from a search engine. They should reflect the site hierarchy and add to the main navigation rather than replace it; on mobile they should not be tiny or wrap onto several lines.",
+      "limitations": "Expert guidance (2018). We read the summary, introduction and the first guideline, not all eleven.",
+      "related": [
+        "nng:hamburger-menus"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "282d64eed1eb7e0c",
+      "version": 2
+    },
+    {
+      "id": "nng:card-view-vs-list-view",
+      "source": "manual",
+      "seen_in": [
+        "manual"
+      ],
+      "kind": "reference",
+      "title": "Card View vs. List View (Video)",
+      "url": "https://www.nngroup.com/videos/card-view-vs-list-view/",
+      "doi": null,
+      "authors": [
+        "Megan Chan"
+      ],
+      "publisher": "Nielsen Norman Group",
+      "published": "2025-04-14",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "typography-composition",
+        "commerce"
+      ],
+      "goals": [
+        "discovery"
+      ],
+      "status": "reviewed",
+      "basis": "advice",
+      "read": "page",
+      "concept": "List view and card view serve different jobs: a list is easy to sort and uses space efficiently, while cards are more visually engaging and group related information well.",
+      "limitations": "Based only on the written summary on the video's page (2025); we did not watch the five-minute video. Guidance, not measurement.",
+      "related": [
+        "nng:comparison-tables"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "280160b193bdc083",
+      "version": 2
+    },
+    {
+      "id": "nng:comparison-tables",
+      "source": "manual",
+      "seen_in": [
+        "manual"
+      ],
+      "kind": "reference",
+      "title": "Comparison Tables for Products, Services, and Features",
+      "url": "https://www.nngroup.com/articles/comparison-tables/",
+      "doi": null,
+      "authors": [
+        "Kate Moran",
+        "Taylor Dykes"
+      ],
+      "publisher": "Nielsen Norman Group",
+      "published": "2024-02-09",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "commerce"
+      ],
+      "goals": [
+        "purchase",
+        "discovery"
+      ],
+      "status": "reviewed",
+      "basis": "advice",
+      "read": "page",
+      "concept": "A comparison table helps when people must weigh several attributes across a small number of offerings. It works when the attributes are consistent across items, the table is easy to scan and the layout is simple. A fixed, pre-built table suits roughly five offerings or fewer; larger ranges need a table where visitors pick what to compare.",
+      "limitations": "Expert guidance, not a measured comparison. The article notes tables are unnecessary for simple, cheap, unique or not mutually exclusive items. We read the first half of the article.",
+      "related": [
+        "nng:card-view-vs-list-view"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "c737107d7919e87e",
+      "version": 2
+    },
+    {
+      "id": "nng:errors-forms-design-guidelines",
+      "source": "manual",
+      "seen_in": [
+        "manual"
+      ],
+      "kind": "reference",
+      "title": "10 Design Guidelines for Reporting Errors in Forms",
+      "url": "https://www.nngroup.com/articles/errors-forms-design-guidelines/",
+      "doi": null,
+      "authors": [
+        "Rachel Krause"
+      ],
+      "publisher": "Nielsen Norman Group",
+      "published": "2019-02-03",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "forms"
+      ],
+      "goals": [
+        "leads",
+        "purchase"
+      ],
+      "status": "reviewed",
+      "basis": "advice",
+      "read": "page",
+      "concept": "Form errors should be easy to notice, find and fix: check a field as soon as the user has finished it rather than while they type or only on submit, show the message next to the field, and do not rely on a summary at the top or on tooltips alone.",
+      "limitations": "Expert guidance (2019). We read the list of ten guidelines and the first two in detail.",
+      "related": [
+        "baymard:inline-form-validation",
+        "wcag22:3.3.1",
+        "nng:web-form-design"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "4a785a29668ad046",
+      "version": 2
+    },
+    {
+      "id": "nng:hamburger-menus",
+      "source": "manual",
+      "seen_in": [
+        "manual"
+      ],
+      "kind": "reference",
+      "title": "Hamburger Menus and Hidden Navigation Hurt UX Metrics",
+      "url": "https://www.nngroup.com/articles/hamburger-menus/",
+      "doi": null,
+      "authors": [
+        "Kara Pernice",
+        "Raluca Budiu"
+      ],
+      "publisher": "Nielsen Norman Group",
+      "published": "2016-06-26",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "navigation"
+      ],
+      "goals": [
+        "discovery"
+      ],
+      "status": "reviewed",
+      "basis": "measured",
+      "read": "page",
+      "concept": "Hiding the main navigation behind an icon makes people use it less and later. In a 2016 study with 179 participants on 6 sites, desktop users used hidden navigation in 27% of cases against 48% for visible navigation (50% for a mix); on phones hidden navigation was used in 57% of cases against 86% for a mix. Hidden navigation also meant longer tasks and higher perceived difficulty.",
+      "limitations": "A 2016 study on six sites of that time; fully visible navigation was not tested on phones. Users may be more used to menu icons now.",
+      "related": [
+        "nng:breadcrumbs",
+        "wcag22:3.2.3"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "4655cb69353f2cea",
+      "version": 2
+    },
+    {
+      "id": "nng:legibility-readability-comprehension",
+      "source": "manual",
+      "seen_in": [
+        "manual"
+      ],
+      "kind": "reference",
+      "title": "Legibility, Readability, and Comprehension: Making Users Read Your Words",
+      "url": "https://www.nngroup.com/articles/legibility-readability-comprehension/",
+      "doi": null,
+      "authors": [
+        "Jakob Nielsen"
+      ],
+      "publisher": "Nielsen Norman Group",
+      "published": "2015-11-15",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "typography-composition"
+      ],
+      "goals": [],
+      "status": "reviewed",
+      "basis": "advice",
+      "read": "page",
+      "concept": "Text is only read if it clears three hurdles in turn: legibility (can the characters be made out), readability (are the words and sentences simple) and comprehension. For legibility the advice is a reasonably large default font size that users can change, high contrast on a plain background and a clean typeface.",
+      "limitations": "Expert guidance from 2015; no specific sizes are given. We read the legibility section and the introduction, not the full article.",
+      "related": [
+        "baymard:line-length-readability",
+        "wcag22:1.4.3",
+        "wcag22:1.4.4"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "c1d57912bfce0490",
+      "version": 2
+    },
+    {
+      "id": "nng:web-form-design",
+      "source": "manual",
+      "seen_in": [
+        "manual"
+      ],
+      "kind": "reference",
+      "title": "Website Forms Usability: Top 10 Recommendations",
+      "url": "https://www.nngroup.com/articles/web-form-design/",
+      "doi": null,
+      "authors": [
+        "Kathryn Whitenton"
+      ],
+      "publisher": "Nielsen Norman Group",
+      "published": "2016-05-01",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "forms"
+      ],
+      "goals": [
+        "leads",
+        "purchase"
+      ],
+      "status": "reviewed",
+      "basis": "advice",
+      "read": "page",
+      "concept": "Keep forms short: remove every field that can be derived, asked later or dropped, because each removed field raises completion. The article also advises one column, labels close to their fields and a logical order, and cites a study in which forms following such guidelines were submitted without error at the first try 78% of the time against 42% for forms that broke them.",
+      "limitations": "Expert guidance from 2016. The 78% versus 42% figure comes from a separate published study the article cites, which we did not read. We read the opening and the first recommendations, not every one of the ten.",
+      "related": [
+        "baymard:checkout-flow-average-form-fields",
+        "nng:errors-forms-design-guidelines",
+        "wcag22:3.3.2"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "0cc187861add1981",
+      "version": 2
+    },
+    {
+      "id": "obs:avanlieu-home-2026-12-20",
+      "source": "manual",
+      "seen_in": [
+        "manual"
+      ],
+      "kind": "observation",
+      "title": "Avanlieu homepage, observed 20 December 2026",
+      "url": "https://avanlieu.com/",
+      "doi": null,
+      "authors": [],
+      "publisher": "Visual Consensus (own observation)",
+      "published": "2026-12-20",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "real-estate"
+      ],
+      "goals": [
+        "prestige"
+      ],
+      "status": "reviewed",
+      "basis": "observed",
+      "read": "page",
+      "concept": "On 20 December 2026 Avanlieu, our own project, opened on a single house shown full screen, with one named property and its price rather than a grid of listings.",
+      "limitations": "Our own site, so not independent evidence. One homepage on one day, recorded by us on 20 December 2026. On 21 December the page's HTML still presented one named property; the full-screen layout cannot be confirmed from HTML alone and was not re-checked in a browser.",
+      "related": [
+        "obs:themodernhouse-home-2026-12-20"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "e892b19d274cbfa6",
+      "version": 2
+    },
+    {
+      "id": "obs:purplebricks-home-2026-12-20",
+      "source": "manual",
+      "seen_in": [
+        "manual"
+      ],
+      "kind": "observation",
+      "title": "Purplebricks homepage, observed 20 December 2026",
+      "url": "https://www.purplebricks.co.uk/",
+      "doi": null,
+      "authors": [],
+      "publisher": "Visual Consensus (own observation)",
+      "published": "2026-12-20",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "real-estate"
+      ],
+      "goals": [
+        "leads"
+      ],
+      "status": "reviewed",
+      "basis": "observed",
+      "read": "page",
+      "concept": "On 20 December 2026 Purplebricks kept a 'Book free house valuation' action in the top bar of its homepage, next to 'Find a property' and 'Log in', and repeated the valuation offer in the opening section.",
+      "limitations": "One homepage on one day, recorded by us on 20 December 2026; the same wording was present in the page's HTML on 21 December. It shows what one lead-driven agency did, not how well it converts.",
+      "related": [
+        "obs:rightmove-home-2026-12-20"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "e76c3a0a04c6bc36",
+      "version": 2
+    },
+    {
+      "id": "obs:rightmove-home-2026-12-20",
+      "source": "manual",
+      "seen_in": [
+        "manual"
+      ],
+      "kind": "observation",
+      "title": "Rightmove homepage, observed 20 December 2026",
+      "url": "https://www.rightmove.co.uk/",
+      "doi": null,
+      "authors": [],
+      "publisher": "Visual Consensus (own observation)",
+      "published": "2026-12-20",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "real-estate"
+      ],
+      "goals": [
+        "discovery"
+      ],
+      "status": "reviewed",
+      "basis": "observed",
+      "read": "page",
+      "concept": "On 20 December 2026 the Rightmove homepage led with property search and, directly below it, invited visitors to sign in or create an account in order to save properties, create alerts and keep track of enquiries.",
+      "limitations": "One homepage on one day, recorded by us on 20 December 2026; the same invitation was present in the page's HTML on 21 December. It shows what one large portal did, not how many visitors take it up.",
+      "related": [
+        "obs:zillow-home-2026-12-20",
+        "obs:purplebricks-home-2026-12-20"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "69533b23f1445219",
+      "version": 2
+    },
+    {
+      "id": "obs:themodernhouse-home-2026-12-20",
+      "source": "manual",
+      "seen_in": [
+        "manual"
+      ],
+      "kind": "observation",
+      "title": "The Modern House homepage, observed 20 December 2026",
+      "url": "https://www.themodernhouse.com/",
+      "doi": null,
+      "authors": [],
+      "publisher": "Visual Consensus (own observation)",
+      "published": "2026-12-20",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "real-estate"
+      ],
+      "goals": [
+        "prestige"
+      ],
+      "status": "reviewed",
+      "basis": "observed",
+      "read": "page",
+      "concept": "On 20 December 2026 The Modern House, a design-led estate agency, showed asking prices openly on its homepage listings alongside the name and location of each home.",
+      "limitations": "One homepage on one day, recorded by us on 20 December 2026. A single plain request on 21 December returned the page and its listing cards still carried prices; we did not load it in a browser. It shows what one prestige agency did, not that showing prices is right for every prestige site.",
+      "related": [
+        "obs:avanlieu-home-2026-12-20"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "32ea048fa76b737d",
+      "version": 2
+    },
+    {
+      "id": "obs:zillow-home-2026-12-20",
+      "source": "manual",
+      "seen_in": [
+        "manual"
+      ],
+      "kind": "observation",
+      "title": "Zillow homepage, observed 20 December 2026",
+      "url": "https://www.zillow.com/",
+      "doi": null,
+      "authors": [],
+      "publisher": "Visual Consensus (own observation)",
+      "published": "2026-12-20",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "real-estate"
+      ],
+      "goals": [
+        "discovery"
+      ],
+      "status": "reviewed",
+      "basis": "observed",
+      "read": "page",
+      "concept": "On 20 December 2026 the Zillow homepage opened with a search box as its first element: the visitor is asked where they want to look before being shown anything else.",
+      "limitations": "One homepage on one day, recorded by us on 20 December 2026. Not re-verified: Zillow refused our automated request on 21 December (HTTP 403). It shows what one large portal did, not that it works best.",
+      "related": [
+        "obs:rightmove-home-2026-12-20"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "9954fa0b8eb20aee",
+      "version": 2
+    },
+    {
+      "id": "wcag22:1.4.1",
+      "source": "wcag",
+      "seen_in": [
+        "wcag"
+      ],
+      "kind": "standard",
+      "title": "WCAG 2.2 Success Criterion 1.4.1 Use of Color (Level A)",
+      "url": "https://www.w3.org/TR/WCAG22/#use-of-color",
+      "doi": null,
+      "authors": [],
+      "publisher": "W3C",
+      "published": "2024-12-12",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "accessibility"
+      ],
+      "goals": [
+        "accessibility"
+      ],
+      "status": "reviewed",
+      "basis": "standard",
+      "read": "full",
+      "concept": "Colour must not be the only way information, an action, a required response or a distinction between elements is shown; there has to be another visual cue as well. Level A.",
+      "limitations": "A conformance requirement, not a usability measurement. Our paraphrase; the normative wording is on w3.org.",
+      "related": [
+        "wcag22:1.4.11",
+        "wcag22:3.3.1"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "6aba28293d4e0fd2",
+      "version": 2
+    },
+    {
+      "id": "wcag22:1.4.10",
+      "source": "wcag",
+      "seen_in": [
+        "wcag"
+      ],
+      "kind": "standard",
+      "title": "WCAG 2.2 Success Criterion 1.4.10 Reflow (Level AA)",
+      "url": "https://www.w3.org/TR/WCAG22/#reflow",
+      "doi": null,
+      "authors": [],
+      "publisher": "W3C",
+      "published": "2024-12-12",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "accessibility",
+        "typography-composition"
+      ],
+      "goals": [
+        "accessibility"
+      ],
+      "status": "reviewed",
+      "basis": "standard",
+      "read": "full",
+      "concept": "Content must reflow to a width of 320 CSS pixels (the same as 400% zoom on a 1280-pixel-wide window) without losing information and without scrolling in two directions, except for parts that need a two-dimensional layout such as maps, diagrams, video and data tables. Level AA.",
+      "limitations": "A conformance requirement. Our paraphrase; the normative wording is on w3.org.",
+      "related": [
+        "wcag22:1.4.4",
+        "baymard:line-length-readability"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "9f266b185304d5a4",
+      "version": 2
+    },
+    {
+      "id": "wcag22:1.4.11",
+      "source": "wcag",
+      "seen_in": [
+        "wcag"
+      ],
+      "kind": "standard",
+      "title": "WCAG 2.2 Success Criterion 1.4.11 Non-text Contrast (Level AA)",
+      "url": "https://www.w3.org/TR/WCAG22/#non-text-contrast",
+      "doi": null,
+      "authors": [],
+      "publisher": "W3C",
+      "published": "2024-12-12",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "accessibility"
+      ],
+      "goals": [
+        "accessibility"
+      ],
+      "status": "reviewed",
+      "basis": "standard",
+      "read": "full",
+      "concept": "The visual parts needed to identify controls and their states, and the parts of graphics needed to understand them, need a contrast ratio of at least 3:1 against adjacent colours. Level AA.",
+      "limitations": "A conformance requirement; inactive controls and browser-default appearance are exempt. Our paraphrase; the normative wording is on w3.org.",
+      "related": [
+        "wcag22:1.4.3",
+        "wcag22:2.4.7"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "706ac93a6e731797",
+      "version": 2
+    },
+    {
+      "id": "wcag22:1.4.12",
+      "source": "wcag",
+      "seen_in": [
+        "wcag"
+      ],
+      "kind": "standard",
+      "title": "WCAG 2.2 Success Criterion 1.4.12 Text Spacing (Level AA)",
+      "url": "https://www.w3.org/TR/WCAG22/#text-spacing",
+      "doi": null,
+      "authors": [],
+      "publisher": "W3C",
+      "published": "2024-12-12",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "accessibility",
+        "typography-composition"
+      ],
+      "goals": [
+        "accessibility"
+      ],
+      "status": "reviewed",
+      "basis": "standard",
+      "read": "full",
+      "concept": "Nothing may be lost when a reader overrides text spacing to at least: line height 1.5 times the font size, paragraph spacing 2 times, letter spacing 0.12 times and word spacing 0.16 times. Sites need not use these values, only survive them. Level AA.",
+      "limitations": "A conformance requirement about tolerating user overrides, not a recommended house style. Our paraphrase; the normative wording is on w3.org.",
+      "related": [
+        "wcag22:1.4.4",
+        "baymard:line-length-readability"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "cc04915e26e5ac51",
+      "version": 2
+    },
+    {
+      "id": "wcag22:1.4.3",
+      "source": "wcag",
+      "seen_in": [
+        "wcag"
+      ],
+      "kind": "standard",
+      "title": "WCAG 2.2 Success Criterion 1.4.3 Contrast (Minimum) (Level AA)",
+      "url": "https://www.w3.org/TR/WCAG22/#contrast-minimum",
+      "doi": null,
+      "authors": [],
+      "publisher": "W3C",
+      "published": "2024-12-12",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "accessibility",
+        "typography-composition"
+      ],
+      "goals": [
+        "accessibility"
+      ],
+      "status": "reviewed",
+      "basis": "standard",
+      "read": "full",
+      "concept": "Text needs a contrast ratio of at least 4.5:1 against its background, or 3:1 for large text. Logos, purely decorative text and inactive controls are exempt. Level AA.",
+      "limitations": "A minimum for conformance, not a guarantee of comfortable reading. Our paraphrase; the normative wording and the definition of large text are on w3.org.",
+      "related": [
+        "wcag22:1.4.11",
+        "nng:legibility-readability-comprehension"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "1c34a4295a488831",
+      "version": 2
+    },
+    {
+      "id": "wcag22:1.4.4",
+      "source": "wcag",
+      "seen_in": [
+        "wcag"
+      ],
+      "kind": "standard",
+      "title": "WCAG 2.2 Success Criterion 1.4.4 Resize Text (Level AA)",
+      "url": "https://www.w3.org/TR/WCAG22/#resize-text",
+      "doi": null,
+      "authors": [],
+      "publisher": "W3C",
+      "published": "2024-12-12",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "accessibility",
+        "typography-composition"
+      ],
+      "goals": [
+        "accessibility"
+      ],
+      "status": "reviewed",
+      "basis": "standard",
+      "read": "full",
+      "concept": "Text must be resizable up to 200 percent without assistive technology and without losing content or function (captions and images of text excepted). Level AA.",
+      "limitations": "A conformance requirement. Our paraphrase; the normative wording is on w3.org.",
+      "related": [
+        "wcag22:1.4.10",
+        "wcag22:1.4.12"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "49f273ed6bd9c657",
+      "version": 2
+    },
+    {
+      "id": "wcag22:2.4.11",
+      "source": "wcag",
+      "seen_in": [
+        "wcag"
+      ],
+      "kind": "standard",
+      "title": "WCAG 2.2 Success Criterion 2.4.11 Focus Not Obscured (Minimum) (Level AA)",
+      "url": "https://www.w3.org/TR/WCAG22/#focus-not-obscured-minimum",
+      "doi": null,
+      "authors": [],
+      "publisher": "W3C",
+      "published": "2024-12-12",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "accessibility",
+        "navigation"
+      ],
+      "goals": [
+        "accessibility"
+      ],
+      "status": "reviewed",
+      "basis": "standard",
+      "read": "full",
+      "concept": "When a component receives keyboard focus it must not be entirely hidden by content the author placed on top, such as a sticky header or a cookie banner. New in WCAG 2.2, Level AA.",
+      "limitations": "A conformance requirement. The sticky header and cookie banner are our examples, not wording from the criterion. Our paraphrase; the normative wording is on w3.org.",
+      "related": [
+        "wcag22:2.4.7"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "97424fa9fcec71a7",
+      "version": 2
+    },
+    {
+      "id": "wcag22:2.4.6",
+      "source": "wcag",
+      "seen_in": [
+        "wcag"
+      ],
+      "kind": "standard",
+      "title": "WCAG 2.2 Success Criterion 2.4.6 Headings and Labels (Level AA)",
+      "url": "https://www.w3.org/TR/WCAG22/#headings-and-labels",
+      "doi": null,
+      "authors": [],
+      "publisher": "W3C",
+      "published": "2024-12-12",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "accessibility",
+        "navigation"
+      ],
+      "goals": [
+        "accessibility"
+      ],
+      "status": "reviewed",
+      "basis": "standard",
+      "read": "full",
+      "concept": "Headings and labels must describe the topic or purpose of what they introduce. Level AA.",
+      "limitations": "A conformance requirement. Our paraphrase; the normative wording is on w3.org.",
+      "related": [
+        "wcag22:3.3.2"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "ea8d8c294e228db0",
+      "version": 2
+    },
+    {
+      "id": "wcag22:2.4.7",
+      "source": "wcag",
+      "seen_in": [
+        "wcag"
+      ],
+      "kind": "standard",
+      "title": "WCAG 2.2 Success Criterion 2.4.7 Focus Visible (Level AA)",
+      "url": "https://www.w3.org/TR/WCAG22/#focus-visible",
+      "doi": null,
+      "authors": [],
+      "publisher": "W3C",
+      "published": "2024-12-12",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "accessibility",
+        "navigation"
+      ],
+      "goals": [
+        "accessibility"
+      ],
+      "status": "reviewed",
+      "basis": "standard",
+      "read": "full",
+      "concept": "Anything that can be operated by keyboard must have a mode in which the keyboard focus indicator is visible. Level AA.",
+      "limitations": "A conformance requirement; it does not say how strong the indicator must be. Our paraphrase; the normative wording is on w3.org.",
+      "related": [
+        "wcag22:2.4.11",
+        "wcag22:1.4.11"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "726ce00d26ab1fae",
+      "version": 2
+    },
+    {
+      "id": "wcag22:2.5.8",
+      "source": "wcag",
+      "seen_in": [
+        "wcag"
+      ],
+      "kind": "standard",
+      "title": "WCAG 2.2 Success Criterion 2.5.8 Target Size (Minimum) (Level AA)",
+      "url": "https://www.w3.org/TR/WCAG22/#target-size-minimum",
+      "doi": null,
+      "authors": [],
+      "publisher": "W3C",
+      "published": "2024-12-12",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "accessibility"
+      ],
+      "goals": [
+        "accessibility"
+      ],
+      "status": "reviewed",
+      "basis": "standard",
+      "read": "full",
+      "concept": "Pointer targets must be at least 24 by 24 CSS pixels, unless a smaller target has enough clear space around it, the same function is available through another control on the page, the target sits inline in a sentence, the browser controls its size, or the presentation is essential. New in WCAG 2.2, Level AA.",
+      "limitations": "A minimum for conformance; comfortable touch targets are often larger. Our paraphrase; the normative wording and exact spacing rule are on w3.org.",
+      "related": [
+        "wcag22:2.4.7"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "439169bc1c1352c2",
+      "version": 2
+    },
+    {
+      "id": "wcag22:3.2.3",
+      "source": "wcag",
+      "seen_in": [
+        "wcag"
+      ],
+      "kind": "standard",
+      "title": "WCAG 2.2 Success Criterion 3.2.3 Consistent Navigation (Level AA)",
+      "url": "https://www.w3.org/TR/WCAG22/#consistent-navigation",
+      "doi": null,
+      "authors": [],
+      "publisher": "W3C",
+      "published": "2024-12-12",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "accessibility",
+        "navigation"
+      ],
+      "goals": [
+        "accessibility"
+      ],
+      "status": "reviewed",
+      "basis": "standard",
+      "read": "full",
+      "concept": "Navigation that repeats across the pages of a site must appear in the same relative order each time, unless the user changes it. Level AA.",
+      "limitations": "A conformance requirement. Our paraphrase; the normative wording is on w3.org.",
+      "related": [
+        "nng:hamburger-menus"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "77866400d0edc059",
+      "version": 2
+    },
+    {
+      "id": "wcag22:3.3.1",
+      "source": "wcag",
+      "seen_in": [
+        "wcag"
+      ],
+      "kind": "standard",
+      "title": "WCAG 2.2 Success Criterion 3.3.1 Error Identification (Level A)",
+      "url": "https://www.w3.org/TR/WCAG22/#error-identification",
+      "doi": null,
+      "authors": [],
+      "publisher": "W3C",
+      "published": "2024-12-12",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "accessibility",
+        "forms"
+      ],
+      "goals": [
+        "accessibility"
+      ],
+      "status": "reviewed",
+      "basis": "standard",
+      "read": "full",
+      "concept": "When an input error is detected automatically, the field in error must be identified and the error described to the user in text. Level A.",
+      "limitations": "A conformance requirement. Our paraphrase; the normative wording is on w3.org.",
+      "related": [
+        "nng:errors-forms-design-guidelines",
+        "baymard:inline-form-validation",
+        "wcag22:1.4.1"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "41e459705973f888",
+      "version": 2
+    },
+    {
+      "id": "wcag22:3.3.2",
+      "source": "wcag",
+      "seen_in": [
+        "wcag"
+      ],
+      "kind": "standard",
+      "title": "WCAG 2.2 Success Criterion 3.3.2 Labels or Instructions (Level A)",
+      "url": "https://www.w3.org/TR/WCAG22/#labels-or-instructions",
+      "doi": null,
+      "authors": [],
+      "publisher": "W3C",
+      "published": "2024-12-12",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "accessibility",
+        "forms"
+      ],
+      "goals": [
+        "accessibility"
+      ],
+      "status": "reviewed",
+      "basis": "standard",
+      "read": "full",
+      "concept": "Wherever content asks the user for input, labels or instructions must be provided. Level A.",
+      "limitations": "A conformance requirement. Our paraphrase; the normative wording is on w3.org.",
+      "related": [
+        "nng:web-form-design",
+        "wcag22:2.4.6"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "e1125329b6355141",
+      "version": 2
+    },
+    {
+      "id": "wcag22:3.3.7",
+      "source": "wcag",
+      "seen_in": [
+        "wcag"
+      ],
+      "kind": "standard",
+      "title": "WCAG 2.2 Success Criterion 3.3.7 Redundant Entry (Level A)",
+      "url": "https://www.w3.org/TR/WCAG22/#redundant-entry",
+      "doi": null,
+      "authors": [],
+      "publisher": "W3C",
+      "published": "2024-12-12",
+      "first_seen": "2026-12-21T02:34:15.319Z",
+      "last_checked": "2026-12-21T02:41:38.420Z",
+      "categories": [
+        "accessibility",
+        "forms"
+      ],
+      "goals": [
+        "accessibility"
+      ],
+      "status": "reviewed",
+      "basis": "standard",
+      "read": "full",
+      "concept": "Within one process, information the user has already entered must be filled in automatically or offered for selection instead of being asked for again, unless re-entry is essential, needed for security, or the earlier information is no longer valid. New in WCAG 2.2, Level A.",
+      "limitations": "A conformance requirement. Our paraphrase; the normative wording is on w3.org.",
+      "related": [
+        "baymard:checkout-flow-average-form-fields"
+      ],
+      "reviewed_at": "2026-12-21",
+      "reviewer": "agent-assisted, pending founder review",
+      "hash": "9e2c8403ee9adbc8",
+      "version": 2
+    }
+  ],
+  "rules": [
+    {
+      "id": "estate:leads:opening",
+      "pack": "estate",
+      "objective": "leads",
+      "dimension": "opening",
+      "option": "pitch",
+      "option_name": "Promise and a button",
+      "statement": "Visitors should know what the agency does for them, and what to do next, before they browse.",
+      "basis": null,
+      "supports": [],
+      "challenges": []
+    },
+    {
+      "id": "estate:leads:type",
+      "pack": "estate",
+      "objective": "leads",
+      "dimension": "type",
+      "option": "grotesk",
+      "option_name": "Plain sans",
+      "statement": "Forms, prices and phone numbers are small text. Even strokes keep them readable.",
+      "basis": null,
+      "supports": [],
+      "challenges": []
+    },
+    {
+      "id": "estate:leads:colour",
+      "pack": "estate",
+      "objective": "leads",
+      "dimension": "colour",
+      "option": "signal",
+      "option_name": "White and cobalt",
+      "statement": "One strong colour, used only for actions, makes the next step easy to find.",
+      "basis": null,
+      "supports": [],
+      "challenges": []
+    },
+    {
+      "id": "estate:leads:nav",
+      "pack": "estate",
+      "objective": "leads",
+      "dimension": "nav",
+      "option": "call",
+      "option_name": "Phone number in the bar",
+      "statement": "Keeps the most valuable action in view. Purplebricks puts “Book free house valuation” in its top bar.",
+      "basis": "observed",
+      "supports": [
+        "obs:purplebricks-home-2026-12-20"
+      ],
+      "challenges": []
+    },
+    {
+      "id": "estate:leads:listings",
+      "pack": "estate",
+      "objective": "leads",
+      "dimension": "listings",
+      "option": "grid",
+      "option_name": "Even grid",
+      "statement": "Enough homes to prove the agency is active without turning the page into a catalogue.",
+      "basis": null,
+      "supports": [],
+      "challenges": []
+    },
+    {
+      "id": "estate:leads:facts",
+      "pack": "estate",
+      "objective": "leads",
+      "dimension": "facts",
+      "option": "essentials",
+      "option_name": "Price, beds, area",
+      "statement": "People can rule themselves in or out before they get in touch, so fewer enquiries are wasted.",
+      "basis": null,
+      "supports": [],
+      "challenges": []
+    },
+    {
+      "id": "estate:leads:contact",
+      "pack": "estate",
+      "objective": "leads",
+      "dimension": "contact",
+      "option": "qualify",
+      "option_name": "Three quick questions",
+      "statement": "Few questions, each one useful to the agent. Nielsen Norman Group’s advice is to cut every field you can.",
+      "basis": "advice",
+      "supports": [
+        "nng:web-form-design"
+      ],
+      "challenges": []
+    },
+    {
+      "id": "estate:leads:motion",
+      "pack": "estate",
+      "objective": "leads",
+      "dimension": "motion",
+      "option": "still",
+      "option_name": "Nothing moves",
+      "statement": "Movement competes with the form for attention.",
+      "basis": null,
+      "supports": [],
+      "challenges": []
+    },
+    {
+      "id": "estate:prestige:opening",
+      "pack": "estate",
+      "objective": "prestige",
+      "dimension": "opening",
+      "option": "portrait",
+      "option_name": "One house, full picture",
+      "statement": "One picture and nothing to fill in makes the house the subject. Avanlieu’s homepage opens on one full-screen house.",
+      "basis": "observed",
+      "supports": [
+        "obs:avanlieu-home-2026-12-20"
+      ],
+      "challenges": []
+    },
+    {
+      "id": "estate:prestige:type",
+      "pack": "estate",
+      "objective": "prestige",
+      "dimension": "type",
+      "option": "didone",
+      "option_name": "High-contrast serif",
+      "statement": "Thin and thick strokes carry the fashion and art-book associations a luxury house trades on.",
+      "basis": null,
+      "supports": [],
+      "challenges": []
+    },
+    {
+      "id": "estate:prestige:colour",
+      "pack": "estate",
+      "objective": "prestige",
+      "dimension": "colour",
+      "option": "night",
+      "option_name": "Night green",
+      "statement": "A dark ground makes photography glow and slows the page down.",
+      "basis": null,
+      "supports": [],
+      "challenges": []
+    },
+    {
+      "id": "estate:prestige:nav",
+      "pack": "estate",
+      "objective": "prestige",
+      "dimension": "nav",
+      "option": "quiet",
+      "option_name": "Name and a menu",
+      "statement": "Keeps the picture clear, at a known cost. In a desktop usability study, hidden menus were used in 27% of cases and visible ones in 48%.",
+      "basis": null,
+      "supports": [],
+      "challenges": [
+        "nng:hamburger-menus"
+      ]
+    },
+    {
+      "id": "estate:prestige:listings",
+      "pack": "estate",
+      "objective": "prestige",
+      "dimension": "listings",
+      "option": "single",
+      "option_name": "One at a time",
+      "statement": "Scarcity is the message. One house at a time makes each feel chosen.",
+      "basis": null,
+      "supports": [],
+      "challenges": []
+    },
+    {
+      "id": "estate:prestige:facts",
+      "pack": "estate",
+      "objective": "prestige",
+      "dimension": "facts",
+      "option": "name",
+      "option_name": "Name and place",
+      "statement": "Leaving out the price invites a conversation, and may lose buyers who won’t ask. The Modern House does show its prices.",
+      "basis": null,
+      "supports": [],
+      "challenges": [
+        "obs:themodernhouse-home-2026-12-20"
+      ]
+    },
+    {
+      "id": "estate:prestige:contact",
+      "pack": "estate",
+      "objective": "prestige",
+      "dimension": "contact",
+      "option": "quiet",
+      "option_name": "A line at the end",
+      "statement": "A discreet invitation fits a client who expects to be the one who calls.",
+      "basis": null,
+      "supports": [],
+      "challenges": []
+    },
+    {
+      "id": "estate:prestige:motion",
+      "pack": "estate",
+      "objective": "prestige",
+      "dimension": "motion",
+      "option": "drift",
+      "option_name": "Slow drift",
+      "statement": "A slow approach feels like arriving. It must stop for people who ask for less motion.",
+      "basis": null,
+      "supports": [],
+      "challenges": []
+    },
+    {
+      "id": "estate:discovery:opening",
+      "pack": "estate",
+      "objective": "discovery",
+      "dimension": "opening",
+      "option": "search",
+      "option_name": "Search first",
+      "statement": "People arrive with a place in mind. Zillow’s homepage opens with a search box.",
+      "basis": "observed",
+      "supports": [
+        "obs:zillow-home-2026-12-20"
+      ],
+      "challenges": []
+    },
+    {
+      "id": "estate:discovery:type",
+      "pack": "estate",
+      "objective": "discovery",
+      "dimension": "type",
+      "option": "grotesk",
+      "option_name": "Plain sans",
+      "statement": "Dense results need letters that hold up at small sizes.",
+      "basis": null,
+      "supports": [],
+      "challenges": []
+    },
+    {
+      "id": "estate:discovery:colour",
+      "pack": "estate",
+      "objective": "discovery",
+      "dimension": "colour",
+      "option": "gallery",
+      "option_name": "Gallery white",
+      "statement": "A quiet page lets many different photographs sit side by side.",
+      "basis": null,
+      "supports": [],
+      "challenges": []
+    },
+    {
+      "id": "estate:discovery:nav",
+      "pack": "estate",
+      "objective": "discovery",
+      "dimension": "nav",
+      "option": "full",
+      "option_name": "Every link visible",
+      "statement": "Visible links get used more. In a desktop usability study, visible menus were used in 48% of cases and hidden ones in 27%.",
+      "basis": "measured",
+      "supports": [
+        "nng:hamburger-menus"
+      ],
+      "challenges": []
+    },
+    {
+      "id": "estate:discovery:listings",
+      "pack": "estate",
+      "objective": "discovery",
+      "dimension": "listings",
+      "option": "rows",
+      "option_name": "Comparison list",
+      "statement": "Lists sort easily and take less space than cards, which suits someone working through many homes.",
+      "basis": "advice",
+      "supports": [
+        "nng:card-view-vs-list-view"
+      ],
+      "challenges": []
+    },
+    {
+      "id": "estate:discovery:facts",
+      "pack": "estate",
+      "objective": "discovery",
+      "dimension": "facts",
+      "option": "full",
+      "option_name": "Full figures",
+      "statement": "Comparison breaks down when details are missing or inconsistent, so every home shows the same set.",
+      "basis": "advice",
+      "supports": [
+        "nng:comparison-tables"
+      ],
+      "challenges": []
+    },
+    {
+      "id": "estate:discovery:contact",
+      "pack": "estate",
+      "objective": "discovery",
+      "dimension": "contact",
+      "option": "alert",
+      "option_name": "Save this search",
+      "statement": "Most visitors aren’t ready to call. Rightmove’s homepage invites them to save homes and create alerts.",
+      "basis": "observed",
+      "supports": [
+        "obs:rightmove-home-2026-12-20"
+      ],
+      "challenges": []
+    },
+    {
+      "id": "estate:discovery:motion",
+      "pack": "estate",
+      "objective": "discovery",
+      "dimension": "motion",
+      "option": "still",
+      "option_name": "Nothing moves",
+      "statement": "Someone scanning fifty homes shouldn’t wait for an animation.",
+      "basis": null,
+      "supports": [],
+      "challenges": []
+    },
+    {
+      "id": "shop:purchase:gallery",
+      "pack": "shop",
+      "objective": "purchase",
+      "dimension": "gallery",
+      "option": "strip",
+      "option_name": "One large, with thumbnails",
+      "statement": "Someone close to buying wants to check angles quickly without losing the main picture.",
+      "basis": "measured",
+      "supports": [
+        "baymard:ensure-sufficient-image-resolution-and-zoom"
+      ],
+      "challenges": []
+    },
+    {
+      "id": "shop:purchase:info",
+      "pack": "shop",
+      "objective": "purchase",
+      "dimension": "info",
+      "option": "price",
+      "option_name": "Price and buying",
+      "statement": "A visitor who arrives ready to buy should not have to scroll to learn the price.",
+      "basis": null,
+      "supports": [],
+      "challenges": []
+    },
+    {
+      "id": "shop:purchase:action",
+      "pack": "shop",
+      "objective": "purchase",
+      "dimension": "action",
+      "option": "sticky",
+      "option_name": "Always in view",
+      "statement": "On a long product page the button scrolls away. A bar keeps the next step one tap from anywhere.",
+      "basis": null,
+      "supports": [],
+      "challenges": []
+    },
+    {
+      "id": "shop:purchase:delivery",
+      "pack": "shop",
+      "objective": "purchase",
+      "dimension": "delivery",
+      "option": "upfront",
+      "option_name": "Stated beside the button",
+      "statement": "Delivery cost is part of the price. Stating it before the bag avoids a surprise at the last step.",
+      "basis": "measured",
+      "supports": [
+        "baymard:cart-abandonment-rate"
+      ],
+      "challenges": []
+    },
+    {
+      "id": "shop:purchase:type",
+      "pack": "shop",
+      "objective": "purchase",
+      "dimension": "type",
+      "option": "sans",
+      "option_name": "Plain sans",
+      "statement": "Prices, options and delivery terms are small text. Even strokes keep them readable.",
+      "basis": "advice",
+      "supports": [
+        "nng:legibility-readability-comprehension"
+      ],
+      "challenges": []
+    },
+    {
+      "id": "shop:purchase:colour",
+      "pack": "shop",
+      "objective": "purchase",
+      "dimension": "colour",
+      "option": "white",
+      "option_name": "White and green",
+      "statement": "One colour kept for actions makes the next step easy to find on a quiet page.",
+      "basis": null,
+      "supports": [],
+      "challenges": []
+    },
+    {
+      "id": "shop:purchase:nav",
+      "pack": "shop",
+      "objective": "purchase",
+      "dimension": "nav",
+      "option": "full",
+      "option_name": "Every category visible",
+      "statement": "Visible categories let someone who came for a chair notice the table that goes with it.",
+      "basis": "measured",
+      "supports": [
+        "nng:hamburger-menus"
+      ],
+      "challenges": []
+    },
+    {
+      "id": "shop:desire:gallery",
+      "pack": "shop",
+      "objective": "desire",
+      "dimension": "gallery",
+      "option": "single",
+      "option_name": "One large picture",
+      "statement": "One picture, given room, lets the object be looked at the way it would be in a shop window.",
+      "basis": null,
+      "supports": [],
+      "challenges": []
+    },
+    {
+      "id": "shop:desire:info",
+      "pack": "shop",
+      "objective": "desire",
+      "dimension": "info",
+      "option": "story",
+      "option_name": "The story",
+      "statement": "A brand nobody knows yet has to give a reason to care before it names a price.",
+      "basis": null,
+      "supports": [],
+      "challenges": []
+    },
+    {
+      "id": "shop:desire:action",
+      "pack": "shop",
+      "objective": "desire",
+      "dimension": "action",
+      "option": "quiet",
+      "option_name": "A quiet link",
+      "statement": "A loud button turns an introduction into a pitch. The action stays available without competing with the object.",
+      "basis": null,
+      "supports": [],
+      "challenges": []
+    },
+    {
+      "id": "shop:desire:delivery",
+      "pack": "shop",
+      "objective": "desire",
+      "dimension": "delivery",
+      "option": "fold",
+      "option_name": "One tap away",
+      "statement": "Terms stay one tap away: findable for anyone who wants them, without turning the first screen into small print.",
+      "basis": null,
+      "supports": [],
+      "challenges": [
+        "baymard:cart-abandonment-rate"
+      ]
+    },
+    {
+      "id": "shop:desire:type",
+      "pack": "shop",
+      "objective": "desire",
+      "dimension": "type",
+      "option": "serif",
+      "option_name": "High-contrast serif",
+      "statement": "Thin and thick strokes carry the editorial associations a design brand trades on.",
+      "basis": null,
+      "supports": [],
+      "challenges": []
+    },
+    {
+      "id": "shop:desire:colour",
+      "pack": "shop",
+      "objective": "desire",
+      "dimension": "colour",
+      "option": "ink",
+      "option_name": "Dark room",
+      "statement": "A dark ground makes a pale object glow and slows the page down.",
+      "basis": null,
+      "supports": [],
+      "challenges": []
+    },
+    {
+      "id": "shop:desire:nav",
+      "pack": "shop",
+      "objective": "desire",
+      "dimension": "nav",
+      "option": "minimal",
+      "option_name": "Name, menu and bag",
+      "statement": "A quiet bar keeps attention on the piece. People browse less; that is the price of focus.",
+      "basis": null,
+      "supports": [],
+      "challenges": [
+        "nng:hamburger-menus"
+      ]
+    },
+    {
+      "id": "shop:certainty:gallery",
+      "pack": "shop",
+      "objective": "certainty",
+      "dimension": "gallery",
+      "option": "grid",
+      "option_name": "Four at once",
+      "statement": "People deciding on an expensive piece want every angle and the scale in a room before they commit.",
+      "basis": "measured",
+      "supports": [
+        "baymard:ensure-sufficient-image-resolution-and-zoom"
+      ],
+      "challenges": []
+    },
+    {
+      "id": "shop:certainty:info",
+      "pack": "shop",
+      "objective": "certainty",
+      "dimension": "info",
+      "option": "specs",
+      "option_name": "Measurements",
+      "statement": "The first question about furniture is whether it fits. Measurements answer it before anything else is worth reading.",
+      "basis": null,
+      "supports": [],
+      "challenges": []
+    },
+    {
+      "id": "shop:certainty:action",
+      "pack": "shop",
+      "objective": "certainty",
+      "dimension": "action",
+      "option": "inline",
+      "option_name": "One button by the price",
+      "statement": "One clear button, where the decision is made, is enough for someone who will read the whole page anyway.",
+      "basis": null,
+      "supports": [],
+      "challenges": []
+    },
+    {
+      "id": "shop:certainty:delivery",
+      "pack": "shop",
+      "objective": "certainty",
+      "dimension": "delivery",
+      "option": "upfront",
+      "option_name": "Stated beside the button",
+      "statement": "For a large item, how it arrives and whether it can go back are part of the decision.",
+      "basis": "measured",
+      "supports": [
+        "baymard:cart-abandonment-rate"
+      ],
+      "challenges": []
+    },
+    {
+      "id": "shop:certainty:type",
+      "pack": "shop",
+      "objective": "certainty",
+      "dimension": "type",
+      "option": "sans",
+      "option_name": "Plain sans",
+      "statement": "Tables of measurements need letters that hold up at small sizes.",
+      "basis": "advice",
+      "supports": [
+        "nng:legibility-readability-comprehension"
+      ],
+      "challenges": []
+    },
+    {
+      "id": "shop:certainty:colour",
+      "pack": "shop",
+      "objective": "certainty",
+      "dimension": "colour",
+      "option": "paper",
+      "option_name": "Warm paper",
+      "statement": "A warm, low-glare ground suits long reading and keeps wood tones honest.",
+      "basis": null,
+      "supports": [],
+      "challenges": []
+    },
+    {
+      "id": "shop:certainty:nav",
+      "pack": "shop",
+      "objective": "certainty",
+      "dimension": "nav",
+      "option": "full",
+      "option_name": "Every category visible",
+      "statement": "Someone researching will compare with other pieces, so the way to them stays visible.",
+      "basis": "measured",
+      "supports": [
+        "nng:hamburger-menus"
+      ],
+      "challenges": []
+    }
+  ]
+}

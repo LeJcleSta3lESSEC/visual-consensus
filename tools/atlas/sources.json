@@ -1,0 +1,533 @@
+{
+  "format": "visual-consensus/atlas-sources",
+  "version": 1,
+  "limits": {
+    "max_runtime_ms": 60000,
+    "note": "Hard cap for one ingest run. Requests that cannot start before the deadline are not made and the source is marked as an error."
+  },
+  "schedule": {
+    "enabled": false,
+    "cadence": "daily",
+    "note": "prepared, not enabled"
+  },
+  "categories": [
+    {
+      "id": "preference-learning",
+      "name": "Preference learning"
+    },
+    {
+      "id": "real-estate",
+      "name": "Real estate"
+    },
+    {
+      "id": "commerce",
+      "name": "Commerce"
+    },
+    {
+      "id": "accessibility",
+      "name": "Accessibility"
+    },
+    {
+      "id": "typography-composition",
+      "name": "Typography and composition"
+    },
+    {
+      "id": "navigation",
+      "name": "Navigation"
+    },
+    {
+      "id": "forms",
+      "name": "Forms"
+    },
+    {
+      "id": "aesthetics-perception",
+      "name": "Aesthetics and perception"
+    }
+  ],
+  "sources": [
+    {
+      "id": "manual",
+      "name": "Curated references and own observations",
+      "type": "manual",
+      "adapter": "manual",
+      "file": "curated.json",
+      "url": null,
+      "access": "Hand-entered. No automated collection. Each entry holds bibliographic metadata, a link and our own commentary only.",
+      "license": "Links and our own short commentary. No article text, screenshots or brand assets are copied.",
+      "terms_checked": "2026-12-21: nngroup.com/robots.txt allows articles and videos for generic agents with Crawl-Delay 60 (the pages we read were fetched once each, 61 s apart, for reading only). baymard.com/robots.txt allows /blog and /research-articles. The pipeline itself never requests these sites.",
+      "collection_policy": "A person or an agent opens the public page, reads it, and writes the entry in curated.json and the review in reviews.json. Nothing is scraped.",
+      "tags": [
+        "navigation",
+        "forms",
+        "commerce",
+        "typography-composition",
+        "real-estate",
+        "aesthetics-perception"
+      ],
+      "cadence": "on edit",
+      "enabled": true,
+      "default_kind": "reference",
+      "limits": {
+        "max_records": 200,
+        "min_delay_ms": 0,
+        "max_requests": 1
+      }
+    },
+    {
+      "id": "wcag",
+      "name": "W3C Web Content Accessibility Guidelines 2.2",
+      "type": "feed",
+      "adapter": "wcag",
+      "url": "https://www.w3.org/WAI/WCAG22/wcag.json",
+      "homepage": "https://www.w3.org/TR/WCAG22/",
+      "access": "Public machine-readable JSON of the WCAG success criteria published by W3C WAI. One GET per run.",
+      "license": "W3C Document License (2023 version), https://www.w3.org/copyright/document-license-2023/ : copying and distribution permitted with a link to the original and the copyright notice; no derivative technical specifications.",
+      "attribution": "Copyright © 2020-2024 World Wide Web Consortium. https://www.w3.org/copyright/document-license-2023/",
+      "terms_checked": "2026-12-21: licence page and the WCAG 2.2 Recommendation (12 December 2024) read; wcag.json returned HTTP 200 as application/json with 87 success criteria. We publish only the criterion number, short name, level and link, plus our own one-sentence reading; the normative wording stays on w3.org.",
+      "collection_policy": "Only the criteria listed in params.criteria. Number, handle, level and anchor are stored; criterion text is not republished.",
+      "tags": [
+        "accessibility"
+      ],
+      "cadence": "daily",
+      "enabled": true,
+      "default_kind": "standard",
+      "limits": {
+        "max_records": 20,
+        "min_delay_ms": 1000,
+        "max_requests": 3,
+        "timeout_ms": 20000,
+        "cache_ttl_minutes": 0
+      },
+      "params": {
+        "document_url": "https://www.w3.org/TR/WCAG22/",
+        "document_date": "2024-12-12",
+        "criteria": [
+          "1.4.1",
+          "1.4.3",
+          "1.4.4",
+          "1.4.10",
+          "1.4.11",
+          "1.4.12",
+          "2.4.6",
+          "2.4.7",
+          "2.4.11",
+          "2.5.8",
+          "3.2.3",
+          "3.3.1",
+          "3.3.2",
+          "3.3.7"
+        ],
+        "default_categories": [
+          "accessibility"
+        ],
+        "categories_by_criterion": {
+          "1.4.3": [
+            "accessibility",
+            "typography-composition"
+          ],
+          "1.4.4": [
+            "accessibility",
+            "typography-composition"
+          ],
+          "1.4.12": [
+            "accessibility",
+            "typography-composition"
+          ],
+          "1.4.10": [
+            "accessibility",
+            "typography-composition"
+          ],
+          "2.4.6": [
+            "accessibility",
+            "navigation"
+          ],
+          "2.4.7": [
+            "accessibility",
+            "navigation"
+          ],
+          "2.4.11": [
+            "accessibility",
+            "navigation"
+          ],
+          "3.2.3": [
+            "accessibility",
+            "navigation"
+          ],
+          "3.3.1": [
+            "accessibility",
+            "forms"
+          ],
+          "3.3.2": [
+            "accessibility",
+            "forms"
+          ],
+          "3.3.7": [
+            "accessibility",
+            "forms"
+          ]
+        }
+      }
+    },
+    {
+      "id": "arxiv",
+      "name": "arXiv API",
+      "type": "api",
+      "adapter": "arxiv",
+      "url": "https://export.arxiv.org/api/query",
+      "homepage": "https://arxiv.org/",
+      "accept": "application/atom+xml",
+      "access": "Public arXiv API (legacy Atom API). No key.",
+      "license": "arXiv descriptive metadata (title, authors, identifiers, abstract, categories) is available under CC0 1.0 per the Terms of Use for arXiv APIs. The papers themselves keep their own licences and are not copied.",
+      "attribution": "Thank you to arXiv for use of its open access interoperability.",
+      "terms_checked": "2026-12-21: https://info.arxiv.org/help/api/tou.html read. It asks for no more than one request every three seconds on a single connection for the legacy APIs, and permits retrieving, storing, transforming and sharing descriptive metadata. We use 3.2 s between requests, one connection, at most 8 requests per run.",
+      "collection_policy": "A few small relevance-sorted queries plus a short pinned id list. Title, authors, date and link are stored. Abstracts arrive in the feed but are neither stored in the index nor published.",
+      "tags": [
+        "preference-learning",
+        "aesthetics-perception",
+        "commerce"
+      ],
+      "cadence": "daily",
+      "enabled": true,
+      "default_kind": "paper",
+      "limits": {
+        "max_records": 15,
+        "min_delay_ms": 3200,
+        "max_requests": 8,
+        "timeout_ms": 20000,
+        "cache_ttl_minutes": 0
+      },
+      "params": {
+        "pinned_ids": [
+          "2511.20513",
+          "2604.09876"
+        ],
+        "pinned_categories": [
+          "preference-learning"
+        ],
+        "queries": [
+          {
+            "q": "all:\"generated user interfaces\" AND all:evaluation",
+            "max": 4,
+            "categories": [
+              "preference-learning"
+            ],
+            "must_match": [
+              [
+                "interface",
+                "UI",
+                "GUI"
+              ],
+              [
+                "generat",
+                "evaluat",
+                "judge",
+                "benchmark",
+                "aesthetic",
+                "design"
+              ]
+            ]
+          },
+          {
+            "q": "all:\"UI design\" AND all:\"human preference\"",
+            "max": 4,
+            "categories": [
+              "preference-learning"
+            ],
+            "must_match": [
+              [
+                "interface",
+                "UI",
+                "design"
+              ],
+              [
+                "preference",
+                "personal",
+                "judge",
+                "perception",
+                "aesthetic"
+              ]
+            ]
+          },
+          {
+            "q": "all:\"design preference\" AND all:\"user interface\" AND all:personalization",
+            "max": 4,
+            "categories": [
+              "preference-learning"
+            ],
+            "must_match": [
+              [
+                "interface",
+                "UI",
+                "design"
+              ],
+              [
+                "preference",
+                "personal"
+              ]
+            ]
+          },
+          {
+            "q": "all:\"website aesthetics\" OR all:\"web aesthetics\" OR all:\"webpage aesthetics\"",
+            "max": 4,
+            "categories": [
+              "aesthetics-perception"
+            ],
+            "must_match": [
+              [
+                "web",
+                "website",
+                "webpage"
+              ],
+              [
+                "aesthetic",
+                "visual",
+                "first impression",
+                "appeal"
+              ]
+            ]
+          },
+          {
+            "q": "all:\"visual complexity\" AND (all:webpage OR all:website)",
+            "max": 4,
+            "categories": [
+              "aesthetics-perception"
+            ],
+            "must_match": [
+              [
+                "web",
+                "website",
+                "webpage",
+                "interface"
+              ],
+              [
+                "complexity",
+                "aesthetic"
+              ]
+            ]
+          },
+          {
+            "q": "all:\"e-commerce\" AND all:usability AND (all:\"product page\" OR all:checkout)",
+            "max": 4,
+            "categories": [
+              "commerce"
+            ],
+            "must_match": [
+              [
+                "commerce",
+                "shop",
+                "checkout",
+                "product page"
+              ],
+              [
+                "usability",
+                "user",
+                "consumer",
+                "UX",
+                "cognitive",
+                "experience"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "crossref",
+      "name": "Crossref REST API",
+      "type": "api",
+      "adapter": "crossref",
+      "url": "https://api.crossref.org/works",
+      "homepage": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+      "access": "Public Crossref REST API, anonymous (public pool). No key, and no contact address is sent.",
+      "license": "Crossref states that no sign-up is required, that almost none of the metadata is subject to copyright and that it may be used for any purpose; some abstracts may be copyrighted, so abstracts are not requested.",
+      "terms_checked": "2026-12-21: https://www.crossref.org/documentation/retrieve-metadata/rest-api/ read. We request only DOI, title, authors, issued date, container title, publisher, URL and type, at most 8 requests per run with 1.2 s between them.",
+      "collection_policy": "Small bibliographic queries on HCI and UX topics plus a short pinned DOI list. Journal and proceedings articles only. A search hit is kept only if its title contains a word from every topic group of its query (must_match); the rest are dropped as off-topic.",
+      "tags": [
+        "aesthetics-perception",
+        "commerce",
+        "typography-composition",
+        "navigation",
+        "forms"
+      ],
+      "cadence": "daily",
+      "enabled": true,
+      "default_kind": "paper",
+      "limits": {
+        "max_records": 15,
+        "min_delay_ms": 1200,
+        "max_requests": 8,
+        "timeout_ms": 20000,
+        "cache_ttl_minutes": 0
+      },
+      "params": {
+        "pinned_dois": [
+          "10.1145/2470654.2481281",
+          "10.1080/01449290500330448"
+        ],
+        "pinned_categories": [
+          "aesthetics-perception"
+        ],
+        "queries": [
+          {
+            "q": "website visual complexity first impression aesthetics",
+            "max": 4,
+            "categories": [
+              "aesthetics-perception"
+            ],
+            "must_match": [
+              [
+                "web"
+              ],
+              [
+                "aesthetic",
+                "first impression",
+                "visual complexity",
+                "visual appeal"
+              ]
+            ]
+          },
+          {
+            "q": "web form design usability guidelines",
+            "max": 4,
+            "categories": [
+              "forms"
+            ],
+            "must_match": [
+              [
+                "form"
+              ],
+              [
+                "web",
+                "usab",
+                "online"
+              ]
+            ]
+          },
+          {
+            "q": "e-commerce checkout usability shopping cart abandonment",
+            "max": 4,
+            "categories": [
+              "commerce"
+            ],
+            "must_match": [
+              [
+                "checkout",
+                "cart"
+              ],
+              [
+                "usab",
+                "abandon",
+                "design",
+                "user"
+              ]
+            ]
+          },
+          {
+            "q": "line length font size reading on screen web readability",
+            "max": 4,
+            "categories": [
+              "typography-composition"
+            ],
+            "must_match": [
+              [
+                "line length",
+                "font",
+                "typograph",
+                "line spacing"
+              ],
+              [
+                "read",
+                "legib",
+                "screen",
+                "web"
+              ]
+            ]
+          },
+          {
+            "q": "website navigation menu design usability study",
+            "max": 4,
+            "categories": [
+              "navigation"
+            ],
+            "must_match": [
+              [
+                "navigation",
+                "menu"
+              ],
+              [
+                "web",
+                "site",
+                "usab",
+                "mobile"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "openalex",
+      "name": "OpenAlex API",
+      "type": "api",
+      "adapter": "openalex",
+      "url": "https://api.openalex.org/works",
+      "homepage": "https://openalex.org/",
+      "access": "Public OpenAlex API, anonymous. Without a key every request shares a small daily budget with other anonymous users, so this source may be refused on some days; that is reported as a source error and is not worked around. We do not create a key or an account.",
+      "license": "OpenAlex data is released under CC0.",
+      "terms_checked": "2026-12-21: the API answered anonymous requests and its response notice described the shared anonymous budget and an optional free key. Bibliographic fields only are requested (no abstracts).",
+      "collection_policy": "Two small searches. Overlaps with Crossref are merged by DOI into one record.",
+      "tags": [
+        "aesthetics-perception",
+        "preference-learning"
+      ],
+      "cadence": "daily",
+      "enabled": true,
+      "default_kind": "paper",
+      "limits": {
+        "max_records": 10,
+        "min_delay_ms": 1500,
+        "max_requests": 3,
+        "timeout_ms": 20000,
+        "cache_ttl_minutes": 0
+      },
+      "params": {
+        "queries": [
+          {
+            "q": "website first impression visual appeal aesthetics",
+            "max": 5,
+            "categories": [
+              "aesthetics-perception"
+            ],
+            "must_match": [
+              [
+                "web"
+              ],
+              [
+                "aesthetic",
+                "first impression",
+                "visual appeal"
+              ]
+            ]
+          },
+          {
+            "q": "user interface design preference personalization pairwise",
+            "max": 5,
+            "categories": [
+              "preference-learning"
+            ],
+            "must_match": [
+              [
+                "interface",
+                "UI"
+              ],
+              [
+                "preference",
+                "personaliz"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

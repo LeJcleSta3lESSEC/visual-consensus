@@ -88,6 +88,23 @@ reasons = {
  'certainty': dict(gallery=J('People deciding on an expensive piece want every angle and the scale in a room before they commit.'), info=J('The first question about furniture is whether it fits. Measurements answer it before anything else is worth reading.'), action=J('One clear button, where the decision is made, is enough for someone who will read the whole page anyway.'),
    delivery=J('For a large item, how it arrives and whether it can go back are part of the decision.'), type=J('Tables of measurements need letters that hold up at small sizes.'), colour=J('A warm, low-glare ground suits long reading and keeps wood tones honest.'), nav=J('Someone researching will compare with other pieces, so the way to them stays visible.')),
 }
+def cite(goal, d, basis, ev=(), against=()):
+    reasons[goal][d].update(basis=basis, evidence=list(ev), challenged_by=list(against))
+# Only where a reviewed Atlas record says the same thing. Everything else stays our judgement.
+cite('purchase','delivery','measured',['baymard:cart-abandonment-rate'])
+cite('certainty','delivery','measured',['baymard:cart-abandonment-rate'])
+cite('certainty','gallery','measured',['baymard:ensure-sufficient-image-resolution-and-zoom'])
+cite('purchase','gallery','measured',['baymard:ensure-sufficient-image-resolution-and-zoom'])
+cite('purchase','type','advice',['nng:legibility-readability-comprehension'])
+cite('certainty','type','advice',['nng:legibility-readability-comprehension'])
+cite('purchase','nav','measured',['nng:hamburger-menus'])
+cite('certainty','nav','measured',['nng:hamburger-menus'])
+cite('desire','nav','judgement',[],['nng:hamburger-menus'])
+cite('desire','delivery','judgement',[],['baymard:cart-abandonment-rate'])
+EV={'baymard:cart-abandonment-rate':('Baymard Institute: cart abandonment statistics','https://baymard.com/blog/cart-abandonment-rate'),
+ 'baymard:ensure-sufficient-image-resolution-and-zoom':('Baymard Institute: product image resolution and zoom',None),
+ 'nng:legibility-readability-comprehension':('Nielsen Norman Group: legibility, readability and comprehension',None),
+ 'nng:hamburger-menus':('Nielsen Norman Group: hamburger menus and hidden navigation','https://www.nngroup.com/articles/hamburger-menus/')}
 pack = dict(format='visual-consensus/pack', version='0.2', id='shop', revision=1, name='Furniture product page',
  summary='A product page for one chair. A shop that wants orders, a young brand that wants to be remembered, and an expensive piece people research.', brand='Halden (fictional)', renderer='template',
  objectives=[dict(id='purchase', name='Sell the product', who='A design shop with steady traffic that wants more completed orders', line='Make the next step obvious.'),
@@ -101,7 +118,7 @@ pack = dict(format='visual-consensus/pack', version='0.2', id='shop', revision=1
   dict(id='density', name='Picture size', low='Taller pictures', high='Shorter pictures', css_var='--dn', min=.75, max=1.5, step=.05, default=1, targets=['gallery']),
   dict(id='scale', name='Title size', low='Smaller', high='Larger', css_var='--ts', min=.7, max=1.3, step=.05, default=1, targets=['type','info']),
   dict(id='action', name='Button prominence', low='Quieter', high='Louder', css_var='--ap', min=.7, max=1.5, step=.05, default=1, targets=['action'])],
- reasons=reasons, evidence={},
+ reasons=reasons, evidence={k:({'label':v[0],'url':v[1]} if v[1] else {'label':v[0]}) for k,v in EV.items()},
  clashes=[dict(id='quiet-link', when=dict(action='quiet', delivery='link'), text='The buy action is a quiet link and the delivery terms are on another page. Someone ready to buy has to hunt twice.', fix=dict(delivery='fold')),
   dict(id='specs-single', when=dict(info='specs', gallery='single'), text='Measurements come first, but there is only one picture to check them against.', fix=dict(gallery='grid')),
   dict(id='serif-specs', when=dict(type='serif', info='specs'), text='Measurements lead the page, in a voice chosen for atmosphere. The title and the table will pull in different directions.', fix=dict(type='sans'))],

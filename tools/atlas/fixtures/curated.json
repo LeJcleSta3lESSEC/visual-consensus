@@ -1,0 +1,5 @@
+{ "records": [
+  { "id": "note:visible-menus", "kind": "reference", "title": "Fixture note on visible menus", "url": "https://example.org/notes/visible-menus/", "authors": ["Fixture Author"], "publisher": "Fixture Press", "published": "2020-01-02", "categories": ["navigation"], "goals": ["discovery"] },
+  { "id": "note:short-forms", "kind": "reference", "title": "Fixture note on short forms", "url": "https://example.org/notes/short-forms/", "authors": [], "publisher": "Fixture Press", "published": "2021-05", "categories": ["forms"], "goals": ["leads"] },
+  { "id": "note:same-as-alpha-two", "kind": "reference", "title": "Hand entry that points at the same DOI as a fetched record", "url": "https://doi.org/10.1000/alpha.2", "authors": [], "publisher": "Fixture Press", "published": null, "categories": ["forms"], "goals": [] }
+] }

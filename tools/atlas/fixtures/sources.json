@@ -1,0 +1,23 @@
+{
+  "format": "visual-consensus/atlas-sources", "version": 1,
+  "note": "FIXTURE registry for atlas.test.mjs. The hosts below do not exist; the tests serve the files in this folder instead of the network.",
+  "limits": { "max_runtime_ms": 20000 },
+  "schedule": { "enabled": false, "cadence": "daily", "note": "prepared, not enabled" },
+  "categories": [ { "id": "navigation", "name": "Navigation" }, { "id": "forms", "name": "Forms" }, { "id": "preference-learning", "name": "Preference learning" } ],
+  "sources": [
+    { "id": "alpha", "name": "Fixture A (Crossref shape)", "type": "api", "adapter": "crossref", "url": "https://alpha.test/works", "enabled": true, "default_kind": "paper",
+      "limits": { "max_records": 10, "min_delay_ms": 0, "max_requests": 4, "retries": 0 },
+      "params": { "queries": [ { "q": "menus", "max": 5, "categories": ["navigation"] } ] } },
+    { "id": "beta", "name": "Fixture B (OpenAlex shape)", "type": "api", "adapter": "openalex", "url": "https://beta.test/works", "enabled": true, "default_kind": "paper",
+      "limits": { "max_records": 10, "min_delay_ms": 0, "max_requests": 4, "retries": 0 },
+      "params": { "queries": [ { "q": "menus", "max": 5, "categories": ["navigation"] } ] } },
+    { "id": "axv", "name": "Fixture C (arXiv shape)", "type": "api", "adapter": "arxiv", "url": "https://axv.test/api/query", "enabled": true, "default_kind": "paper",
+      "limits": { "max_records": 10, "min_delay_ms": 0, "max_requests": 4, "retries": 0 },
+      "params": { "pinned_ids": ["2401.00001"], "pinned_categories": ["preference-learning"] } },
+    { "id": "hostile", "name": "Fixture D (hostile content)", "type": "api", "adapter": "crossref", "url": "https://hostile.test/works", "enabled": true, "default_kind": "paper",
+      "limits": { "max_records": 10, "min_delay_ms": 0, "max_requests": 4, "retries": 0 },
+      "params": { "queries": [ { "q": "anything", "max": 9, "categories": ["forms"] } ] } },
+    { "id": "notes", "name": "Fixture curated notes", "type": "manual", "adapter": "manual", "file": "curated.json", "enabled": true, "default_kind": "reference",
+      "limits": { "max_records": 50, "min_delay_ms": 0, "max_requests": 1 } }
+  ]
+}

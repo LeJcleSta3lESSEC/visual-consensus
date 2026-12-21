@@ -1,0 +1,319 @@
+{
+  "format": "visual-consensus/atlas-reviews",
+  "version": 1,
+  "note": "A record is 'reviewed' only when it has an entry here. Each concept is our own wording, written after opening the source on the date given. 'read' says how much was read: full (whole normative text), abstract, or page (the public article page). Numbers appear only where they were seen in the source.",
+  "reviews": {
+    "arxiv:2511.20513": {
+      "concept": "Trained designers often disagree about which generated interface is better: in about 12,000 pairwise comparisons rated by 20 professional designers, agreement on the simple better-or-worse choice was low (Krippendorff's alpha 0.25, mean pairwise agreement 0.624). Judges tuned to one designer predicted that designer's choices better than a judge trained on the majority vote.",
+      "basis": "research", "read": "abstract",
+      "limitations": "Preprint, not peer reviewed as far as we know. We read the abstract; the 0.624 agreement figure was checked in the paper's HTML full text, the rest of the paper was not read. Screens were generated UI designs judged by designers, not live websites judged by customers.",
+      "categories": ["preference-learning"], "goals": ["personalisation"],
+      "related": ["arxiv:2604.09876", "arxiv:2510.08783"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "arxiv:2604.09876": {
+      "concept": "A person's taste in generated interfaces can be learned from a handful of A-or-B choices. Twenty participants judged the same 600 pairs and disagreed substantially (alpha 0.25); a method that models a new user as a weighted mix of earlier users, from eight adaptively chosen comparisons, produced interfaces that 12 new users preferred over the baselines, including shared guidelines and their own written preferences.",
+      "basis": "research", "read": "abstract",
+      "limitations": "Preprint. We read the abstract; the 'eight adaptively selected comparisons' detail was checked in the paper's HTML full text. Small samples (20 and 12 people); generated UIs rather than complete live websites.",
+      "categories": ["preference-learning"], "goals": ["personalisation"],
+      "related": ["arxiv:2511.20513"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "arxiv:2510.08783": {
+      "concept": "Multimodal language models can stand in for people's opinions of an interface only partly: benchmarked against crowdsourced human judgements of 30 interfaces, the models came close to human preferences on some qualities and diverged on others.",
+      "basis": "research", "read": "abstract",
+      "limitations": "Preprint; abstract only. Thirty interfaces is a small set, and the abstract does not say which qualities matched and which did not.",
+      "categories": ["preference-learning"], "goals": [],
+      "related": ["arxiv:2511.20513", "arxiv:2609.34854"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "arxiv:2609.34854": {
+      "concept": "Current AI models judge interface aesthetics better than they act on that judgement: on a benchmark built with professional designers around 1,395 web interfaces, 12 models agreed moderately with designers on overall aesthetic scores, but getting the full diagnosis right peaked at 24.7%, and a correct diagnosis did not reliably lead to a successful repair.",
+      "basis": "research", "read": "abstract",
+      "limitations": "Preprint; abstract only. A benchmark of model behaviour, not a study of website visitors.",
+      "categories": ["preference-learning", "aesthetics-perception"], "goals": [],
+      "related": ["arxiv:2510.08783"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "arxiv:2605.04165": {
+      "concept": "A generated interface can be checked by whether it supports the same interaction flows as a real site: comparing navigation traces from real websites with traces from their generated counterparts gave scores that, in a small study with expert evaluators, correlated strongly with the experts' judgements.",
+      "basis": "research", "read": "abstract",
+      "limitations": "Preprint; abstract only. The authors themselves call the validation study small-scale.",
+      "categories": ["preference-learning"], "goals": [],
+      "related": ["arxiv:2609.34854"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "arxiv:1803.01537": {
+      "concept": "Where eyes land in the first seconds relates to how good a page is judged to look: with 30 observers and 40 web pages shown for 3 seconds each, a measure of how spread out the gaze was correlated with aesthetic ratings (r = -0.65 for the improved measure) and separated good-looking from bad-looking pages with roughly 85% accuracy.",
+      "basis": "research", "read": "abstract",
+      "limitations": "Preprint; abstract only. Thirty observers and forty pages; a correlation, not proof that calmer attention causes higher ratings.",
+      "categories": ["aesthetics-perception"], "goals": [],
+      "related": ["doi:10.1145/2470654.2481281", "doi:10.1080/01449290500330448"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "doi:10.1145/2470654.2481281": {
+      "concept": "First impressions of a website's looks can be predicted from how colourful and how visually complex it appears: using ratings of 450 websites from 548 volunteers, models of perceived colourfulness and complexity, combined with demographics such as age and education, explained about half of the variance in appeal ratings given after seeing a site for only 500 ms.",
+      "basis": "research", "read": "abstract",
+      "limitations": "Abstract only (read through OpenAlex metadata). Published 2013; web design conventions have moved since. Volunteers in an online study, and the role of demographics means there is no single best level of complexity for everyone.",
+      "categories": ["aesthetics-perception"], "goals": ["prestige"],
+      "related": ["doi:10.1080/01449290500330448", "arxiv:1803.01537"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "doi:10.1080/01449290500330448": {
+      "concept": "People form an opinion of a page's visual appeal almost instantly: across three studies, appeal ratings after a 50 ms glimpse were highly correlated with ratings after 500 ms, and ratings stayed consistent when the same pages were shown again.",
+      "basis": "research", "read": "abstract",
+      "limitations": "Abstract only (read through OpenAlex metadata). Published 2006 with homepages of that period. It measures visual appeal at a glance, not whether visitors then stay, trust or buy.",
+      "categories": ["aesthetics-perception"], "goals": ["prestige"],
+      "related": ["doi:10.1145/2470654.2481281", "nng:aesthetic-usability-effect"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+
+    "nng:hamburger-menus": {
+      "concept": "Hiding the main navigation behind an icon makes people use it less and later. In a 2016 study with 179 participants on 6 sites, desktop users used hidden navigation in 27% of cases against 48% for visible navigation (50% for a mix); on phones hidden navigation was used in 57% of cases against 86% for a mix. Hidden navigation also meant longer tasks and higher perceived difficulty.",
+      "basis": "measured", "read": "page",
+      "limitations": "A 2016 study on six sites of that time; fully visible navigation was not tested on phones. Users may be more used to menu icons now.",
+      "categories": ["navigation"], "goals": ["discovery"],
+      "related": ["nng:breadcrumbs", "wcag22:3.2.3"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "nng:web-form-design": {
+      "concept": "Keep forms short: remove every field that can be derived, asked later or dropped, because each removed field raises completion. The article also advises one column, labels close to their fields and a logical order, and cites a study in which forms following such guidelines were submitted without error at the first try 78% of the time against 42% for forms that broke them.",
+      "basis": "advice", "read": "page",
+      "limitations": "Expert guidance from 2016. The 78% versus 42% figure comes from a separate published study the article cites, which we did not read. We read the opening and the first recommendations, not every one of the ten.",
+      "categories": ["forms"], "goals": ["leads", "purchase"],
+      "related": ["baymard:checkout-flow-average-form-fields", "nng:errors-forms-design-guidelines", "wcag22:3.3.2"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "nng:comparison-tables": {
+      "concept": "A comparison table helps when people must weigh several attributes across a small number of offerings. It works when the attributes are consistent across items, the table is easy to scan and the layout is simple. A fixed, pre-built table suits roughly five offerings or fewer; larger ranges need a table where visitors pick what to compare.",
+      "basis": "advice", "read": "page",
+      "limitations": "Expert guidance, not a measured comparison. The article notes tables are unnecessary for simple, cheap, unique or not mutually exclusive items. We read the first half of the article.",
+      "categories": ["commerce"], "goals": ["purchase", "discovery"],
+      "related": ["nng:card-view-vs-list-view"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "nng:card-view-vs-list-view": {
+      "concept": "List view and card view serve different jobs: a list is easy to sort and uses space efficiently, while cards are more visually engaging and group related information well.",
+      "basis": "advice", "read": "page",
+      "limitations": "Based only on the written summary on the video's page (2025); we did not watch the five-minute video. Guidance, not measurement.",
+      "categories": ["typography-composition", "commerce"], "goals": ["discovery"],
+      "related": ["nng:comparison-tables"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "nng:legibility-readability-comprehension": {
+      "concept": "Text is only read if it clears three hurdles in turn: legibility (can the characters be made out), readability (are the words and sentences simple) and comprehension. For legibility the advice is a reasonably large default font size that users can change, high contrast on a plain background and a clean typeface.",
+      "basis": "advice", "read": "page",
+      "limitations": "Expert guidance from 2015; no specific sizes are given. We read the legibility section and the introduction, not the full article.",
+      "categories": ["typography-composition"], "goals": [],
+      "related": ["baymard:line-length-readability", "wcag22:1.4.3", "wcag22:1.4.4"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "nng:aesthetic-usability-effect": {
+      "concept": "People tend to see attractive interfaces as easier to use and forgive small usability problems in them, but not large ones. The same effect can hide real problems in user testing, when participants praise the look of a design they struggled with.",
+      "basis": "advice", "read": "page",
+      "limitations": "An explanatory article with one illustrative test session, not a new measurement. We read the first two thirds.",
+      "categories": ["aesthetics-perception"], "goals": ["prestige"],
+      "related": ["doi:10.1080/01449290500330448"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "nng:breadcrumbs": {
+      "concept": "Breadcrumbs help visitors see where a page sits in the site, which matters most when they land deep from a search engine. They should reflect the site hierarchy and add to the main navigation rather than replace it; on mobile they should not be tiny or wrap onto several lines.",
+      "basis": "advice", "read": "page",
+      "limitations": "Expert guidance (2018). We read the summary, introduction and the first guideline, not all eleven.",
+      "categories": ["navigation"], "goals": ["discovery"],
+      "related": ["nng:hamburger-menus"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "nng:errors-forms-design-guidelines": {
+      "concept": "Form errors should be easy to notice, find and fix: check a field as soon as the user has finished it rather than while they type or only on submit, show the message next to the field, and do not rely on a summary at the top or on tooltips alone.",
+      "basis": "advice", "read": "page",
+      "limitations": "Expert guidance (2019). We read the list of ten guidelines and the first two in detail.",
+      "categories": ["forms"], "goals": ["leads", "purchase"],
+      "related": ["baymard:inline-form-validation", "wcag22:3.3.1", "nng:web-form-design"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+
+    "baymard:cart-abandonment-rate": {
+      "concept": "About seven in ten online shopping carts are abandoned: Baymard's average of 50 published studies is 70.22%. Leaving aside people who were only browsing, the reasons shoppers gave most often were extra costs such as shipping, tax and fees (40%), slow delivery (20%), not trusting the site with card details (19%), being made to create an account (18%) and a checkout that was too long or complicated (17%).",
+      "basis": "measured", "read": "page",
+      "limitations": "An unweighted average of studies from 2006 to 2025 with differing methods; the reasons come from Baymard's survey of US online shoppers. The page is updated over time, so the figures are as read on 21 December 2026. We read the top sections only.",
+      "categories": ["commerce"], "goals": ["purchase"],
+      "related": ["baymard:checkout-flow-average-form-fields", "baymard:current-state-of-checkout-ux"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "baymard:checkout-flow-average-form-fields": {
+      "concept": "In checkout the number of form fields matters more than the number of steps. Baymard's 2024 benchmark found the average checkout had 5.1 steps and 11.3 form fields, while most sites need only about 8 fields; fewer visible fields means less perceived effort.",
+      "basis": "measured", "read": "page",
+      "limitations": "Figures are from Baymard's benchmark of large US and European retailers in 2024; the detailed research behind them is paid and was not read. We read the key takeaways and the first sections.",
+      "categories": ["commerce", "forms"], "goals": ["purchase"],
+      "related": ["nng:web-form-design", "baymard:cart-abandonment-rate", "wcag22:3.3.7"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "baymard:current-state-of-checkout-ux": {
+      "concept": "Most checkouts still have clear room to improve: in Baymard's 2026 benchmark 59% of leading desktop and mobile sites rated mediocre or worse for checkout experience, and in its survey of over 1,000 shoppers 17% had recently abandoned a purchase because checkout was too long or complex.",
+      "basis": "measured", "read": "page",
+      "limitations": "Ratings are Baymard's own scoring of leading US and European sites; the article says the underlying checkout research is being retested. We read the key statistics and the opening section, not the ten recommendations.",
+      "categories": ["commerce"], "goals": ["purchase"],
+      "related": ["baymard:cart-abandonment-rate", "baymard:checkout-flow-average-form-fields"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "baymard:current-state-ecommerce-product-page-ux": {
+      "concept": "Product pages decide most purchases yet often underperform: in Baymard's benchmark only 48% of leading desktop sites and 38% of mobile sites had a decent or good product page experience, and test participants abandoned suitable products purely because of fixable page problems.",
+      "basis": "measured", "read": "page",
+      "limitations": "Ratings are Baymard's own scoring of 155+ benchmarked sites; article first published 2023 and updated March 2026. We read the key takeaways and the state-of-play section, not the ten best practices.",
+      "categories": ["commerce"], "goals": ["purchase"],
+      "related": ["baymard:ensure-sufficient-image-resolution-and-zoom", "nng:comparison-tables"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "baymard:ensure-sufficient-image-resolution-and-zoom": {
+      "concept": "Product images are the first thing most shoppers explore: in Baymard's testing 56% of users' first actions on a product page were to look through the images. Low-resolution images or too little zoom lowered people's opinion of the product and caused abandonment, yet 25% of benchmarked sites fell short on one or the other.",
+      "basis": "measured", "read": "page",
+      "limitations": "Published 2020; the share of sites affected will have changed. We read the summary and the first section.",
+      "categories": ["commerce"], "goals": ["purchase"],
+      "related": ["baymard:current-state-ecommerce-product-page-ux"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "baymard:inline-form-validation": {
+      "concept": "Checking each field as it is completed spares people the stop-and-search of errors that only appear on submit, which in Baymard's testing contributed to form and checkout abandonment. It has to be done carefully: do not flag a field before the person has finished typing, and clear the message once the entry is corrected. Baymard's benchmark found 31% of sites had no inline validation.",
+      "basis": "measured", "read": "page",
+      "limitations": "Published 2024. The article gives both 31% and 32% for sites without inline validation; we quote the headline figure. We read the key takeaways and the first two sections.",
+      "categories": ["forms", "commerce"], "goals": ["purchase", "leads"],
+      "related": ["nng:errors-forms-design-guidelines", "wcag22:3.3.1"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "baymard:line-length-readability": {
+      "concept": "Body text reads best at roughly 50 to 75 characters per line. Lines that are much longer look intimidating and make it hard to find the next line, so people skip the text; lines that are much shorter break the reading rhythm.",
+      "basis": "advice", "read": "page",
+      "limitations": "The range is a typographic convention the article takes from earlier sources (50 to 60 characters from Emil Ruder, up to 75 from others) and says Baymard's e-commerce testing confirmed; no measurements are given on the public page. We read the first two sections.",
+      "categories": ["typography-composition", "commerce"], "goals": [],
+      "related": ["nng:legibility-readability-comprehension", "wcag22:1.4.10", "wcag22:1.4.12"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+
+    "obs:zillow-home-2026-12-20": {
+      "concept": "On 20 December 2026 the Zillow homepage opened with a search box as its first element: the visitor is asked where they want to look before being shown anything else.",
+      "basis": "observed", "read": "page",
+      "limitations": "One homepage on one day, recorded by us on 20 December 2026. Not re-verified: Zillow refused our automated request on 21 December (HTTP 403). It shows what one large portal did, not that it works best.",
+      "categories": ["real-estate"], "goals": ["discovery"],
+      "related": ["obs:rightmove-home-2026-12-20"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "obs:themodernhouse-home-2026-12-20": {
+      "concept": "On 20 December 2026 The Modern House, a design-led estate agency, showed asking prices openly on its homepage listings alongside the name and location of each home.",
+      "basis": "observed", "read": "page",
+      "limitations": "One homepage on one day, recorded by us on 20 December 2026. A single plain request on 21 December returned the page and its listing cards still carried prices; we did not load it in a browser. It shows what one prestige agency did, not that showing prices is right for every prestige site.",
+      "categories": ["real-estate"], "goals": ["prestige"],
+      "related": ["obs:avanlieu-home-2026-12-20"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "obs:purplebricks-home-2026-12-20": {
+      "concept": "On 20 December 2026 Purplebricks kept a 'Book free house valuation' action in the top bar of its homepage, next to 'Find a property' and 'Log in', and repeated the valuation offer in the opening section.",
+      "basis": "observed", "read": "page",
+      "limitations": "One homepage on one day, recorded by us on 20 December 2026; the same wording was present in the page's HTML on 21 December. It shows what one lead-driven agency did, not how well it converts.",
+      "categories": ["real-estate"], "goals": ["leads"],
+      "related": ["obs:rightmove-home-2026-12-20"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "obs:rightmove-home-2026-12-20": {
+      "concept": "On 20 December 2026 the Rightmove homepage led with property search and, directly below it, invited visitors to sign in or create an account in order to save properties, create alerts and keep track of enquiries.",
+      "basis": "observed", "read": "page",
+      "limitations": "One homepage on one day, recorded by us on 20 December 2026; the same invitation was present in the page's HTML on 21 December. It shows what one large portal did, not how many visitors take it up.",
+      "categories": ["real-estate"], "goals": ["discovery"],
+      "related": ["obs:zillow-home-2026-12-20", "obs:purplebricks-home-2026-12-20"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "obs:avanlieu-home-2026-12-20": {
+      "concept": "On 20 December 2026 Avanlieu, our own project, opened on a single house shown full screen, with one named property and its price rather than a grid of listings.",
+      "basis": "observed", "read": "page",
+      "limitations": "Our own site, so not independent evidence. One homepage on one day, recorded by us on 20 December 2026. On 21 December the page's HTML still presented one named property; the full-screen layout cannot be confirmed from HTML alone and was not re-checked in a browser.",
+      "categories": ["real-estate"], "goals": ["prestige"],
+      "related": ["obs:themodernhouse-home-2026-12-20"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+
+    "wcag22:1.4.1": {
+      "concept": "Colour must not be the only way information, an action, a required response or a distinction between elements is shown; there has to be another visual cue as well. Level A.",
+      "basis": "standard", "read": "full", "limitations": "A conformance requirement, not a usability measurement. Our paraphrase; the normative wording is on w3.org.",
+      "categories": ["accessibility"], "goals": ["accessibility"], "related": ["wcag22:1.4.11", "wcag22:3.3.1"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "wcag22:1.4.3": {
+      "concept": "Text needs a contrast ratio of at least 4.5:1 against its background, or 3:1 for large text. Logos, purely decorative text and inactive controls are exempt. Level AA.",
+      "basis": "standard", "read": "full", "limitations": "A minimum for conformance, not a guarantee of comfortable reading. Our paraphrase; the normative wording and the definition of large text are on w3.org.",
+      "categories": ["accessibility", "typography-composition"], "goals": ["accessibility"], "related": ["wcag22:1.4.11", "nng:legibility-readability-comprehension"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "wcag22:1.4.4": {
+      "concept": "Text must be resizable up to 200 percent without assistive technology and without losing content or function (captions and images of text excepted). Level AA.",
+      "basis": "standard", "read": "full", "limitations": "A conformance requirement. Our paraphrase; the normative wording is on w3.org.",
+      "categories": ["accessibility", "typography-composition"], "goals": ["accessibility"], "related": ["wcag22:1.4.10", "wcag22:1.4.12"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "wcag22:1.4.10": {
+      "concept": "Content must reflow to a width of 320 CSS pixels (the same as 400% zoom on a 1280-pixel-wide window) without losing information and without scrolling in two directions, except for parts that need a two-dimensional layout such as maps, diagrams, video and data tables. Level AA.",
+      "basis": "standard", "read": "full", "limitations": "A conformance requirement. Our paraphrase; the normative wording is on w3.org.",
+      "categories": ["accessibility", "typography-composition"], "goals": ["accessibility"], "related": ["wcag22:1.4.4", "baymard:line-length-readability"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "wcag22:1.4.11": {
+      "concept": "The visual parts needed to identify controls and their states, and the parts of graphics needed to understand them, need a contrast ratio of at least 3:1 against adjacent colours. Level AA.",
+      "basis": "standard", "read": "full", "limitations": "A conformance requirement; inactive controls and browser-default appearance are exempt. Our paraphrase; the normative wording is on w3.org.",
+      "categories": ["accessibility"], "goals": ["accessibility"], "related": ["wcag22:1.4.3", "wcag22:2.4.7"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "wcag22:1.4.12": {
+      "concept": "Nothing may be lost when a reader overrides text spacing to at least: line height 1.5 times the font size, paragraph spacing 2 times, letter spacing 0.12 times and word spacing 0.16 times. Sites need not use these values, only survive them. Level AA.",
+      "basis": "standard", "read": "full", "limitations": "A conformance requirement about tolerating user overrides, not a recommended house style. Our paraphrase; the normative wording is on w3.org.",
+      "categories": ["accessibility", "typography-composition"], "goals": ["accessibility"], "related": ["wcag22:1.4.4", "baymard:line-length-readability"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "wcag22:2.4.6": {
+      "concept": "Headings and labels must describe the topic or purpose of what they introduce. Level AA.",
+      "basis": "standard", "read": "full", "limitations": "A conformance requirement. Our paraphrase; the normative wording is on w3.org.",
+      "categories": ["accessibility", "navigation"], "goals": ["accessibility"], "related": ["wcag22:3.3.2"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "wcag22:2.4.7": {
+      "concept": "Anything that can be operated by keyboard must have a mode in which the keyboard focus indicator is visible. Level AA.",
+      "basis": "standard", "read": "full", "limitations": "A conformance requirement; it does not say how strong the indicator must be. Our paraphrase; the normative wording is on w3.org.",
+      "categories": ["accessibility", "navigation"], "goals": ["accessibility"], "related": ["wcag22:2.4.11", "wcag22:1.4.11"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "wcag22:2.4.11": {
+      "concept": "When a component receives keyboard focus it must not be entirely hidden by content the author placed on top, such as a sticky header or a cookie banner. New in WCAG 2.2, Level AA.",
+      "basis": "standard", "read": "full", "limitations": "A conformance requirement. The sticky header and cookie banner are our examples, not wording from the criterion. Our paraphrase; the normative wording is on w3.org.",
+      "categories": ["accessibility", "navigation"], "goals": ["accessibility"], "related": ["wcag22:2.4.7"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "wcag22:2.5.8": {
+      "concept": "Pointer targets must be at least 24 by 24 CSS pixels, unless a smaller target has enough clear space around it, the same function is available through another control on the page, the target sits inline in a sentence, the browser controls its size, or the presentation is essential. New in WCAG 2.2, Level AA.",
+      "basis": "standard", "read": "full", "limitations": "A minimum for conformance; comfortable touch targets are often larger. Our paraphrase; the normative wording and exact spacing rule are on w3.org.",
+      "categories": ["accessibility"], "goals": ["accessibility"], "related": ["wcag22:2.4.7"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "wcag22:3.2.3": {
+      "concept": "Navigation that repeats across the pages of a site must appear in the same relative order each time, unless the user changes it. Level AA.",
+      "basis": "standard", "read": "full", "limitations": "A conformance requirement. Our paraphrase; the normative wording is on w3.org.",
+      "categories": ["accessibility", "navigation"], "goals": ["accessibility"], "related": ["nng:hamburger-menus"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "wcag22:3.3.1": {
+      "concept": "When an input error is detected automatically, the field in error must be identified and the error described to the user in text. Level A.",
+      "basis": "standard", "read": "full", "limitations": "A conformance requirement. Our paraphrase; the normative wording is on w3.org.",
+      "categories": ["accessibility", "forms"], "goals": ["accessibility"], "related": ["nng:errors-forms-design-guidelines", "baymard:inline-form-validation", "wcag22:1.4.1"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "wcag22:3.3.2": {
+      "concept": "Wherever content asks the user for input, labels or instructions must be provided. Level A.",
+      "basis": "standard", "read": "full", "limitations": "A conformance requirement. Our paraphrase; the normative wording is on w3.org.",
+      "categories": ["accessibility", "forms"], "goals": ["accessibility"], "related": ["nng:web-form-design", "wcag22:2.4.6"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    },
+    "wcag22:3.3.7": {
+      "concept": "Within one process, information the user has already entered must be filled in automatically or offered for selection instead of being asked for again, unless re-entry is essential, needed for security, or the earlier information is no longer valid. New in WCAG 2.2, Level A.",
+      "basis": "standard", "read": "full", "limitations": "A conformance requirement. Our paraphrase; the normative wording is on w3.org.",
+      "categories": ["accessibility", "forms"], "goals": ["accessibility"], "related": ["baymard:checkout-flow-average-form-fields"],
+      "reviewed_at": "2026-12-21", "reviewer": "agent-assisted, pending founder review"
+    }
+  }
+}
